@@ -16,7 +16,7 @@ class UIIntegrityTests(TestCase):
         
         # Check for Loading Overlay
         self.assertContains(response, 'id="loadingOverlay"')
-        self.assertContains(response, 'Calculating Decision Parameters')
+        self.assertContains(response, 'Executing Intelligence Engine')
 
     def test_add_crop_page_status(self):
         """Verify that add_crop.html renders successfully."""
@@ -39,11 +39,34 @@ class UIIntegrityTests(TestCase):
         self.assertEqual(response.status_code, 200)
         
         # Verify rendered content
-        self.assertContains(response, 'Decision Intelligence Report')
-        self.assertContains(response, 'Economic Analysis')
+        self.assertContains(response, 'Analysis Report')
+        self.assertContains(response, 'Market Analysis')
 
     def test_dashboard_functionality(self):
         """Ensure dashboard renders."""
         response = self.client.get(reverse('dashboard'))
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, 'My Farm Status')
+
+class AuthUITests(TestCase):
+    def setUp(self):
+        self.client = Client()
+
+    def test_login_page_wording(self):
+        """Verify simplified wording on login page."""
+        response = self.client.get(reverse('login'))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'Sign In')
+        self.assertContains(response, 'Username')
+        self.assertContains(response, 'Password')
+        self.assertNotContains(response, 'Digital Identity')
+        self.assertNotContains(response, 'Encrypted Key')
+
+    def test_register_page_wording(self):
+        """Verify simplified wording on registration page."""
+        response = self.client.get(reverse('register'))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'Create Account')
+        self.assertContains(response, 'Email Address')
+        self.assertNotContains(response, 'Intelligence Profile')
+        self.assertNotContains(response, 'Communication Channel')

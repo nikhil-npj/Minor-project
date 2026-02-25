@@ -112,7 +112,7 @@
                                 <label class="form-label">Operational District</label>
                                 <select name="location" class="form-select" required>
                                     {% for value, label in form.location.field.choices %}
-                                    <option value="{{ value }}" {% if form.location.value==value %}selected{% endif %}>
+                                    <option value="{{ value }}" {% if form.location.value == value %}selected{% endif %}>
                                         {{ label }}</option>
                                     {% endfor %}
                                 </select>

@@ -7,9 +7,8 @@
             <div class="card-body p-5">
                 <div class="text-center mb-5">
                     <span style="font-size: 3.5rem;">🏗️</span>
-                    <h2 class="fw-800 mt-4" style="color: #ffffff; letter-spacing: -0.04em;">Initialize Intelligence
-                        Profile</h2>
-                    <p class="text-muted small fw-500">Join Kerala's leading agricultural decision network.</p>
+                    <h2 class="fw-800 mt-4" style="color: #ffffff; letter-spacing: -0.04em;">Create Account</h2>
+                    <p class="text-muted small fw-500">Set up your profile to get started.</p>
                 </div>
 
                 <form method="post">
@@ -18,7 +17,7 @@
                     {% if form.errors %}
                     <div class="alert alert-danger mb-4 py-3 small border-0"
                         style="background: rgba(239, 68, 68, 0.1); color: #f87171; border-radius: 10px;">
-                        <h6 class="fw-800 mb-2">Configuration Errors Found:</h6>
+                        <h6 class="fw-800 mb-2">Please fix the following errors:</h6>
                         <ul class="mb-0 ps-3">
                             {% for field, errors in form.errors.items %}
                             <li><strong>{{ field|title }}:</strong> {{ errors|striptags }}</li>
@@ -29,27 +28,27 @@
 
                     <div class="row g-4">
                         <div class="col-12">
-                            <label class="form-label">Full Profile Identity</label>
+                            <label class="form-label">Username</label>
                             <input type="text" name="username" class="form-control" required
-                                placeholder="e.g. nikhil_farmer" value="{{ form.username.value|default:'' }}">
+                                placeholder="Choose a username" value="{{ form.username.value|default:'' }}">
                         </div>
                         <div class="col-12">
-                            <label class="form-label">Communication Channel (Email)</label>
+                            <label class="form-label">Email Address</label>
                             <input type="email" name="email" class="form-control" required
-                                placeholder="nikhil@intelligence.kvk" value="{{ form.email.value|default:'' }}">
+                                placeholder="yourname@example.com" value="{{ form.email.value|default:'' }}">
                         </div>
                         <div class="col-12">
-                            <label class="form-label">Primary Operational District</label>
+                            <label class="form-label">District</label>
                             <div class="select-wrapper">
                                 {{ form.district }}
                             </div>
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label">Security Key</label>
+                            <label class="form-label">Password</label>
                             <input type="password" name="password" class="form-control" required placeholder="••••••••">
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label">Verify Key</label>
+                            <label class="form-label">Confirm Password</label>
                             <input type="password" name="confirm_password" class="form-control" required
                                 placeholder="••••••••">
                         </div>
@@ -58,13 +57,13 @@
                     <div class="d-grid mt-5">
                         <button type="submit" class="btn-nav-primary py-3"
                             style="margin-left: 0; width: 100%; border: none;">
-                            Establish Profile Intelligence →
+                            Create Account
                         </button>
                     </div>
                 </form>
 
                 <div class="mt-5 pt-4 border-top border-secondary text-center text-muted small">
-                    Already authenticated? <a href="{% url 'login' %}"
+                    Already have an account? <a href="{% url 'login' %}"
                         class="fw-800 text-primary text-decoration-none">Sign In</a>.
                 </div>
             </div>
