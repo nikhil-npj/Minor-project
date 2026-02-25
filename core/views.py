@@ -1,0 +1,337 @@
+from django.shortcuts import render, redirect, get_object_or_404
+from django.contrib.auth import login, logout, authenticate
+from django.contrib.auth.decorators import login_required
+from .forms import FarmDataInputForm, UserRegisterForm, CropTrackingForm
+from .models import SeedShop, UserCrop, UserProfile
+from core.advisory import get_growth_stage, get_crop_advice, get_weather_alert, get_crop_timeline, CROP_GROWING_DAYS, generate_crop_rationale
+from core.ml_utils import (
+    predict_top_crops, predict_yield, get_advisory,
+    get_seasonal_market_estimate, get_seed_cost, get_seed_details,
+    get_all_crops
+)
+import pandas as pd
+import math
+from datetime import date, datetime, timedelta
+from .weather_utils import get_district_climate, get_weather_forecast, get_historical_climate, get_harvest_forecast
+
+def register(request):
+    if request.method == 'POST':
+        form = UserRegisterForm(request.POST)
+        if form.is_valid():
+            user = form.save(commit=False)
+            user.set_password(form.cleaned_data['password'])
+            user.save()
+            # Save Profile
+            district = form.cleaned_data['district']
+            UserProfile.objects.create(user=user, district=district)
+            
+            login(request, user)
+            return redirect('dashboard')
+    else:
+        form = UserRegisterForm()
+    return render(request, 'core/register.html', {'form': form})
+
+def user_login(request):
+    # Using simple custom login view or Django's built-in. 
+    # For simplicity in this mini-project, manual handling or built-in is fine.
+    # Let's use Django's built-in via urls.py but if custom needed:
+    return render(request, 'core/login.html') 
+    # Note: We will use Django's LoginView in urls.py, this is just a placeholder if needed.
+
+@login_required
+def dashboard(request):
+    user_crops = UserCrop.objects.filter(user=request.user)
+    
+    # Enrich crop objects with advisory data
+    enriched_crops = []
+    for crop in user_crops:
+        stage, days = get_growth_stage(crop.planting_date)
+        advice = get_crop_advice(crop.crop_name, days)
+        enriched_crops.append({
+            'obj': crop,
+            'stage': stage,
+            'days': days,
+            'advice': advice
+        })
+    
+    # Get Location & Weather
+    try:
+        profile = request.user.userprofile
+        location = profile.district
+    except UserProfile.DoesNotExist:
+        location = "Kerala"
+        
+    weather_alert = get_weather_alert(location)
+        
+    return render(request, 'core/dashboard.html', {
+        'enriched_crops': enriched_crops, 
+        'location': location,
+        'weather_alert': weather_alert
+    })
+
+@login_required
+def add_crop(request):
+    if request.method == 'POST':
+        form = CropTrackingForm(request.POST)
+        if form.is_valid():
+            crop = form.save(commit=False)
+            crop.user = request.user
+            crop.save()
+            return redirect('crop_detail', crop_id=crop.id)
+    else:
+        form = CropTrackingForm()
+    return render(request, 'core/add_crop.html', {'form': form})
+
+@login_required
+def crop_detail(request, crop_id):
+    crop = get_object_or_404(UserCrop, id=crop_id, user=request.user)
+    timeline = get_crop_timeline(crop.crop_name, crop.planting_date)
+    
+    # Calculate current progress
+    days_elapsed = (date.today() - crop.planting_date).days
+    progress_percentage = min(100, (days_elapsed / 120) * 100) # Assuming 120 days cycle
+    
+    return render(request, 'core/crop_detail.html', {
+        'crop': crop,
+        'timeline': timeline,
+        'days_elapsed': days_elapsed,
+        'progress': progress_percentage
+    })
+
+def index(request):
+    # Public landing page or redirect to dashboard if logged in?
+    # Requirement: "first should be a sign page... then dash board"
+    if request.user.is_authenticated:
+        return redirect('dashboard')
+    return render(request, 'core/index.html') # This will be the landing/login choice page
+
+@login_required
+def predict_view(request):
+    # Pre-fill location from profile
+    try:
+        location = request.user.userprofile.district
+    except:
+        location = ''
+        
+    form = FarmDataInputForm(initial={'location': location})
+    crops = get_all_crops()
+    return render(request, 'core/predict.html', {'form': form, 'crops': crops})
+
+@login_required
+def result(request):
+    if request.method == 'POST':
+        form = FarmDataInputForm(request.POST)
+        if form.is_valid():
+            # ... (Existing logic) ...
+            data = form.cleaned_data
+            # ... (Existing logic) ...
+            n = data['nitrogen']
+            p = data['phosphorus']
+            k = data['potassium']
+            ph = data['ph']
+            user_crop = data['crop_name'].strip().title() if data['crop_name'] else None
+            location = data['location']
+
+            # 1. Get current/baseline climate (district profile as fallback)
+            climate_base = get_district_climate(location)
+
+            # 2. Try to get last year's same-period data from Open-Meteo archive
+            hist = get_historical_climate(location)
+
+            # 3. Blend: average current baseline + historical for more accurate ML input
+            if hist:
+                temp     = round((climate_base['temp']     + hist['temp'])     / 2, 1)
+                humidity = round((climate_base['humidity'] + hist['humidity']) / 2, 1)
+                rain     = round((climate_base['rainfall'] + hist['rainfall']) / 2, 1)
+            else:
+                temp     = climate_base['temp']
+                humidity = climate_base['humidity']
+                rain     = climate_base['rainfall']
+
+            current_weather = {'temp': temp, 'humidity': humidity, 'rainfall': rain}
+
+            top_crops = predict_top_crops(n, p, k, temp, humidity, ph, rain)
+
+            # Farm Size Calculations
+            land_value = form.cleaned_data.get('land_area_value')
+            land_unit = form.cleaned_data.get('land_area_unit', 'Acre')
+            land_size_acres = None
+
+            if land_value:
+                land_value = float(land_value)
+                if land_unit == 'Cent':
+                    land_size_acres = land_value / 100.0
+                elif land_unit == 'Hectare':
+                    land_size_acres = land_value * 2.471
+                else: # Acre
+                    land_size_acres = land_value
+
+            crops_to_evaluate = list(top_crops)
+            if user_crop and user_crop not in crops_to_evaluate:
+                crops_to_evaluate.insert(0, user_crop)
+
+            results = []
+            for crop in crops_to_evaluate:
+                # 1. Predict Yield (ML model)
+                predicted_yield_acre = predict_yield(crop, n, p, k, temp, rain)
+                
+                # 2. Determine Harvest Time
+                growing_days = CROP_GROWING_DAYS.get(crop, 120)
+                harvest_date = datetime.now() + timedelta(days=growing_days)
+                harvest_month = harvest_date.month
+                
+                # 3. Fetch Seasonal Market & Seed Data
+                m_price, m_demand = get_seasonal_market_estimate(crop, harvest_month)
+                s_rate, s_unit, s_price, s_approx = get_seed_details(crop)
+                
+                # 4. Economic Calculation per Acre
+                seed_cost_acre = s_rate * s_price
+                revenue_acre = predicted_yield_acre * m_price
+                profit_acre = revenue_acre - seed_cost_acre
+                
+                # Demand weighting
+                demand_factor = {'High': 1.2, 'Medium': 1.0, 'Low': 0.8}.get(m_demand, 1.0)
+                adj_profit_acre = profit_acre * demand_factor
+                
+                # 5. Personalized Scaling
+                total_yield = None
+                total_revenue = None
+                total_seed_qty = None
+                total_seed_cost = None
+                total_profit = None
+                
+                if land_size_acres:
+                    total_yield = predicted_yield_acre * land_size_acres
+                    total_revenue = total_yield * m_price
+                    total_seed_qty = s_rate * land_size_acres
+                    total_seed_cost = total_seed_qty * s_price
+                    total_profit = total_revenue - total_seed_cost
+                
+                # Profit Viability
+                if m_demand == 'High' and (adj_profit_acre > 5000):
+                    viability = 'High'
+                elif adj_profit_acre > 0:
+                    viability = 'Moderate'
+                else:
+                    viability = 'Low'
+
+                # Harvest-time weather forecast
+                harvest_wx = get_harvest_forecast(location, growing_days)
+
+                # Smart rationale explanation
+                rationale = generate_crop_rationale(
+                    crop, n, p, k, ph, current_weather, harvest_wx
+                )
+
+                results.append({
+                    'crop':           crop,
+                    'yield_acre':     round(predicted_yield_acre, 2),
+                    'price':          m_price,
+                    'demand':         m_demand,
+                    'seed_rate_acre': s_rate,
+                    'seed_unit':      s_unit,
+                    'seed_price':     s_price,
+                    'seed_approx':    s_approx,
+                    'seed_cost_acre': seed_cost_acre,
+                    'revenue_acre':   round(revenue_acre, 2),
+                    'profit_acre':    round(profit_acre, 2),
+                    'adj_profit':     adj_profit_acre,
+                    
+                    # Personalized Totals
+                    'land_size_acres': land_size_acres,
+                    'total_yield':     round(total_yield, 2) if total_yield is not None else 0.0,
+                    'total_revenue':   round(total_revenue, 2) if total_revenue is not None else 0.0,
+                    'total_seed_qty':  round(total_seed_qty, 1) if total_seed_qty is not None else 0.0,
+                    'total_seed_cost': round(total_seed_cost, 2) if total_seed_cost is not None else 0.0,
+                    'total_profit':    round(total_profit, 2) if total_profit is not None else 0.0,
+                    'viability':       viability,
+
+                    'advisory':       get_advisory(crop),
+                    'rationale':      rationale,
+                    'harvest_days':   growing_days,
+                    'harvest_month_label': harvest_date.strftime('%B'),
+                    'harvest_wx':     harvest_wx,
+                })
+
+            # Rank by Adjusted Profit
+            results.sort(key=lambda x: x['adj_profit'], reverse=True)
+            
+            # Add Rank index
+            for i, res in enumerate(results):
+                res['rank'] = i + 1
+            
+            # Save location in session
+            request.session['user_location'] = location
+
+            # Fetch shops
+            all_shops = SeedShop.objects.all()
+            shops_with_distance = []
+            import random
+            for shop in all_shops:
+                dist = random.randint(5, 150)
+                shops_with_distance.append({
+                    'name': shop.name,
+                    'location': shop.location,
+                    'crop_available': shop.crop_available,
+                    'price_range': shop.price_range,
+                    'contact_info': shop.contact_info,
+                    'distance': dist
+                })
+            
+            forecast = get_weather_forecast(location)
+
+            return render(request, 'core/result.html', {
+                'results': results,
+                'shops': shops_with_distance,
+                'location': location,
+                'land_info': {
+                    'value': land_value,
+                    'unit': land_unit,
+                    'acres': land_size_acres
+                },
+                'climate': {
+                    'temp': temp,
+                    'humidity': humidity,
+                    'rainfall': rain,
+                },
+                'forecast': forecast,
+            })
+    else:
+        form = FarmDataInputForm() # Create empty form for GET request if needed or redirect
+
+    # If form invalid or GET, show form with errors
+    return render(request, 'core/predict.html', {'form': form})
+
+@login_required
+def market_view(request, crop_name):
+    user_location = request.session.get('user_location', 'Kerala')
+    
+    # Simple distance mock (Randomized or based on District matching if implemented)
+    # Since we don't have user's lat/lon, we just return shops in "Kerala" or match district text if possible.
+    # Requirement: "distance of that shop"
+    
+    all_shops = SeedShop.objects.all()
+    shops_with_distance = []
+    
+    import random
+    for shop in all_shops:
+        # Mock distance
+        dist = random.randint(5, 150)
+        shops_with_distance.append({
+            'shop': shop,
+            'distance': dist
+        })
+    
+    # Sort by price (mock logic: check price_range or just assume random for "cheaply")
+    # Using price_range: Low=1, Medium=2, High=3
+    price_map = {'Low': 1, 'Medium': 2, 'High': 3}
+    shops_with_distance.sort(key=lambda x: (price_map.get(x['shop'].price_range, 2), x['distance']))
+
+    return render(request, 'core/market.html', {'shops': shops_with_distance, 'crop': crop_name})
+@login_required
+def delete_crop(request, crop_id):
+    crop = get_object_or_404(UserCrop, id=crop_id, user=request.user)
+    if request.method == 'POST':
+        crop.delete()
+        return redirect('dashboard')
+    return redirect('dashboard')

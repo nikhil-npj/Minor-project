@@ -1,0 +1,93 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<div class="row justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="col-md-7 col-lg-6">
+        <div class="card border-0 shadow-lg" style="background: var(--surface);">
+            <div class="card-body p-5">
+                <div class="text-center mb-5">
+                    <span style="font-size: 3.5rem;">🏗️</span>
+                    <h2 class="fw-800 mt-4" style="color: #ffffff; letter-spacing: -0.04em;">Initialize Intelligence
+                        Profile</h2>
+                    <p class="text-muted small fw-500">Join Kerala's leading agricultural decision network.</p>
+                </div>
+
+                <form method="post">
+                    {% csrf_token %}
+
+                    {% if form.errors %}
+                    <div class="alert alert-danger mb-4 py-3 small border-0"
+                        style="background: rgba(239, 68, 68, 0.1); color: #f87171; border-radius: 10px;">
+                        <h6 class="fw-800 mb-2">Configuration Errors Found:</h6>
+                        <ul class="mb-0 ps-3">
+                            {% for field, errors in form.errors.items %}
+                            <li><strong>{{ field|title }}:</strong> {{ errors|striptags }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endif %}
+
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <label class="form-label">Full Profile Identity</label>
+                            <input type="text" name="username" class="form-control" required
+                                placeholder="e.g. nikhil_farmer" value="{{ form.username.value|default:'' }}">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Communication Channel (Email)</label>
+                            <input type="email" name="email" class="form-control" required
+                                placeholder="nikhil@intelligence.kvk" value="{{ form.email.value|default:'' }}">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Primary Operational District</label>
+                            <div class="select-wrapper">
+                                {{ form.district }}
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Security Key</label>
+                            <input type="password" name="password" class="form-control" required placeholder="••••••••">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Verify Key</label>
+                            <input type="password" name="confirm_password" class="form-control" required
+                                placeholder="••••••••">
+                        </div>
+                    </div>
+
+                    <div class="d-grid mt-5">
+                        <button type="submit" class="btn-nav-primary py-3"
+                            style="margin-left: 0; width: 100%; border: none;">
+                            Establish Profile Intelligence →
+                        </button>
+                    </div>
+                </form>
+
+                <div class="mt-5 pt-4 border-top border-secondary text-center text-muted small">
+                    Already authenticated? <a href="{% url 'login' %}"
+                        class="fw-800 text-primary text-decoration-none">Sign In</a>.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Styling for the Django-rendered select field */
+    select[name="district"] {
+        background-color: #0b0f19 !important;
+        border: 1px solid var(--border) !important;
+        padding: 0.85rem 1.15rem !important;
+        font-size: 0.95rem;
+        color: var(--text-main) !important;
+        border-radius: var(--radius);
+        width: 100%;
+        outline: none;
+    }
+
+    select[name="district"]:focus {
+        border-color: var(--primary) !important;
+        box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1) !important;
+    }
+</style>
+{% endblock %}

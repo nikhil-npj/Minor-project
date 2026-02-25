@@ -1,0 +1,149 @@
+import pandas as pd
+import numpy as np
+import random
+import os
+from datetime import datetime
+
+# Ensure datasets directory exists
+os.makedirs('ml_training/datasets', exist_ok=True)
+
+# FULL KERALA CROP LIST
+KERALA_CROPS = [
+    'Coconut', 'Rubber', 'Black Pepper', 'Cardamom', 'Coffee', 'Tea', 'Cocoa', 'Arecanut',
+    'Banana', 'Mango', 'Papaya', 'Pineapple', 'Jackfruit', 'Guava', 'Sapota', 'Custard Apple',
+    'Rice', 'Tapioca', 'Maize', 'Cowpea', 'Green gram', 'Black gram', 'Ginger', 'Turmeric',
+    'Clove', 'Nutmeg', 'Cinnamon', 'Vanilla', 'Bitter gourd', 'Snake gourd', 'Ash gourd',
+    'Brinjal', 'Okra', 'Tomato', 'Chilli', 'Cucumber'
+]
+
+# 1. Crop Recommendation Dataset
+def generate_crop_recommendation_data(n_samples=5000):
+    from core.weather_utils import KERALA_DISTRICT_CLIMATE
+    
+    districts = list(KERALA_DISTRICT_CLIMATE.keys())
+    data = []
+    
+    for _ in range(n_samples):
+        district = random.choice(districts)
+        climate = KERALA_DISTRICT_CLIMATE[district]
+        crop = random.choice(KERALA_CROPS)
+        
+        temp = climate['temp'] + random.uniform(-2, 2)
+        humidity = climate['humidity'] + random.uniform(-5, 5)
+        rainfall = climate['rainfall'] / 12 + random.uniform(-20, 20)
+        
+        # Default Soil Values
+        N, P, K, ph = random.randint(20, 100), random.randint(20, 80), random.randint(20, 80), random.uniform(5.5, 7.5)
+        
+        # Crop-specific logic
+        if crop == 'Rice':
+            N, P, K = random.randint(70, 100), random.randint(40, 60), random.randint(30, 50)
+            ph = random.uniform(5.5, 7.0)
+            rainfall += random.uniform(50, 150)
+        elif crop in ['Rubber', 'Coffee', 'Tea', 'Cardamom', 'Black Pepper']:
+            # High rainfall, high humidity, slightly acidic soil
+            ph = random.uniform(4.5, 6.5)
+            rainfall += random.uniform(60, 200)
+            humidity += random.uniform(5, 10)
+            if crop in ['Tea', 'Coffee', 'Cardamom']: temp -= random.uniform(3, 8) # Hill stations
+        elif crop in ['Ginger', 'Turmeric']:
+            N, P, K = random.randint(60, 90), random.randint(40, 60), random.randint(80, 120)
+            ph = random.uniform(5.5, 6.5)
+        elif crop == 'Coconut':
+            K = random.randint(80, 150) # Likes potash
+            ph = random.uniform(5.5, 8.0)
+            humidity += random.uniform(5, 15) # Coastal
+        
+        data.append([N, P, K, temp, humidity, ph, rainfall, crop])
+        
+    df = pd.DataFrame(data, columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall', 'label'])
+    df.to_csv('ml_training/datasets/crop_recommendation.csv', index=False)
+    print("Generated crop_recommendation.csv")
+
+# 2. Yield Prediction Dataset
+def generate_yield_data(n_samples=3000):
+    data = []
+    for _ in range(n_samples):
+        crop = random.choice(KERALA_CROPS)
+        N, P, K = random.randint(40, 120), random.randint(20, 100), random.randint(20, 100)
+        temp, rain = random.uniform(20, 35), random.uniform(50, 300)
+        
+        base_yield = 1.5
+        if crop == 'Rice': base_yield = 4.0
+        elif crop == 'Rubber': base_yield = 0.8 # Tons per acre dry rubber
+        elif crop == 'Banana': base_yield = 15.0 # Tons per acre
+        elif crop == 'Tapioca': base_yield = 12.0
+        elif crop == 'Black Pepper': base_yield = 0.5
+        elif crop == 'Pineapple': base_yield = 20.0
+        elif crop in ['Tomato', 'Cucumber']: base_yield = 10.0
+        
+        yield_val = base_yield * (random.uniform(0.8, 1.2)) + (N+P+K)/1000
+        data.append([crop, N, P, K, temp, rain, max(0.1, yield_val)])
+        
+    df = pd.DataFrame(data, columns=['Crop', 'N', 'P', 'K', 'Temperature', 'Rainfall', 'Yield_Tons_Acre'])
+    df.to_csv('ml_training/datasets/yield_data.csv', index=False)
+    print("Generated yield_data.csv")
+
+# 3. Market Analysis Data
+def generate_market_history_data(years=5):
+    data = []
+    current_year = datetime.now().year
+    
+    # Prices in ₹ per Ton
+    prices = {
+        'Rice': 30000, 'Rubber': 160000, 'Black Pepper': 500000, 'Cardamom': 1200000,
+        'Coffee': 180000, 'Tea': 140000, 'Cocoa': 220000, 'Arecanut': 450000,
+        'Banana': 25000, 'Mango': 60000, 'Papaya': 20000, 'Pineapple': 30000,
+        'Jackfruit': 15000, 'Guava': 40000, 'Sapota': 35000, 'Custard Apple': 50000,
+        'Tapioca': 12000, 'Maize': 20000, 'Cowpea': 45000, 'Green gram': 75000,
+        'Black gram': 70000, 'Ginger': 80000, 'Turmeric': 90000, 'Clove': 800000,
+        'Nutmeg': 500000, 'Cinnamon': 400000, 'Vanilla': 15000000, # Vanilla is super expensive
+        'Bitter gourd': 35000, 'Snake gourd': 25000, 'Ash gourd': 20000,
+        'Brinjal': 30000, 'Okra': 35000, 'Tomato': 25000, 'Chilli': 80000, 'Cucumber': 20000,
+        'Coconut': 40000
+    }
+    
+    for crop in KERALA_CROPS:
+        base_price = prices.get(crop, 30000)
+        for year in range(current_year - years, current_year + 1):
+            for month in range(1, 13):
+                price_mod, demand = 1.0, 'Medium'
+                # Seasonality
+                if crop == 'Banana' and month == 8: price_mod, demand = 1.4, 'High'
+                if crop == 'Ginger' and month in [12, 1]: price_mod, demand = 1.2, 'High'
+                if crop == 'Mango' and month in [4, 5]: price_mod, demand = 0.7, 'High'
+                
+                price = base_price * price_mod * random.uniform(0.9, 1.1)
+                data.append([crop, month, year, round(price, 2), demand])
+                
+    df = pd.DataFrame(data, columns=['Crop', 'Month', 'Year', 'Price_Per_Ton', 'Demand_Level'])
+    df.to_csv('ml_training/datasets/market_history.csv', index=False)
+    print("Generated market_history.csv")
+
+# 4. Seed Rate & Price Data
+def generate_seed_rate_data():
+    seed_info = {
+        'Rice': [20, 'kg', 45], 'Rubber': [150, 'saplings', 120], 'Black Pepper': [800, 'cuttings', 25],
+        'Cardamom': [400, 'suckers', 60], 'Coffee': [1000, 'saplings', 15], 'Tea': [4000, 'clones', 10],
+        'Cocoa': [200, 'saplings', 40], 'Arecanut': [500, 'seedlings', 50], 'Banana': [1000, 'suckers', 20],
+        'Mango': [40, 'grafts', 150], 'Papaya': [1000, 'seeds', 5], 'Pineapple': [15000, 'suckers', 8],
+        'Jackfruit': [30, 'saplings', 100], 'Guava': [100, 'saplings', 80], 'Sapota': [100, 'saplings', 120],
+        'Custard Apple': [100, 'saplings', 100], 'Tapioca': [4000, 'cuttings', 2], 'Maize': [8, 'kg', 130],
+        'Cowpea': [10, 'kg', 100], 'Green gram': [8, 'kg', 120], 'Black gram': [10, 'kg', 110], 
+        'Ginger': [600, 'kg', 60], 'Turmeric': [600, 'kg', 50], 'Clove': [100, 'saplings', 150],
+        'Nutmeg': [100, 'saplings', 200], 'Cinnamon': [1000, 'seedlings', 30], 'Vanilla': [1000, 'cuttings', 100],
+        'Bitter gourd': [2, 'kg', 2500], 'Snake gourd': [2, 'kg', 1800], 'Ash gourd': [2, 'kg', 1500],
+        'Brinjal': [0.2, 'kg', 12000], 'Okra': [4, 'kg', 2000], 'Tomato': [0.1, 'kg', 45000],
+        'Chilli': [0.5, 'kg', 8000], 'Cucumber': [1, 'kg', 5000], 'Coconut': [70, 'seedlings', 100]
+    }
+    
+    data = [[crop] + info for crop, info in seed_info.items()]
+    df = pd.DataFrame(data, columns=['Crop', 'Seed_Rate_Per_Acre', 'Seed_Unit', 'Seed_Price_Per_Unit'])
+    df.to_csv('ml_training/datasets/seed_rates.csv', index=False)
+    print("Generated seed_rates.csv")
+
+if __name__ == "__main__":
+    generate_crop_recommendation_data()
+    generate_yield_data()
+    generate_market_history_data()
+    generate_seed_rate_data()
