@@ -215,17 +215,17 @@
 
     .btn-shop {
         background: #10b981;
-        color: #1e293b;
+        color: #0b0f19;
         border: none;
-        border-radius: 8px;
-        padding: 0.6rem 1rem;
+        border-radius: var(--radius);
+        padding: 0.75rem 1.5rem;
         font-weight: 800;
-        font-size: 0.85rem;
+        font-size: 0.95rem;
         display: flex;
         align-items: center;
         gap: 0.5rem;
         text-decoration: none;
-        transition: transform 0.2s;
+        transition: transform 0.2s, background-color 0.2s;
     }
 
     .btn-shop:hover {
@@ -267,6 +267,24 @@
         </div>
     </div>
 </div>
+
+{% if forecast %}
+<div class="weather-section">
+    <h5 class="fw-800 text-main mb-3" style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">
+        10-Day Intelligence Forecast
+    </h5>
+    <div class="weather-forecast-scroll">
+        {% for day in forecast.days %}
+        <div class="forecast-card {% if day.is_today %}is-today{% endif %}">
+            <div class="fc-label">{{ day.label }}</div>
+            <span class="fc-icon">{{ day.icon }}</span>
+            <div class="fc-temp">{{ day.temp_avg }}°C</div>
+            <div class="fc-precip">💧 {{ day.precip }}mm</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
 
 <div class="results-grid">
     {% for res in results %}
@@ -366,12 +384,4 @@
     {% endfor %}
 </div>
 
-<div class="alert alert-secondary border-0 mt-5 p-5 text-center"
-    style="background: rgba(17, 24, 39, 0.4); border-radius: 16px;">
-    <p class="mb-0 text-muted small" style="line-height: 1.6;">Predictions are generated using Random Forest ensembles
-        calibrated for Kerala's
-        latitudinal weather archive. Economic forecasts account for historical volatility and seed input costs.
-        <br>Always verify with local Agricultural Officers.
-    </p>
-</div>
 {% endblock %}

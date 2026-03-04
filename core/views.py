@@ -62,11 +62,13 @@ def dashboard(request):
         location = "Kerala"
         
     weather_alert = get_weather_alert(location)
+    forecast = get_weather_forecast(location)
         
     return render(request, 'core/dashboard.html', {
         'enriched_crops': enriched_crops, 
         'location': location,
-        'weather_alert': weather_alert
+        'weather_alert': weather_alert,
+        'forecast': forecast
     })
 
 @login_required

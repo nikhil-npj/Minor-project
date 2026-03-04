@@ -133,9 +133,25 @@
     </div>
 </div>
 
+{% if forecast %}
+<div class="weather-section mb-5">
+    <h3 class="fw-800 text-main mb-4" style="letter-spacing: -0.02em;">10-Day Intelligence Forecast</h3>
+    <div class="weather-forecast-scroll">
+        {% for day in forecast.days %}
+        <div class="forecast-card {% if day.is_today %}is-today{% endif %}">
+            <div class="fc-label">{{ day.label }}</div>
+            <span class="fc-icon">{{ day.icon }}</span>
+            <div class="fc-temp">{{ day.temp_avg }}°C</div>
+            <div class="fc-precip">💧 {{ day.precip }}mm</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+
 <div class="mb-5">
     <div class="d-flex justify-content-between align-items-center mb-4">
-        <h3 class="fw-800 text-main mb-0" style="letter-spacing: -0.02em;">My Farm Status <span
+        <h3 class="fw-800 text-header mb-0" style="letter-spacing: -0.02em;">My Farm Status <span
                 class="text-muted fw-500" style="font-size: 1rem;">— {{ location }}</span></h3>
     </div>
 
@@ -166,11 +182,11 @@
 
 {% if weather_alert %}
 <div class="alert alert-info border-0 shadow-sm d-flex align-items-center gap-4 p-4"
-    style="background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2) !important;">
+    style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3) !important; border-radius: 16px;">
     <span style="font-size: 2rem;">⚠️</span>
     <div>
-        <h6 class="fw-800 mb-1" style="color: #93c5fd;">Regional Intelligence Alert: {{ location }}</h6>
-        <p class="mb-0 small" style="color: #bfdbfe; font-weight: 500;">{{ weather_alert }}</p>
+        <h6 class="fw-800 mb-1" style="color: #60a5fa;">Regional Intelligence Alert: {{ location }}</h6>
+        <p class="mb-0 small" style="color: #e2e8f0; font-weight: 600;">{{ weather_alert }}</p>
     </div>
 </div>
 {% endif %}

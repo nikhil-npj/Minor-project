@@ -14,25 +14,39 @@
 
     <style>
         :root {
-            /* Definitive Professional Dark Palette */
-            --bg: #0b0f19;
-            --surface: #111827;
+            /* Definitive Professional Dark Palette - Targeted for Readability */
+            --bg: #0b111d;
+            /* Slightly deeper blue-black */
+            --surface: #141d2e;
+            /* Slightly warmer surface */
             --primary: #10b981;
             --primary-light: #34d399;
             --accent: #064e3b;
-            --text-main: #f8fafc;
+            --text-header: #f8fafc;
+            /* Pure white for headers */
+            --text-main: #e2e8f0;
+            /* Soft white for readability */
             --text-muted: #94a3b8;
-            --border: #1f2937;
-            --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            /* Clear but secondary */
+            --border: rgba(255, 255, 255, 0.08);
+            /* More subtle borders */
+            --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
             --radius: 12px;
+        }
+
+        html {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
 
         body {
             font-family: 'Public Sans', sans-serif;
             background-color: var(--bg);
             color: var(--text-main);
-            line-height: 1.6;
+            line-height: 1.75;
+            /* Increased for readability */
             overflow-x: hidden;
+            letter-spacing: -0.01em;
         }
 
         /* Professional Navigation */
@@ -105,8 +119,8 @@
 
         .section-title {
             font-weight: 800;
-            font-size: 2rem;
-            color: #ffffff;
+            font-size: 2.25rem;
+            color: var(--text-header);
             letter-spacing: -0.04em;
             margin-bottom: 0.5rem;
         }
@@ -119,12 +133,12 @@
 
         /* Forms */
         .form-label {
-            font-weight: 750;
-            font-size: 0.75rem;
+            font-weight: 800;
+            font-size: 0.85rem;
             color: var(--text-muted);
-            margin-bottom: 0.6rem;
+            margin-bottom: 0.75rem;
             text-transform: uppercase;
-            letter-spacing: 0.12em;
+            letter-spacing: 0.08em;
         }
 
         .form-control,
@@ -149,13 +163,78 @@
             min-height: calc(100vh - 180px);
         }
 
-        footer {
-            padding: 4rem 0;
-            border-top: 1px solid var(--border);
+        /* Weather Forecast Widget */
+        .weather-section {
+            margin-bottom: 3rem;
+        }
+
+        .weather-forecast-scroll {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding: 0.5rem 0.25rem 1.5rem 0.25rem;
+            scrollbar-width: thin;
+            scrollbar-color: var(--primary) var(--bg);
+        }
+
+        .weather-forecast-scroll::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        .weather-forecast-scroll::-webkit-scrollbar-track {
             background: var(--bg);
-            font-size: 0.9rem;
-            color: var(--text-muted);
+        }
+
+        .weather-forecast-scroll::-webkit-scrollbar-thumb {
+            background-color: var(--primary);
+            border-radius: 10px;
+        }
+
+        .forecast-card {
+            min-width: 140px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.25rem;
             text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .forecast-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .forecast-card.is-today {
+            border-color: var(--primary);
+            background: rgba(16, 185, 129, 0.05);
+        }
+
+        .fc-label {
+            font-size: 0.75rem;
+            font-weight: 800;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+        }
+
+        .fc-icon {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .fc-temp {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 0.25rem;
+        }
+
+        .fc-precip {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #3b82f6;
         }
     </style>
     {% block extra_head %}{% endblock %}
@@ -209,11 +288,6 @@
         </div>
     </main>
 
-    <footer>
-        <div class="container">
-            <p class="mb-0">&copy; 2026 Agricultural Decision Support System. Kerala State Department.</p>
-        </div>
-    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     {% block extra_js %}{% endblock %}
