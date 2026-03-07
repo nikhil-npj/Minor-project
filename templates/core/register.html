@@ -1,93 +1,173 @@
 {% extends 'core/base.html' %}
 
-{% block content %}
-<div class="row justify-content-center align-items-center" style="min-height: 80vh;">
-    <div class="col-md-7 col-lg-6">
-        <div class="card border-0 shadow-lg" style="background: var(--surface);">
-            <div class="card-body p-5">
-                <div class="text-center mb-5">
-                    <span style="font-size: 3.5rem;">🏗️</span>
-                    <h2 class="fw-800 mt-4" style="color: #ffffff; letter-spacing: -0.04em;">Initialize Intelligence
-                        Profile</h2>
-                    <p class="text-muted small fw-500">Join Kerala's leading agricultural decision network.</p>
-                </div>
-
-                <form method="post">
-                    {% csrf_token %}
-
-                    {% if form.errors %}
-                    <div class="alert alert-danger mb-4 py-3 small border-0"
-                        style="background: rgba(239, 68, 68, 0.1); color: #f87171; border-radius: 10px;">
-                        <h6 class="fw-800 mb-2">Configuration Errors Found:</h6>
-                        <ul class="mb-0 ps-3">
-                            {% for field, errors in form.errors.items %}
-                            <li><strong>{{ field|title }}:</strong> {{ errors|striptags }}</li>
-                            {% endfor %}
-                        </ul>
-                    </div>
-                    {% endif %}
-
-                    <div class="row g-4">
-                        <div class="col-12">
-                            <label class="form-label">Full Profile Identity</label>
-                            <input type="text" name="username" class="form-control" required
-                                placeholder="e.g. nikhil_farmer" value="{{ form.username.value|default:'' }}">
-                        </div>
-                        <div class="col-12">
-                            <label class="form-label">Communication Channel (Email)</label>
-                            <input type="email" name="email" class="form-control" required
-                                placeholder="nikhil@intelligence.kvk" value="{{ form.email.value|default:'' }}">
-                        </div>
-                        <div class="col-12">
-                            <label class="form-label">Primary Operational District</label>
-                            <div class="select-wrapper">
-                                {{ form.district }}
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <label class="form-label">Security Key</label>
-                            <input type="password" name="password" class="form-control" required placeholder="••••••••">
-                        </div>
-                        <div class="col-md-6">
-                            <label class="form-label">Verify Key</label>
-                            <input type="password" name="confirm_password" class="form-control" required
-                                placeholder="••••••••">
-                        </div>
-                    </div>
-
-                    <div class="d-grid mt-5">
-                        <button type="submit" class="btn-nav-primary py-3"
-                            style="margin-left: 0; width: 100%; border: none;">
-                            Establish Profile Intelligence →
-                        </button>
-                    </div>
-                </form>
-
-                <div class="mt-5 pt-4 border-top border-secondary text-center text-muted small">
-                    Already authenticated? <a href="{% url 'login' %}"
-                        class="fw-800 text-primary text-decoration-none">Sign In</a>.
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
+{% block extra_head %}
 <style>
+    .auth-container {
+        min-height: calc(100vh - 160px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 4rem 0;
+    }
+
+    .auth-card {
+        width: 100%;
+        max-width: 600px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 3rem 2.5rem;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .auth-icon-wrapper {
+        width: 64px;
+        height: 64px;
+        background: rgba(16, 185, 129, 0.1);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        margin: 0 auto 2rem;
+    }
+
+    .auth-title {
+        font-size: 2rem;
+        font-weight: 800;
+        color: #ffffff;
+        text-align: center;
+        margin-bottom: 0.75rem;
+        letter-spacing: -0.02em;
+    }
+
+    .auth-subtitle {
+        color: var(--text-muted);
+        text-align: center;
+        font-size: 0.95rem;
+        margin-bottom: 3rem;
+    }
+
+    .form-group-custom {
+        margin-bottom: 1.5rem;
+    }
+
+    .btn-auth {
+        background-color: var(--primary);
+        color: #050810;
+        width: 100%;
+        padding: 1rem;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 1rem;
+        border: none;
+        margin-top: 2rem;
+        transition: all 0.2s;
+    }
+
+    .btn-auth:hover {
+        background-color: var(--primary-hover);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+    }
+
+    .auth-footer {
+        margin-top: 2.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        text-align: center;
+        font-size: 0.9rem;
+        color: var(--text-muted);
+    }
+
+    .auth-link {
+        color: var(--secondary);
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .auth-link:hover {
+        text-decoration: underline;
+    }
+
     /* Styling for the Django-rendered select field */
     select[name="district"] {
-        background-color: #0b0f19 !important;
+        background-color: rgba(5, 8, 16, 0.4) !important;
         border: 1px solid var(--border) !important;
         padding: 0.85rem 1.15rem !important;
         font-size: 0.95rem;
         color: var(--text-main) !important;
-        border-radius: var(--radius);
+        border-radius: 12px;
         width: 100%;
         outline: none;
+        transition: all 0.2s;
     }
 
     select[name="district"]:focus {
-        border-color: var(--primary) !important;
+        border-color: rgba(16, 185, 129, 0.4) !important;
         box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1) !important;
     }
 </style>
+{% endblock %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-card">
+        <div class="auth-icon-wrapper">
+            🚧
+        </div>
+        <h2 class="auth-title">Create Account</h2>
+        <p class="auth-subtitle">Set up your profile to get started.</p>
+
+        <form method="post">
+            {% csrf_token %}
+
+            {% if form.errors %}
+            <div class="alert alert-danger mb-4 py-3 small border-0"
+                style="background: rgba(239, 68, 68, 0.1); color: #f87171; border-radius: 12px;">
+                <h6 class="fw-800 mb-2">Configuration Errors Found:</h6>
+                <ul class="mb-0 ps-3">
+                    {% for field, errors in form.errors.items %}
+                    <li><strong>{{ field|title }}:</strong> {{ errors|striptags }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <div class="form-group-custom">
+                <label class="form-label">Username</label>
+                <input type="text" name="username" class="form-control" required placeholder="Choose a username"
+                    value="{{ form.username.value|default:'' }}">
+            </div>
+
+            <div class="form-group-custom">
+                <label class="form-label">Email Address</label>
+                <input type="email" name="email" class="form-control" required placeholder="yourname@example.com"
+                    value="{{ form.email.value|default:'' }}">
+            </div>
+
+            <div class="form-group-custom">
+                <label class="form-label">District</label>
+                {{ form.district }}
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 form-group-custom">
+                    <label class="form-label">Password</label>
+                    <input type="password" name="password" class="form-control" required placeholder="••••••••">
+                </div>
+                <div class="col-md-6 form-group-custom">
+                    <label class="form-label">Confirm Password</label>
+                    <input type="password" name="confirm_password" class="form-control" required placeholder="••••••••">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-auth">Create Account</button>
+        </form>
+
+        <div class="auth-footer">
+            Already have an account? <a href="{% url 'login' %}" class="auth-link">Sign In</a>
+        </div>
+    </div>
+</div>
 {% endblock %}

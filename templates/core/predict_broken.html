@@ -1,0 +1,278 @@
+{% extends 'core/base.html' %}
+
+{% block extra_head %}
+<style>
+    .input-container {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .input-section-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 2.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .section-tag {
+        font-size: 0.75rem;
+        font-weight: 800;
+        color: var(--primary);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 1.5rem;
+        display: block;
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .form-row.two-col {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .loading-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(5, 8, 16, 0.95);
+        backdrop-filter: blur(12px);
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 10000;
+    }
+
+    .loader-icon {
+        width: 60px;
+        height: 60px;
+        border: 4px solid rgba(16, 185, 129, 0.1);
+        border-top: 4px solid var(--primary);
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 2rem;
+    }
+
+    @keyframes spin {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    .loader-text {
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: #ffffff;
+        margin-bottom: 0.5rem;
+    }
+
+    .loader-subtext {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+    }
+
+    .btn-submit {
+        background: var(--primary);
+        color: #050810;
+        font-weight: 800;
+        border: none;
+        padding: 1.25rem 3rem;
+        border-radius: 12px;
+        font-size: 1.1rem;
+        transition: all 0.2s;
+        margin-top: 1rem;
+    }
+
+    .btn-submit:hover {
+        background: var(--primary-hover);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 16px rgba(16, 185, 129, 0.2);
+    }
+
+    .autocomplete-list {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        margin-top: 4px;
+        position: absolute;
+        width: 100%;
+        z-index: 100;
+        box-shadow: var(--shadow-lg);
+        max-height: 200px;
+        overflow-y: auto;
+    }
+
+    .autocomplete-item {
+        padding: 0.75rem 1rem;
+        cursor: pointer;
+        transition: background 0.2s;
+        color: var(--text-main);
+    }
+
+    .autocomplete-item:hover {
+        background: rgba(255, 255, 255, 0.05);
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div id="loadingOverlay" class="loading-overlay">
+    <div class="loader-icon"></div>
+    <div class="loader-text">Executing Intelligence Engine</div>
+    <div class="loader-subtext">Processing climate datasets & soil composition models...</div>
+</div>
+
+<div class="input-container">
+    <div class="text-center mb-5">
+        <h1 class="section-title">Soil Intelligence Analysis</h1>
+        <p class="section-subtitle">Generate high-precision recommendations based on real-time chemical and climate
+            profiles.</p>
+    </div>
+
+    <form method="post" action="{% url 'result' %}" onsubmit="showLoading()">
+        {% csrf_token %}
+
+        {% if form.errors %}
+        <div class="alert alert-danger mb-4 p-4 border-0"
+            style="background: rgba(239, 68, 68, 0.1); border-radius: 16px;">
+            <h6 class="fw-800 mb-2" style="color: #f87171;">Structural Validation Errors:</h6>
+            <ul class="mb-0 small ps-3" style="color: #fca5a5; font-weight: 500;">
+                {% for field, errors in form.errors.items %}
+                <li>{{ field|title }}: {{ errors|striptags }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+
+        <!-- Section 1: Chemical Composition -->
+        <div class="input-section-card">
+            <span class="section-tag">Chemical Soil Composition</span>
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Nitrogen (N)</label>
+                    <input type="number" name="nitrogen" class="form-control" required min="0" max="200"
+                        value="{{ form.nitrogen.value|default:'' }}" placeholder="mg/kg">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Phosphorus (P)</label>
+                    <input type="number" name="phosphorus" class="form-control" required min="0" max="200"
+                        value="{{ form.phosphorus.value|default:'' }}" placeholder="mg/kg">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Potassium (K)</label>
+                    <input type="number" name="potassium" class="form-control" required min="0" max="200"
+                        value="{{ form.potassium.value|default:'' }}" placeholder="mg/kg">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-row two-col">
+            <!-- Section 2: Environment -->
+            <div class="input-section-card mb-0">
+                <span class="section-tag">Region & Environment</span>
+                <div class="form-group mb-4">
+                    <label class="form-label">Soil pH Level</label>
+                    <input type="number" step="0.1" name="ph" class="form-control" required min="0" max="14"
+                        value="{{ form.ph.value|default:'' }}" placeholder="e.g. 6.5">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Operational District</label>
+                    <select name="location" class="form-select" required>
+                        {% for value, label in form.location.field.choices %}
+                        <option value="{{ value }}" {% if form.location.value == value %}selected{% endif %}>
+                            {{ label }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <!-- Section 3: Farm Planning -->
+            <div class="input-section-card mb-0">
+                <span class="section-tag">Operational Scale</span>
+                <div class="row g-2 mb-4">
+                    <div class="col-8">
+                        <label class="form-label">Land Area</label>
+                        <input type="number" step="0.01" name="land_area_value" class="form-control"
+                            value="{{ form.land_area_value.value|default:'' }}" placeholder="Enter value" required>
+                    </div>
+                    <div class="col-4">
+                        <label class="form-label">Unit</label>
+                        <select name="land_area_unit" class="form-select">
+                            <option value="Acre">Acre</option>
+                            <option value="Cent">Cent</option>
+                            <option value="Hectare">Hectare</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group" style="position: relative;">
+                    <label class="form-label">Target Crop (Optional Check)</label>
+                    <input type="text" name="crop_name" id="crop_name" class="form-control" autocomplete="off"
+                        placeholder="Search specific crop suitability">
+                    <div id="autocomplete-list" class="autocomplete-list" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <button type="submit" class="btn-submit">Initialize Decision Engine →</button>
+        </div>
+    </form>
+</div>
+
+<script>
+    function showLoading() {
+        document.getElementById('loadingOverlay').style.display = 'flex';
+    }
+
+    // Autocomplete Logic
+    const cropsItems = {{ crops| safe }};
+    const inputField = document.getElementById('crop_name');
+    const autocompleteList = document.getElementById('autocomplete-list');
+
+    inputField.addEventListener('input', function () {
+        const val = this.value;
+        autocompleteList.innerHTML = '';
+        if (!val) {
+            autocompleteList.style.display = 'none';
+            return;
+        }
+
+        const filtered = cropsItems.filter(crop =>
+            crop.toLowerCase().startsWith(val.toLowerCase())
+        );
+
+        if (filtered.length > 0) {
+            autocompleteList.style.display = 'block';
+            filtered.forEach(crop => {
+                const div = document.createElement('div');
+                div.className = 'autocomplete-item';
+                div.innerHTML = `<strong>${crop.substr(0, val.length)}</strong>${crop.substr(val.length)}`;
+                div.addEventListener('click', function () {
+                    inputField.value = crop;
+                    autocompleteList.style.display = 'none';
+                });
+                autocompleteList.appendChild(div);
+            });
+        } else {
+            autocompleteList.style.display = 'none';
+        }
+    });
+
+    document.addEventListener('click', function (e) {
+        if (e.target !== inputField) {
+            autocompleteList.style.display = 'none';
+        }
+    });
+</script>
+{% endblock %}

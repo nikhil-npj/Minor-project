@@ -2,175 +2,302 @@
 
 {% block extra_head %}
 <style>
+    .dashboard-header {
+        margin-bottom: 3rem;
+    }
+
+    .hero-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+    }
+
     .hero-card {
-        border-radius: 12px;
-        padding: 2.5rem;
-        text-align: center;
+        background: var(--surface);
         border: 1px solid var(--border);
-        margin-bottom: 2rem;
-        transition: transform 0.2s, border-color 0.2s;
+        border-radius: 20px;
+        padding: 2rem;
+        text-align: center;
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .hero-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .card-icon {
+        font-size: 2.25rem;
+        margin-bottom: 0.25rem;
     }
 
     .hero-card h2 {
         font-weight: 800;
-        margin-bottom: 0.75rem;
-        font-size: 2.25rem;
+        margin-bottom: 0;
+        font-size: 1.5rem;
         color: #ffffff;
+        letter-spacing: -0.01em;
     }
 
     .hero-card p {
         color: var(--text-muted);
-        margin-bottom: 1.5rem;
-        font-size: 1.1rem;
-        font-weight: 500;
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+        max-width: 260px;
     }
 
-    .btn-white {
+    .btn-action {
         background: #ffffff;
-        color: #0b0f19;
-        font-weight: 800;
-        border-radius: 8px;
-        padding: 0.85rem 2.25rem;
+        color: #050810;
+        font-weight: 700;
+        border-radius: 10px;
+        padding: 0.75rem 2rem;
         border: none;
-        transition: transform 0.2s, background-color 0.2s;
+        transition: all 0.2s;
+        text-decoration: none;
+        display: inline-block;
     }
 
-    .btn-white:hover {
-        transform: translateY(-2px);
-        background: #e2e8f0;
+    .btn-action:hover {
+        background: #f1f5f9;
+        transform: scale(1.02);
+        box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+    }
+
+    .section-header-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+    }
+
+    .farm-status-title {
+        font-size: 2rem;
+        font-weight: 800;
+        margin-bottom: 0;
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+    }
+
+    .location-tag {
+        font-size: 1.1rem;
+        color: var(--text-muted);
+        font-weight: 500;
     }
 
     .crop-card {
         background: var(--surface);
-        border-radius: 12px;
+        border-radius: 24px;
         border: 1px solid var(--border);
-        padding: 1.75rem;
-        margin-bottom: 1.5rem;
+        padding: 2.5rem;
+        margin-bottom: 2rem;
         position: relative;
+        transition: border-color 0.2s;
+    }
+
+    .crop-card:hover {
+        border-color: rgba(16, 185, 129, 0.2);
     }
 
     .crop-title {
         color: var(--primary);
         font-weight: 800;
-        font-size: 1.75rem;
-        margin-bottom: 0.75rem;
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
         text-transform: capitalize;
+        letter-spacing: -0.01em;
     }
 
     .status-badge {
         position: absolute;
-        top: 1.75rem;
-        right: 1.75rem;
-        background: #1f2937;
+        top: 2.5rem;
+        right: 2.5rem;
+        background: rgba(31, 41, 55, 0.5);
         color: var(--text-muted);
-        font-size: 0.75rem;
-        padding: 0.35rem 0.85rem;
-        border-radius: 6px;
+        font-size: 0.85rem;
+        padding: 0.5rem 1rem;
+        border-radius: 10px;
         font-weight: 700;
         border: 1px solid var(--border);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
     }
 
-    .info-text {
-        font-size: 0.95rem;
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .info-item {
+        font-size: 1.1rem;
         color: var(--text-muted);
-        margin-bottom: 0.35rem;
         font-weight: 500;
     }
 
-    .stage-text {
-        font-weight: 750;
+    .info-item .label {
+        color: var(--text-muted);
+        display: block;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 0.25rem;
+    }
+
+    .info-item .value {
         color: var(--text-main);
+        font-weight: 700;
     }
 
     .stage-val {
-        color: #60a5fa;
-        /* Professional blue for progress */
+        color: var(--secondary);
     }
 
     .advisory-box {
-        background: rgba(16, 185, 129, 0.05);
-        border: 1px solid rgba(16, 185, 129, 0.2);
-        border-radius: 12px;
-        padding: 1.25rem;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 1.5rem 2rem;
         margin-top: 1.5rem;
         display: flex;
         align-items: center;
-        gap: 1rem;
+        gap: 1.5rem;
+    }
+
+    .advisory-icon {
+        font-size: 1.5rem;
     }
 
     .advisory-text {
-        font-size: 0.95rem;
-        color: #cbd5e1;
+        font-size: 1.05rem;
+        color: #e2e8f0;
         margin-bottom: 0;
-        line-height: 1.5;
+        line-height: 1.6;
     }
 
-    .advisory-text strong {
+    .advisory-text span {
         color: var(--primary);
         font-weight: 800;
+    }
+
+    .btn-timeline {
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--text-main);
+        border: 1px solid var(--border);
+        padding: 0.75rem 1.5rem;
+        border-radius: 12px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.2s;
+    }
+
+    .btn-timeline:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: var(--text-muted);
+    }
+
+    .btn-delete {
+        background: rgba(239, 68, 68, 0.05);
+        color: #ef4444;
+        border: 1px solid rgba(239, 68, 68, 0.2);
+        padding: 0.75rem 1.25rem;
+        border-radius: 12px;
+        font-weight: 600;
+        transition: all 0.2s;
+        cursor: pointer;
+        font-size: 0.9rem;
+    }
+
+    .btn-delete:hover {
+        background: rgba(239, 68, 68, 0.1);
+        border-color: #ef4444;
+        transform: translateY(-2px);
     }
 </style>
 {% endblock %}
 
 {% block content %}
-<div class="row g-4 mb-5">
+<div class="hero-grid">
     <!-- Analysis CTA Card -->
-    <div class="col-md-6">
-        <div class="hero-card shadow-sm"
-            style="background: linear-gradient(135deg, #064e3b 0%, #0b0f19 100%); border-color: rgba(16, 185, 129, 0.3);">
-            <h2>🔬 Soil Analysis</h2>
-            <p>Predict optimal crops based on your soil profile.</p>
-            <a href="{% url 'predict' %}" class="btn btn-white">Analyze Soil</a>
-        </div>
+    <div class="hero-card">
+        <div class="card-icon">🔬</div>
+        <h2>Soil Analysis</h2>
+        <p>Predict optimal crops based on your soil profile.</p>
+        <a href="{% url 'predict' %}" class="btn-action">Analyze Soil</a>
     </div>
     <!-- Tracking CTA Card -->
-    <div class="col-md-6">
-        <div class="hero-card shadow-sm" style="background: linear-gradient(135deg, #1e293b 0%, #0b0f19 100%);">
-            <h2>📝 Track Planted Crop</h2>
-            <p>Register a crop you have already started growing.</p>
-            <a href="{% url 'add_crop' %}" class="btn btn-white">Add New Crop</a>
-        </div>
+    <div class="hero-card">
+        <div class="card-icon">📄</div>
+        <h2>Track Planted Crop</h2>
+        <p>Register a crop you have already started growing.</p>
+        <a href="{% url 'add_crop' %}" class="btn-action">Add New Crop</a>
     </div>
 </div>
 
-<div class="mb-5">
-    <div class="d-flex justify-content-between align-items-center mb-4">
-        <h3 class="fw-800 text-main mb-0" style="letter-spacing: -0.02em;">My Farm Status <span
-                class="text-muted fw-500" style="font-size: 1rem;">— {{ location }}</span></h3>
+<div class="farm-status-section">
+    <div class="section-header-flex">
+        <h3 class="farm-status-title">
+            My Farm Status
+            <span class="location-tag">— {{ location }}</span>
+        </h3>
     </div>
 
     {% for item in enriched_crops %}
     <div class="crop-card">
-        <span class="status-badge">{{ item.days }} DAYS OLD</span>
+        <span class="status-badge">{{ item.days }} days old</span>
         <h4 class="crop-title">{{ item.obj.crop_name }}</h4>
-        <div class="info-text">Sowing Date: <span class="text-main">{{ item.obj.planting_date }}</span></div>
-        <div class="info-text stage-text">Current Stage: <span class="stage-val">{{ item.stage }}</span></div>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <span class="label">Sowing Date</span>
+                <span class="value">{{ item.obj.planting_date }}</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Current Stage</span>
+                <span class="value stage-val">{{ item.stage }}</span>
+            </div>
+        </div>
 
         <div class="advisory-box">
-            <span style="font-size: 1.5rem;">💡</span>
-            <p class="advisory-text"><strong>Intelligence Advisory:</strong> {{ item.advice }}</p>
+            <div class="advisory-icon">💡</div>
+            <p class="advisory-text"><span>Intelligence Advisory:</span> {{ item.advice }}</p>
         </div>
-        <div class="mt-4 text-end">
-            <a href="{% url 'crop_detail' item.obj.id %}" class="btn btn-sm btn-light px-4 fw-700">Digital Timeline
-                →</a>
+
+        <div class="mt-4 d-flex justify-content-between align-items-center">
+            <form action="{% url 'delete_crop' item.obj.id %}" method="POST"
+                onsubmit="return confirm('Are you sure you want to delete this cultivation record?');">
+                {% csrf_token %}
+                <button type="submit" class="btn-delete">
+                    <i class="bi bi-trash3 me-2"></i>
+                    Remove Tracking
+                </button>
+            </form>
+            <a href="{% url 'crop_detail' item.obj.id %}" class="btn-timeline">Digital Timeline →</a>
         </div>
     </div>
     {% empty %}
-    <div class="card border-0 shadow-lg p-5 text-center text-muted" style="background: rgba(17, 24, 39, 0.4);">
-        <div class="opacity-25 mb-3" style="font-size: 4rem;">🚜</div>
-        <p class="h5 fw-700 mb-2">No active cultivations</p>
-        <p class="small">Register your crops to start receiving automated intelligence updates.</p>
+    <div class="card border-0 p-5 text-center text-muted" style="background: rgba(255, 255, 255, 0.02);">
+        <div class="opacity-25 mb-4" style="font-size: 4rem;">🚜</div>
+        <h5 class="fw-800 text-white mb-2">No active cultivations</h5>
+        <p class="mb-0">Register your crops to start receiving automated intelligence updates.</p>
     </div>
     {% endfor %}
 </div>
 
 {% if weather_alert %}
-<div class="alert alert-info border-0 shadow-sm d-flex align-items-center gap-4 p-4"
-    style="background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2) !important;">
+<div class="alert mt-5 border-0 shadow-sm d-flex align-items-center gap-4 p-4"
+    style="background: rgba(59, 130, 246, 0.1); border-left: 4px solid var(--secondary) !important; border-radius: 16px;">
     <span style="font-size: 2rem;">⚠️</span>
     <div>
         <h6 class="fw-800 mb-1" style="color: #93c5fd;">Regional Intelligence Alert: {{ location }}</h6>
-        <p class="mb-0 small" style="color: #bfdbfe; font-weight: 500;">{{ weather_alert }}</p>
+        <p class="mb-0 small" style="color: #bfdbfe; font-weight: 500; font-size: 0.95rem;">{{ weather_alert }}</p>
     </div>
 </div>
 {% endif %}

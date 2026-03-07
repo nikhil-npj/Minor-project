@@ -228,6 +228,9 @@ def get_weather_forecast(district):
         wind     = data.get('windspeed_10m_max', [])
 
         days = []
+        current_hour = datetime.now().hour
+        is_night = current_hour >= 18 or current_hour < 6
+
         for i, d in enumerate(dates):
             dt = datetime.strptime(d, "%Y-%m-%d")
             p  = precip[i] if i < len(precip) and precip[i] is not None else 0
@@ -236,17 +239,21 @@ def get_weather_forecast(district):
             rh = ((rh_max[i] or 0) + (rh_min[i] or 0)) / 2 if i < len(rh_max) else 0
             wn = wind[i]   if i < len(wind)   and wind[i]   is not None else 0
 
+            # Only show night icon for Today if it's currently night
+            is_today = dt.date() == today
+            icon_is_day = not (is_today and is_night)
+
             days.append({
                 'date':       d,
-                'label':      'Today' if dt.date() == today else dt.strftime('%a %d'),
-                'icon':       _weather_icon(p),
+                'label':      'Today' if is_today else dt.strftime('%a %d'),
+                'icon':       _weather_icon(p, is_day=icon_is_day),
                 'temp_max':   round(mx, 1),
                 'temp_min':   round(mn, 1),
                 'temp_avg':   round((mx + mn) / 2, 1),
                 'precip':     round(p, 1),
                 'humidity':   round(rh, 0),
                 'wind':       round(wn, 1),
-                'is_today':   dt.date() == today,
+                'is_today':   is_today,
             })
 
         return {

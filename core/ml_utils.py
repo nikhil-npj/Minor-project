@@ -33,25 +33,92 @@ def get_all_crops():
         return sorted([c.strip() for c in seed_rates_df['Crop'].unique() if isinstance(c, str)])
     return []
 
-def predict_top_crops(n, p, k, temp, humidity, ph, rainfall, top_n=3):
+# Crop Soil Signatures (Mean values from training dataset)
+# Used to ensure crops are recommended if Soil NPK/pH matches, even if weather is borderline.
+SOIL_PROFILES = {
+  "Arecanut": {"N": 60.8, "P": 47.9, "K": 48.7, "ph": 6.5},
+  "Ash gourd": {"N": 58.0, "P": 49.4, "K": 49.7, "ph": 6.5},
+  "Banana": {"N": 60.0, "P": 49.0, "K": 50.5, "ph": 6.5},
+  "Bitter gourd": {"N": 61.3, "P": 48.9, "K": 49.4, "ph": 6.5},
+  "Black Pepper": {"N": 56.8, "P": 46.6, "K": 50.3, "ph": 5.4},
+  "Black gram": {"N": 62.1, "P": 49.9, "K": 48.6, "ph": 6.5},
+  "Brinjal": {"N": 58.2, "P": 50.5, "K": 49.1, "ph": 6.5},
+  "Cardamom": {"N": 61.6, "P": 46.3, "K": 48.1, "ph": 5.5},
+  "Chilli": {"N": 59.3, "P": 52.2, "K": 49.5, "ph": 6.6},
+  "Cinnamon": {"N": 59.4, "P": 52.0, "K": 50.4, "ph": 6.5},
+  "Clove": {"N": 61.7, "P": 50.7, "K": 49.4, "ph": 6.6},
+  "Cocoa": {"N": 56.8, "P": 50.6, "K": 49.3, "ph": 6.6},
+  "Coconut": {"N": 56.8, "P": 49.6, "K": 114.7, "ph": 6.8},
+  "Coffee": {"N": 61.4, "P": 49.0, "K": 47.8, "ph": 5.5},
+  "Cowpea": {"N": 61.1, "P": 50.4, "K": 49.5, "ph": 6.5},
+  "Cucumber": {"N": 61.0, "P": 48.8, "K": 51.0, "ph": 6.5},
+  "Custard Apple": {"N": 58.8, "P": 50.8, "K": 49.9, "ph": 6.6},
+  "Ginger": {"N": 75.6, "P": 50.1, "K": 99.9, "ph": 6.0},
+  "Green gram": {"N": 60.5, "P": 49.6, "K": 51.4, "ph": 6.5},
+  "Guava": {"N": 59.6, "P": 49.4, "K": 51.8, "ph": 6.6},
+  "Jackfruit": {"N": 58.9, "P": 51.1, "K": 49.0, "ph": 6.5},
+  "Maize": {"N": 57.5, "P": 52.2, "K": 50.6, "ph": 6.5},
+  "Mango": {"N": 60.2, "P": 49.9, "K": 52.2, "ph": 6.5},
+  "Nutmeg": {"N": 59.3, "P": 49.8, "K": 52.0, "ph": 6.5},
+  "Okra": {"N": 60.8, "P": 48.6, "K": 51.2, "ph": 6.5},
+  "Papaya": {"N": 59.0, "P": 51.4, "K": 48.6, "ph": 6.5},
+  "Pineapple": {"N": 58.1, "P": 51.4, "K": 48.5, "ph": 6.5},
+  "Rice": {"N": 85.4, "P": 49.7, "K": 39.7, "ph": 6.2},
+  "Rubber": {"N": 61.5, "P": 52.5, "K": 48.8, "ph": 5.5},
+  "Sapota": {"N": 57.4, "P": 48.8, "K": 49.5, "ph": 6.4},
+  "Snake gourd": {"N": 58.1, "P": 49.5, "K": 48.9, "ph": 6.5},
+  "Tapioca": {"N": 57.4, "P": 50.2, "K": 51.8, "ph": 6.4},
+  "Tea": {"N": 58.8, "P": 50.2, "K": 49.4, "ph": 5.5},
+  "Tomato": {"N": 60.3, "P": 51.6, "K": 48.2, "ph": 6.4},
+  "Turmeric": {"N": 75.8, "P": 50.2, "K": 100.3, "ph": 6.0},
+  "Vanilla": {"N": 60.8, "P": 49.1, "K": 47.6, "ph": 6.5}
+}
+
+def predict_top_crops(n, p, k, temp, humidity, ph, rainfall, top_n=4):
     if not crop_model:
         return []
     
+    # 1. Primary AI Prediction (Climate + Soil)
     input_data = pd.DataFrame(
         [[n, p, k, temp, humidity, ph, rainfall]],
         columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall']
     )
     probs = crop_model.predict_proba(input_data)[0]
-    
-    # Get top N classes
-    class_indices = probs.argsort()[-top_n:][::-1]
     classes = crop_model.classes_
     
-    top_crops = []
-    for idx in class_indices:
-        top_crops.append(classes[idx])
-        
-    return top_crops
+    # Get initial top N candidates from ML
+    ml_candidates = [classes[idx] for idx in probs.argsort()[-top_n:][::-1]]
+    
+    # 2. Heuristic Soil Profile Override (Signature Matching)
+    # This helps when weather fallback data contradicts the user's specific soil inputs.
+    soil_matches = []
+    for crop, profile in SOIL_PROFILES.items():
+        # Simple Euclidean-ish distance for soil features
+        score = (
+            abs(n  - profile['N']) / 20 + 
+            abs(p  - profile['P']) / 20 + 
+            abs(k  - profile['K']) / 20 + 
+            abs(ph - profile['ph']) * 2
+        )
+        if score < 1.0: # Tight match threshold
+            soil_matches.append((crop, score))
+    
+    # Sort matches by score
+    soil_matches.sort(key=lambda x: x[1])
+    
+    # Merge: Prioritize Soil matches if extremely strong, then ML predictions
+    final_crops = []
+    # Add top 2 soil matches if not already in ML top
+    for crop, score in soil_matches[:2]:
+        if crop not in final_crops:
+            final_crops.append(crop)
+            
+    # Add ML candidates
+    for crop in ml_candidates:
+        if crop not in final_crops:
+            final_crops.append(crop)
+            
+    return final_crops[:top_n]
 
 def predict_yield(crop, n, p, k, temp, rain):
     if not yield_model or not yield_encoder:

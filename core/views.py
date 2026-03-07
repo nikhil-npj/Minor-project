@@ -80,7 +80,8 @@ def add_crop(request):
             return redirect('crop_detail', crop_id=crop.id)
     else:
         form = CropTrackingForm()
-    return render(request, 'core/add_crop.html', {'form': form})
+    crops = get_all_crops()
+    return render(request, 'core/add_crop.html', {'form': form, 'crops': crops})
 
 @login_required
 def crop_detail(request, crop_id):
@@ -253,8 +254,9 @@ def result(request):
                     'harvest_wx':     harvest_wx,
                 })
 
-            # Rank by Adjusted Profit
-            results.sort(key=lambda x: x['adj_profit'], reverse=True)
+            # Rank primarily by index in crops_to_evaluate (ML/Search suitability)
+            # This ensures "Best Match" for the data set/user input is ranked first.
+            results.sort(key=lambda x: crops_to_evaluate.index(x['crop']))
             
             # Add Rank index
             for i, res in enumerate(results):
@@ -293,6 +295,7 @@ def result(request):
                     'temp': temp,
                     'humidity': humidity,
                     'rainfall': rain,
+                    'ph': ph,
                 },
                 'forecast': forecast,
             })
