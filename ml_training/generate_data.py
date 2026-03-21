@@ -16,12 +16,60 @@ KERALA_CROPS = [
     'Brinjal', 'Okra', 'Tomato', 'Chilli', 'Cucumber'
 ]
 
+KERALA_SOIL_TYPES = ['Laterite', 'Sandy', 'Clayey', 'Loamy', 'Alluvial', 'Red']
+KERALA_CROPS = [
+    'Coconut', 'Rubber', 'Black Pepper', 'Cardamom', 'Coffee', 'Tea', 'Cocoa', 'Arecanut',
+    'Banana', 'Mango', 'Papaya', 'Pineapple', 'Jackfruit', 'Guava', 'Sapota', 'Custard Apple',
+    'Rice', 'Tapioca', 'Maize', 'Cowpea', 'Green gram', 'Black gram', 'Ginger', 'Turmeric',
+    'Clove', 'Nutmeg', 'Cinnamon', 'Vanilla', 'Bitter gourd', 'Snake gourd', 'Ash gourd',
+    'Brinjal', 'Okra', 'Tomato', 'Chilli', 'Cucumber'
+]
+
 # 1. Crop Recommendation Dataset
 def generate_crop_recommendation_data(n_samples=5000):
     from core.weather_utils import KERALA_DISTRICT_CLIMATE
     
     districts = list(KERALA_DISTRICT_CLIMATE.keys())
     data = []
+    
+    CROP_SOIL_MAP = {
+        'Rice': ['Clayey', 'Alluvial'],
+        'Coconut': ['Sandy', 'Laterite', 'Alluvial'],
+        'Rubber': ['Laterite', 'Red'],
+        'Black Pepper': ['Laterite', 'Red', 'Loamy'],
+        'Cardamom': ['Laterite', 'Loamy'],
+        'Coffee': ['Laterite', 'Red', 'Loamy'],
+        'Tea': ['Laterite', 'Loamy'],
+        'Cocoa': ['Laterite', 'Loamy'],
+        'Arecanut': ['Laterite', 'Alluvial', 'Loamy'],
+        'Banana': ['Alluvial', 'Loamy'],
+        'Mango': ['Laterite', 'Alluvial', 'Red'],
+        'Papaya': ['Loamy', 'Alluvial'],
+        'Pineapple': ['Laterite', 'Sandy', 'Loamy'],
+        'Jackfruit': ['Laterite', 'Red', 'Loamy'],
+        'Guava': ['Laterite', 'Alluvial'],
+        'Sapota': ['Laterite', 'Alluvial', 'Loamy'],
+        'Custard Apple': ['Laterite', 'Red', 'Sandy'],
+        'Tapioca': ['Laterite', 'Sandy', 'Red'],
+        'Maize': ['Loamy', 'Alluvial', 'Red'],
+        'Cowpea': ['Loamy', 'Sandy', 'Alluvial'],
+        'Green gram': ['Loamy', 'Alluvial'],
+        'Black gram': ['Loamy', 'Alluvial', 'Clayey'],
+        'Ginger': ['Loamy', 'Laterite'],
+        'Turmeric': ['Loamy', 'Laterite', 'Alluvial'],
+        'Clove': ['Laterite', 'Loamy'],
+        'Nutmeg': ['Laterite', 'Loamy'],
+        'Cinnamon': ['Laterite', 'Sandy'],
+        'Vanilla': ['Laterite', 'Loamy'],
+        'Bitter gourd': ['Loamy', 'Sandy', 'Alluvial'],
+        'Snake gourd': ['Loamy', 'Sandy', 'Alluvial'],
+        'Ash gourd': ['Loamy', 'Sandy', 'Alluvial'],
+        'Brinjal': ['Loamy', 'Alluvial', 'Clayey'],
+        'Okra': ['Loamy', 'Alluvial'],
+        'Tomato': ['Loamy', 'Alluvial', 'Red'],
+        'Chilli': ['Loamy', 'Alluvial', 'Red'],
+        'Cucumber': ['Loamy', 'Sandy', 'Alluvial']
+    }
     
     for _ in range(n_samples):
         district = random.choice(districts)
@@ -32,10 +80,26 @@ def generate_crop_recommendation_data(n_samples=5000):
         humidity = climate['humidity'] + random.uniform(-5, 5)
         rainfall = climate['rainfall'] / 12 + random.uniform(-20, 20)
         
-        # Default Soil Values
+        # Select realistic soil type for crop, introducing a 10% chance of random noise 
+        if random.random() < 0.9:
+            soil_type = random.choice(CROP_SOIL_MAP.get(crop, KERALA_SOIL_TYPES))
+        else:
+            soil_type = random.choice(KERALA_SOIL_TYPES)
+        
+        # Default Soil Features (Fallback)
         N, P, K, ph = random.randint(20, 100), random.randint(20, 80), random.randint(20, 80), random.uniform(5.5, 7.5)
         
-        # Crop-specific logic
+        # Broad categorization for NPK
+        if crop in ['Banana', 'Mango', 'Papaya', 'Pineapple', 'Jackfruit', 'Guava', 'Sapota', 'Custard Apple']:
+            N, P, K = random.randint(40, 80), random.randint(20, 50), random.randint(60, 120)
+        elif crop in ['Bitter gourd', 'Snake gourd', 'Ash gourd', 'Brinjal', 'Okra', 'Tomato', 'Chilli', 'Cucumber']:
+            N, P, K = random.randint(80, 140), random.randint(40, 80), random.randint(40, 80)
+        elif crop in ['Black Pepper', 'Cardamom', 'Clove', 'Nutmeg', 'Cinnamon', 'Vanilla']:
+            N, P, K = random.randint(20, 60), random.randint(20, 50), random.randint(20, 60)
+        elif crop in ['Cowpea', 'Green gram', 'Black gram']:
+            N, P, K = random.randint(10, 40), random.randint(40, 70), random.randint(20, 50)
+            
+        # Crop-specific logic overrides
         if crop == 'Rice':
             N, P, K = random.randint(70, 100), random.randint(40, 60), random.randint(30, 50)
             ph = random.uniform(5.5, 7.0)
@@ -54,9 +118,14 @@ def generate_crop_recommendation_data(n_samples=5000):
             ph = random.uniform(5.5, 8.0)
             humidity += random.uniform(5, 15) # Coastal
         
-        data.append([N, P, K, temp, humidity, ph, rainfall, crop])
+        elif crop == 'Maize':
+            N, P, K = random.randint(100, 140), random.randint(50, 80), random.randint(40, 70)
+        elif crop in ['Tapioca', 'Cocoa', 'Arecanut']:
+            N, P, K = random.randint(50, 90), random.randint(30, 60), random.randint(50, 90)
         
-    df = pd.DataFrame(data, columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall', 'label'])
+        data.append([N, P, K, temp, humidity, ph, rainfall, soil_type, crop])
+        
+    df = pd.DataFrame(data, columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall', 'soil_type', 'label'])
     df.to_csv('ml_training/datasets/crop_recommendation.csv', index=False)
     print("Generated crop_recommendation.csv")
 

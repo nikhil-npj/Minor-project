@@ -1,5 +1,6 @@
 import joblib
 import pandas as pd
+# Django Hot-Reload Trigger: Forcing Ram Cache wipe to pull latest Tea .pkl files into memory
 import os
 from django.conf import settings
 
@@ -8,6 +9,9 @@ MODEL_DIR = os.path.join(settings.BASE_DIR, 'ml_models')
 CROP_MODEL_PATH = os.path.join(MODEL_DIR, 'crop_model.pkl')
 YIELD_MODEL_PATH = os.path.join(MODEL_DIR, 'yield_model.pkl')
 YIELD_ENCODER_PATH = os.path.join(MODEL_DIR, 'yield_label_encoder.pkl')
+YIELD_ENCODER_PATH = os.path.join(MODEL_DIR, 'yield_label_encoder.pkl')
+SOIL_ENCODER_PATH = os.path.join(MODEL_DIR, 'soil_encoder.pkl')
+DISTRICT_ENCODER_PATH = os.path.join(MODEL_DIR, 'district_encoder.pkl')
 
 MARKET_HISTORY_PATH = os.path.join(settings.BASE_DIR, 'ml_training', 'datasets', 'market_history.csv')
 SEED_RATES_PATH = os.path.join(settings.BASE_DIR, 'ml_training', 'datasets', 'seed_rates.csv')
@@ -17,6 +21,8 @@ try:
     crop_model = joblib.load(CROP_MODEL_PATH)
     yield_model = joblib.load(YIELD_MODEL_PATH)
     yield_encoder = joblib.load(YIELD_ENCODER_PATH)
+    soil_encoder = joblib.load(SOIL_ENCODER_PATH)
+    district_encoder = joblib.load(DISTRICT_ENCODER_PATH)
     
     market_history_df = pd.read_csv(MARKET_HISTORY_PATH)
     seed_rates_df = pd.read_csv(SEED_RATES_PATH)
@@ -25,31 +31,119 @@ except Exception as e:
     crop_model = None
     yield_model = None
     yield_encoder = None
+    soil_encoder = None
+    district_encoder = None
     market_history_df = None
     seed_rates_df = None
+
+HILL_DISTRICTS = ['Idukki', 'Wayanad', 'Pathanamthitta']
+COASTAL_WETLANDS = ['Alappuzha']
+HIGH_ALTITUDE = ['Idukki', 'Wayanad']
+
+CROP_SOIL_MAP = {
+    'rubber': ['laterite'],
+    'coconut': ['laterite', 'sandy', 'loamy'],
+    'arecanut': ['laterite', 'clayey', 'loamy'],
+    'cashew': ['laterite'],
+    'rice': ['alluvial', 'clayey'],
+    'sugarcane': ['alluvial', 'loamy'],
+    'pepper': ['forest', 'laterite'],
+    'black pepper': ['forest', 'laterite'],
+    'cardamom': ['forest'],
+    'coffee': ['forest', 'loamy'],
+    'tea': ['forest', 'laterite'],
+    'banana': ['alluvial', 'loamy'],
+    'tomato': ['loamy', 'alluvial'],
+    'bitter gourd': ['loamy', 'alluvial']
+}
+
+DISTRICT_SOIL_PRIORITY = {
+    'Thiruvananthapuram': {'laterite': ['coconut', 'rubber'], 'sandy': ['coconut'], 'loamy': ['coconut', 'banana'], 'alluvial': ['banana']},
+    'Kollam': {'laterite': ['cashew', 'rubber'], 'sandy': ['coconut']},
+    'Pathanamthitta': {'laterite': ['rubber', 'pepper', 'black pepper'], 'forest': ['pepper', 'black pepper'], 'alluvial': ['banana']},
+    'Alappuzha': {'alluvial': ['rice'], 'clayey': ['rice'], 'sandy': ['coconut']},
+    'Kottayam': {'laterite': ['rubber', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'cardamom', 'clove', 'nutmeg']},
+    'Idukki': {'forest': ['tea', 'cardamom', 'pepper', 'coffee', 'black pepper']},
+    'Ernakulam': {'laterite': ['coconut'], 'sandy': ['coconut'], 'alluvial': ['banana'], 'loamy': ['tomato', 'bitter gourd']},
+    'Thrissur': {'alluvial': ['rice', 'banana'], 'clayey': ['rice'], 'laterite': ['coconut']},
+    'Palakkad': {'alluvial': ['rice', 'sugarcane', 'tomato'], 'clayey': ['rice'], 'loamy': ['sugarcane', 'tomato', 'bitter gourd']},
+    'Malappuram': {'laterite': ['coconut', 'arecanut'], 'sandy': ['coconut'], 'alluvial': ['banana']},
+    'Kozhikode': {'laterite': ['coconut', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'alluvial': ['banana'], 'forest': ['pepper', 'black pepper']},
+    'Wayanad': {'forest': ['tea', 'coffee', 'pepper', 'black pepper'], 'alluvial': ['rice'], 'clayey': ['rice']},
+    'Kannur': {'laterite': ['coconut', 'cashew', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'black pepper']},
+    'Kasaragod': {'laterite': ['coconut', 'arecanut', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'black pepper']}
+}
+
+def is_valid_constraint(crop_name, district, soil_type):
+    c = str(crop_name).lower().strip()
+    d = str(district).title().strip()
+    s = str(soil_type).lower().strip()
+    
+    if c in ['tea', 'coffee', 'cardamom'] and d not in HILL_DISTRICTS: return False
+    if c in ['coconut', 'rice'] and d in HIGH_ALTITUDE: return False
+    if c == 'rubber' and d in COASTAL_WETLANDS: return False
+    
+    allowed = CROP_SOIL_MAP.get(c, [])
+    if allowed and s not in allowed: return False
+    return True
 
 def get_all_crops():
     if seed_rates_df is not None:
         return sorted([c.strip() for c in seed_rates_df['Crop'].unique() if isinstance(c, str)])
     return []
 
-def predict_top_crops(n, p, k, temp, humidity, ph, rainfall, top_n=3):
-    if not crop_model:
+def predict_top_crops(n, p, k, temp, humidity, ph, rainfall, soil_type, district, top_n=3):
+    if not crop_model or not soil_encoder or not district_encoder:
         return []
     
+    try:
+        if soil_type in soil_encoder.classes_:
+            soil_encoded = soil_encoder.transform([soil_type])[0]
+        else:
+            soil_encoded = 0 # fallback
+            
+        if district in district_encoder.classes_:
+            district_encoded = district_encoder.transform([district])[0]
+        else:
+            district_encoded = 0 # fallback
+    except:
+        soil_encoded = 0
+        district_encoded = 0
+
     input_data = pd.DataFrame(
-        [[n, p, k, temp, humidity, ph, rainfall]],
-        columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall']
+        [[n, p, k, temp, humidity, ph, rainfall, soil_encoded, district_encoded]],
+        columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall', 'soil_type_encoded', 'district_encoded']
     )
     probs = crop_model.predict_proba(input_data)[0]
-    
-    # Get top N classes
-    class_indices = probs.argsort()[-top_n:][::-1]
     classes = crop_model.classes_
+    district_title = str(district).title().strip()
+    soil_lower = str(soil_type).lower().strip()
+    
+    district_map = DISTRICT_SOIL_PRIORITY.get(district_title, {})
+    priority_crops = district_map.get(soil_lower, [])
+    
+    # Enforce strict constraints and apply expert bonuses
+    for i, c_name in enumerate(classes):
+        c_lower = str(c_name).lower().strip()
+        
+        if not is_valid_constraint(c_name, district, soil_type):
+            probs[i] = 0.0
+            continue
+            
+        if c_lower in priority_crops:
+            probs[i] += 2.0  # Massive guaranteed priority boost over everything else
+            
+    # Get top N classes that are valid
+    class_indices = probs.argsort()[-top_n:][::-1]
     
     top_crops = []
     for idx in class_indices:
-        top_crops.append(classes[idx])
+        if probs[idx] > 0:
+            top_crops.append(classes[idx])
+            
+    # If constraints removed everything, fallback smoothly
+    if not top_crops and len(classes) > 0:
+        top_crops.append(classes[probs.argsort()[-1]])
         
     return top_crops
 

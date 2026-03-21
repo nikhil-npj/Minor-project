@@ -1,2593 +1,2629 @@
-Crop,Month,Year,Price_Per_Ton,Demand_Level
-Coconut,1,2021,37417.91,Medium
-Coconut,2,2021,43547.33,Medium
-Coconut,3,2021,38016.67,Medium
-Coconut,4,2021,39298.2,Medium
-Coconut,5,2021,38787.74,Medium
-Coconut,6,2021,39545.91,Medium
-Coconut,7,2021,43754.24,Medium
-Coconut,8,2021,36315.79,Medium
-Coconut,9,2021,38355.94,Medium
-Coconut,10,2021,43181.07,Medium
-Coconut,11,2021,42109.73,Medium
-Coconut,12,2021,40074.24,Medium
-Coconut,1,2022,41683.5,Medium
-Coconut,2,2022,38042.25,Medium
-Coconut,3,2022,37174.07,Medium
-Coconut,4,2022,43153.22,Medium
-Coconut,5,2022,38033.67,Medium
-Coconut,6,2022,41568.44,Medium
-Coconut,7,2022,40073.7,Medium
-Coconut,8,2022,39362.71,Medium
-Coconut,9,2022,38834.42,Medium
-Coconut,10,2022,40191.12,Medium
-Coconut,11,2022,41652.71,Medium
-Coconut,12,2022,41954.19,Medium
-Coconut,1,2023,39243.31,Medium
-Coconut,2,2023,42514.5,Medium
-Coconut,3,2023,38868.5,Medium
-Coconut,4,2023,37658.73,Medium
-Coconut,5,2023,43190.05,Medium
-Coconut,6,2023,43086.82,Medium
-Coconut,7,2023,42951.29,Medium
-Coconut,8,2023,41586.64,Medium
-Coconut,9,2023,40942.45,Medium
-Coconut,10,2023,36702.17,Medium
-Coconut,11,2023,38300.28,Medium
-Coconut,12,2023,42751.16,Medium
-Coconut,1,2024,36316.32,Medium
-Coconut,2,2024,39596.05,Medium
-Coconut,3,2024,42381.03,Medium
-Coconut,4,2024,43484.23,Medium
-Coconut,5,2024,43956.05,Medium
-Coconut,6,2024,41987.57,Medium
-Coconut,7,2024,36279.22,Medium
-Coconut,8,2024,43386.11,Medium
-Coconut,9,2024,40231.59,Medium
-Coconut,10,2024,42415.7,Medium
-Coconut,11,2024,36145.68,Medium
-Coconut,12,2024,36391.56,Medium
-Coconut,1,2025,38787.46,Medium
-Coconut,2,2025,42820.7,Medium
-Coconut,3,2025,41161.45,Medium
-Coconut,4,2025,39481.63,Medium
-Coconut,5,2025,40766.99,Medium
-Coconut,6,2025,37934.23,Medium
-Coconut,7,2025,40978.25,Medium
-Coconut,8,2025,37103.73,Medium
-Coconut,9,2025,40150.74,Medium
-Coconut,10,2025,41596.72,Medium
-Coconut,11,2025,40684.1,Medium
-Coconut,12,2025,40313.74,Medium
-Coconut,1,2026,38235.17,Medium
-Coconut,2,2026,38189.01,Medium
-Coconut,3,2026,42052.69,Medium
-Coconut,4,2026,43322.82,Medium
-Coconut,5,2026,41243.87,Medium
-Coconut,6,2026,41191.14,Medium
-Coconut,7,2026,40428.31,Medium
-Coconut,8,2026,38199.91,Medium
-Coconut,9,2026,39643.12,Medium
-Coconut,10,2026,40666.44,Medium
-Coconut,11,2026,37415.4,Medium
-Coconut,12,2026,41648.44,Medium
-Rubber,1,2021,151703.61,Medium
-Rubber,2,2021,171020.75,Medium
-Rubber,3,2021,146814.77,Medium
-Rubber,4,2021,175791.43,Medium
-Rubber,5,2021,150301.25,Medium
-Rubber,6,2021,173611.32,Medium
-Rubber,7,2021,149119.23,Medium
-Rubber,8,2021,160017.85,Medium
-Rubber,9,2021,170123.78,Medium
-Rubber,10,2021,151393.08,Medium
-Rubber,11,2021,174990.01,Medium
-Rubber,12,2021,175420.74,Medium
-Rubber,1,2022,174687.32,Medium
-Rubber,2,2022,149255.34,Medium
-Rubber,3,2022,171240.87,Medium
-Rubber,4,2022,147830.73,Medium
-Rubber,5,2022,162281.88,Medium
-Rubber,6,2022,146615.17,Medium
-Rubber,7,2022,164979.65,Medium
-Rubber,8,2022,164578.72,Medium
-Rubber,9,2022,157470.36,Medium
-Rubber,10,2022,169689.92,Medium
-Rubber,11,2022,145495.65,Medium
-Rubber,12,2022,166528.7,Medium
-Rubber,1,2023,172797.5,Medium
-Rubber,2,2023,148012.29,Medium
-Rubber,3,2023,151227.91,Medium
-Rubber,4,2023,169702.43,Medium
-Rubber,5,2023,151966.12,Medium
-Rubber,6,2023,145890.11,Medium
-Rubber,7,2023,170613.1,Medium
-Rubber,8,2023,163589.49,Medium
-Rubber,9,2023,167947.59,Medium
-Rubber,10,2023,165058.48,Medium
-Rubber,11,2023,157112.97,Medium
-Rubber,12,2023,144221.22,Medium
-Rubber,1,2024,173744.15,Medium
-Rubber,2,2024,144514.35,Medium
-Rubber,3,2024,165897.81,Medium
-Rubber,4,2024,150203.56,Medium
-Rubber,5,2024,172313.69,Medium
-Rubber,6,2024,154826.67,Medium
-Rubber,7,2024,146153.42,Medium
-Rubber,8,2024,167028.38,Medium
-Rubber,9,2024,152650.8,Medium
-Rubber,10,2024,149471.21,Medium
-Rubber,11,2024,146809.17,Medium
-Rubber,12,2024,162999.35,Medium
-Rubber,1,2025,173762.9,Medium
-Rubber,2,2025,172625.1,Medium
-Rubber,3,2025,151155.09,Medium
-Rubber,4,2025,158319.37,Medium
-Rubber,5,2025,160231.78,Medium
-Rubber,6,2025,156145.48,Medium
-Rubber,7,2025,171477.59,Medium
-Rubber,8,2025,155618.21,Medium
-Rubber,9,2025,166372.11,Medium
-Rubber,10,2025,175146.41,Medium
-Rubber,11,2025,167401.02,Medium
-Rubber,12,2025,160416.95,Medium
-Rubber,1,2026,161730.34,Medium
-Rubber,2,2026,168352.72,Medium
-Rubber,3,2026,161438.72,Medium
-Rubber,4,2026,158254.99,Medium
-Rubber,5,2026,156054.08,Medium
-Rubber,6,2026,167984.36,Medium
-Rubber,7,2026,163146.47,Medium
-Rubber,8,2026,146218.24,Medium
-Rubber,9,2026,159356.06,Medium
-Rubber,10,2026,165709.82,Medium
-Rubber,11,2026,148936.42,Medium
-Rubber,12,2026,161797.8,Medium
-Black Pepper,1,2021,547048.49,Medium
-Black Pepper,2,2021,450549.96,Medium
-Black Pepper,3,2021,463145.73,Medium
-Black Pepper,4,2021,466988.09,Medium
-Black Pepper,5,2021,525881.43,Medium
-Black Pepper,6,2021,537636.24,Medium
-Black Pepper,7,2021,499336.97,Medium
-Black Pepper,8,2021,473577.75,Medium
-Black Pepper,9,2021,454559.21,Medium
-Black Pepper,10,2021,468623.12,Medium
-Black Pepper,11,2021,525723.16,Medium
-Black Pepper,12,2021,532561.25,Medium
-Black Pepper,1,2022,504271.41,Medium
-Black Pepper,2,2022,470593.96,Medium
-Black Pepper,3,2022,542647.52,Medium
-Black Pepper,4,2022,477700.13,Medium
-Black Pepper,5,2022,512497.24,Medium
-Black Pepper,6,2022,490571.33,Medium
-Black Pepper,7,2022,548497.39,Medium
-Black Pepper,8,2022,503231.39,Medium
-Black Pepper,9,2022,479891.47,Medium
-Black Pepper,10,2022,512318.33,Medium
-Black Pepper,11,2022,501238.48,Medium
-Black Pepper,12,2022,502895.8,Medium
-Black Pepper,1,2023,500688.54,Medium
-Black Pepper,2,2023,538761.0,Medium
-Black Pepper,3,2023,512525.79,Medium
-Black Pepper,4,2023,456608.37,Medium
-Black Pepper,5,2023,457225.22,Medium
-Black Pepper,6,2023,538377.14,Medium
-Black Pepper,7,2023,539495.29,Medium
-Black Pepper,8,2023,490828.58,Medium
-Black Pepper,9,2023,453293.4,Medium
-Black Pepper,10,2023,493378.67,Medium
-Black Pepper,11,2023,520123.53,Medium
-Black Pepper,12,2023,452136.18,Medium
-Black Pepper,1,2024,453841.12,Medium
-Black Pepper,2,2024,517300.65,Medium
-Black Pepper,3,2024,452674.45,Medium
-Black Pepper,4,2024,489628.12,Medium
-Black Pepper,5,2024,525055.01,Medium
-Black Pepper,6,2024,548354.53,Medium
-Black Pepper,7,2024,461348.27,Medium
-Black Pepper,8,2024,531657.63,Medium
-Black Pepper,9,2024,479780.09,Medium
-Black Pepper,10,2024,475731.12,Medium
-Black Pepper,11,2024,504117.51,Medium
-Black Pepper,12,2024,525449.48,Medium
-Black Pepper,1,2025,495054.35,Medium
-Black Pepper,2,2025,512339.6,Medium
-Black Pepper,3,2025,511099.19,Medium
-Black Pepper,4,2025,515339.76,Medium
-Black Pepper,5,2025,450660.19,Medium
-Black Pepper,6,2025,543777.17,Medium
-Black Pepper,7,2025,478750.76,Medium
-Black Pepper,8,2025,533096.09,Medium
-Black Pepper,9,2025,511841.1,Medium
-Black Pepper,10,2025,496504.41,Medium
-Black Pepper,11,2025,498989.48,Medium
-Black Pepper,12,2025,538256.51,Medium
-Black Pepper,1,2026,452205.97,Medium
-Black Pepper,2,2026,454277.88,Medium
-Black Pepper,3,2026,486774.39,Medium
-Black Pepper,4,2026,530459.97,Medium
-Black Pepper,5,2026,515184.97,Medium
-Black Pepper,6,2026,507566.9,Medium
-Black Pepper,7,2026,485902.62,Medium
-Black Pepper,8,2026,524401.99,Medium
-Black Pepper,9,2026,495923.6,Medium
-Black Pepper,10,2026,501640.69,Medium
-Black Pepper,11,2026,531159.29,Medium
-Black Pepper,12,2026,466842.33,Medium
-Cardamom,1,2021,1214564.9,Medium
-Cardamom,2,2021,1081742.5,Medium
-Cardamom,3,2021,1163081.43,Medium
-Cardamom,4,2021,1100674.56,Medium
-Cardamom,5,2021,1285486.34,Medium
-Cardamom,6,2021,1128012.79,Medium
-Cardamom,7,2021,1207269.17,Medium
-Cardamom,8,2021,1172548.11,Medium
-Cardamom,9,2021,1142089.18,Medium
-Cardamom,10,2021,1311893.9,Medium
-Cardamom,11,2021,1282412.83,Medium
-Cardamom,12,2021,1147695.07,Medium
-Cardamom,1,2022,1183939.16,Medium
-Cardamom,2,2022,1193169.78,Medium
-Cardamom,3,2022,1286984.27,Medium
-Cardamom,4,2022,1214525.86,Medium
-Cardamom,5,2022,1119186.57,Medium
-Cardamom,6,2022,1164433.29,Medium
-Cardamom,7,2022,1299172.05,Medium
-Cardamom,8,2022,1216422.91,Medium
-Cardamom,9,2022,1266718.15,Medium
-Cardamom,10,2022,1163800.63,Medium
-Cardamom,11,2022,1298637.74,Medium
-Cardamom,12,2022,1220577.58,Medium
-Cardamom,1,2023,1241035.87,Medium
-Cardamom,2,2023,1282817.82,Medium
-Cardamom,3,2023,1156664.23,Medium
-Cardamom,4,2023,1137793.92,Medium
-Cardamom,5,2023,1133420.18,Medium
-Cardamom,6,2023,1120841.34,Medium
-Cardamom,7,2023,1301626.27,Medium
-Cardamom,8,2023,1248722.82,Medium
-Cardamom,9,2023,1247206.17,Medium
-Cardamom,10,2023,1095511.86,Medium
-Cardamom,11,2023,1287525.91,Medium
-Cardamom,12,2023,1144154.64,Medium
-Cardamom,1,2024,1296643.61,Medium
-Cardamom,2,2024,1284573.89,Medium
-Cardamom,3,2024,1149497.49,Medium
-Cardamom,4,2024,1198870.57,Medium
-Cardamom,5,2024,1128591.67,Medium
-Cardamom,6,2024,1146201.57,Medium
-Cardamom,7,2024,1168266.32,Medium
-Cardamom,8,2024,1167957.8,Medium
-Cardamom,9,2024,1276345.98,Medium
-Cardamom,10,2024,1274340.74,Medium
-Cardamom,11,2024,1083048.03,Medium
-Cardamom,12,2024,1259619.92,Medium
-Cardamom,1,2025,1097661.83,Medium
-Cardamom,2,2025,1237368.52,Medium
-Cardamom,3,2025,1279739.31,Medium
-Cardamom,4,2025,1090059.52,Medium
-Cardamom,5,2025,1104652.47,Medium
-Cardamom,6,2025,1109031.29,Medium
-Cardamom,7,2025,1218225.56,Medium
-Cardamom,8,2025,1194608.02,Medium
-Cardamom,9,2025,1246241.1,Medium
-Cardamom,10,2025,1131537.8,Medium
-Cardamom,11,2025,1163079.17,Medium
-Cardamom,12,2025,1319820.58,Medium
-Cardamom,1,2026,1303860.63,Medium
-Cardamom,2,2026,1124586.56,Medium
-Cardamom,3,2026,1208245.22,Medium
-Cardamom,4,2026,1193644.22,Medium
-Cardamom,5,2026,1318128.94,Medium
-Cardamom,6,2026,1135556.97,Medium
-Cardamom,7,2026,1319692.41,Medium
-Cardamom,8,2026,1207305.8,Medium
-Cardamom,9,2026,1236461.64,Medium
-Cardamom,10,2026,1086498.76,Medium
-Cardamom,11,2026,1233098.89,Medium
-Cardamom,12,2026,1085633.23,Medium
-Coffee,1,2021,196937.3,Medium
-Coffee,2,2021,195329.92,Medium
-Coffee,3,2021,166376.98,Medium
-Coffee,4,2021,169742.95,Medium
-Coffee,5,2021,165778.23,Medium
-Coffee,6,2021,168288.5,Medium
-Coffee,7,2021,165250.98,Medium
-Coffee,8,2021,165554.92,Medium
-Coffee,9,2021,179834.18,Medium
-Coffee,10,2021,189201.75,Medium
-Coffee,11,2021,166979.97,Medium
-Coffee,12,2021,194755.47,Medium
-Coffee,1,2022,183139.13,Medium
-Coffee,2,2022,182430.84,Medium
-Coffee,3,2022,183544.65,Medium
-Coffee,4,2022,165644.7,Medium
-Coffee,5,2022,166190.1,Medium
-Coffee,6,2022,197845.94,Medium
-Coffee,7,2022,190173.13,Medium
-Coffee,8,2022,177259.45,Medium
-Coffee,9,2022,183989.35,Medium
-Coffee,10,2022,195216.32,Medium
-Coffee,11,2022,165210.62,Medium
-Coffee,12,2022,193132.19,Medium
-Coffee,1,2023,166376.18,Medium
-Coffee,2,2023,193975.35,Medium
-Coffee,3,2023,185545.03,Medium
-Coffee,4,2023,162808.68,Medium
-Coffee,5,2023,179569.28,Medium
-Coffee,6,2023,164265.02,Medium
-Coffee,7,2023,164925.76,Medium
-Coffee,8,2023,194062.79,Medium
-Coffee,9,2023,196346.23,Medium
-Coffee,10,2023,187249.71,Medium
-Coffee,11,2023,187819.4,Medium
-Coffee,12,2023,187810.68,Medium
-Coffee,1,2024,190586.91,Medium
-Coffee,2,2024,184506.58,Medium
-Coffee,3,2024,162011.9,Medium
-Coffee,4,2024,188100.31,Medium
-Coffee,5,2024,163946.73,Medium
-Coffee,6,2024,183038.12,Medium
-Coffee,7,2024,190910.36,Medium
-Coffee,8,2024,167541.2,Medium
-Coffee,9,2024,188603.09,Medium
-Coffee,10,2024,162037.08,Medium
-Coffee,11,2024,173174.56,Medium
-Coffee,12,2024,191399.72,Medium
-Coffee,1,2025,185499.05,Medium
-Coffee,2,2025,193945.84,Medium
-Coffee,3,2025,167375.93,Medium
-Coffee,4,2025,187720.28,Medium
-Coffee,5,2025,196628.35,Medium
-Coffee,6,2025,181446.02,Medium
-Coffee,7,2025,194711.32,Medium
-Coffee,8,2025,194242.15,Medium
-Coffee,9,2025,187723.91,Medium
-Coffee,10,2025,178364.99,Medium
-Coffee,11,2025,170596.04,Medium
-Coffee,12,2025,192722.53,Medium
-Coffee,1,2026,182224.39,Medium
-Coffee,2,2026,192727.56,Medium
-Coffee,3,2026,175075.25,Medium
-Coffee,4,2026,193674.22,Medium
-Coffee,5,2026,185285.99,Medium
-Coffee,6,2026,193149.08,Medium
-Coffee,7,2026,167295.78,Medium
-Coffee,8,2026,170446.47,Medium
-Coffee,9,2026,184711.15,Medium
-Coffee,10,2026,168080.33,Medium
-Coffee,11,2026,177560.47,Medium
-Coffee,12,2026,175799.1,Medium
-Tea,1,2021,139966.78,Medium
-Tea,2,2021,131314.73,Medium
-Tea,3,2021,130039.74,Medium
-Tea,4,2021,126524.06,Medium
-Tea,5,2021,138288.03,Medium
-Tea,6,2021,140465.9,Medium
-Tea,7,2021,128439.46,Medium
-Tea,8,2021,152745.22,Medium
-Tea,9,2021,136977.7,Medium
-Tea,10,2021,146958.38,Medium
-Tea,11,2021,141161.96,Medium
-Tea,12,2021,128949.01,Medium
-Tea,1,2022,136595.02,Medium
-Tea,2,2022,151291.1,Medium
-Tea,3,2022,138529.78,Medium
-Tea,4,2022,142972.14,Medium
-Tea,5,2022,135976.29,Medium
-Tea,6,2022,126030.6,Medium
-Tea,7,2022,139932.91,Medium
-Tea,8,2022,152794.91,Medium
-Tea,9,2022,129536.06,Medium
-Tea,10,2022,149663.12,Medium
-Tea,11,2022,135732.45,Medium
-Tea,12,2022,151416.51,Medium
-Tea,1,2023,127884.33,Medium
-Tea,2,2023,142818.76,Medium
-Tea,3,2023,135795.13,Medium
-Tea,4,2023,132796.13,Medium
-Tea,5,2023,132573.7,Medium
-Tea,6,2023,128630.29,Medium
-Tea,7,2023,149458.42,Medium
-Tea,8,2023,128217.96,Medium
-Tea,9,2023,128923.19,Medium
-Tea,10,2023,152826.58,Medium
-Tea,11,2023,126556.73,Medium
-Tea,12,2023,133597.72,Medium
-Tea,1,2024,148483.86,Medium
-Tea,2,2024,150162.97,Medium
-Tea,3,2024,148013.77,Medium
-Tea,4,2024,138757.15,Medium
-Tea,5,2024,128508.64,Medium
-Tea,6,2024,147644.48,Medium
-Tea,7,2024,153114.47,Medium
-Tea,8,2024,133072.11,Medium
-Tea,9,2024,137560.41,Medium
-Tea,10,2024,149802.54,Medium
-Tea,11,2024,142601.3,Medium
-Tea,12,2024,138092.51,Medium
-Tea,1,2025,126781.93,Medium
-Tea,2,2025,145447.22,Medium
-Tea,3,2025,135034.15,Medium
-Tea,4,2025,144904.34,Medium
-Tea,5,2025,140796.4,Medium
-Tea,6,2025,143183.72,Medium
-Tea,7,2025,142174.21,Medium
-Tea,8,2025,131204.15,Medium
-Tea,9,2025,131855.21,Medium
-Tea,10,2025,126553.32,Medium
-Tea,11,2025,145907.5,Medium
-Tea,12,2025,139440.42,Medium
-Tea,1,2026,128326.93,Medium
-Tea,2,2026,141528.34,Medium
-Tea,3,2026,149573.39,Medium
-Tea,4,2026,145184.2,Medium
-Tea,5,2026,140722.38,Medium
-Tea,6,2026,147712.4,Medium
-Tea,7,2026,131068.18,Medium
-Tea,8,2026,145864.69,Medium
-Tea,9,2026,147325.45,Medium
-Tea,10,2026,151338.05,Medium
-Tea,11,2026,152539.91,Medium
-Tea,12,2026,139927.95,Medium
-Cocoa,1,2021,236846.09,Medium
-Cocoa,2,2021,210820.82,Medium
-Cocoa,3,2021,203059.42,Medium
-Cocoa,4,2021,214629.91,Medium
-Cocoa,5,2021,224815.03,Medium
-Cocoa,6,2021,210322.35,Medium
-Cocoa,7,2021,214025.66,Medium
-Cocoa,8,2021,225722.99,Medium
-Cocoa,9,2021,228243.43,Medium
-Cocoa,10,2021,205375.49,Medium
-Cocoa,11,2021,236040.18,Medium
-Cocoa,12,2021,215882.59,Medium
-Cocoa,1,2022,204952.85,Medium
-Cocoa,2,2022,228224.57,Medium
-Cocoa,3,2022,222040.41,Medium
-Cocoa,4,2022,236385.13,Medium
-Cocoa,5,2022,232016.53,Medium
-Cocoa,6,2022,217983.38,Medium
-Cocoa,7,2022,224248.55,Medium
-Cocoa,8,2022,235015.85,Medium
-Cocoa,9,2022,233180.68,Medium
-Cocoa,10,2022,236433.27,Medium
-Cocoa,11,2022,198600.38,Medium
-Cocoa,12,2022,200357.42,Medium
-Cocoa,1,2023,207606.24,Medium
-Cocoa,2,2023,211311.34,Medium
-Cocoa,3,2023,200138.52,Medium
-Cocoa,4,2023,203841.15,Medium
-Cocoa,5,2023,207744.79,Medium
-Cocoa,6,2023,232129.22,Medium
-Cocoa,7,2023,208402.09,Medium
-Cocoa,8,2023,210562.76,Medium
-Cocoa,9,2023,228007.83,Medium
-Cocoa,10,2023,236335.83,Medium
-Cocoa,11,2023,234883.06,Medium
-Cocoa,12,2023,241095.18,Medium
-Cocoa,1,2024,239632.81,Medium
-Cocoa,2,2024,199407.56,Medium
-Cocoa,3,2024,214698.47,Medium
-Cocoa,4,2024,200056.92,Medium
-Cocoa,5,2024,240312.11,Medium
-Cocoa,6,2024,214306.25,Medium
-Cocoa,7,2024,225162.27,Medium
-Cocoa,8,2024,210566.64,Medium
-Cocoa,9,2024,227599.73,Medium
-Cocoa,10,2024,214985.95,Medium
-Cocoa,11,2024,211194.86,Medium
-Cocoa,12,2024,221210.5,Medium
-Cocoa,1,2025,199444.65,Medium
-Cocoa,2,2025,200070.43,Medium
-Cocoa,3,2025,213451.08,Medium
-Cocoa,4,2025,205390.75,Medium
-Cocoa,5,2025,221614.3,Medium
-Cocoa,6,2025,225720.67,Medium
-Cocoa,7,2025,218549.51,Medium
-Cocoa,8,2025,202307.22,Medium
-Cocoa,9,2025,202520.09,Medium
-Cocoa,10,2025,241279.22,Medium
-Cocoa,11,2025,202740.29,Medium
-Cocoa,12,2025,205387.7,Medium
-Cocoa,1,2026,236773.22,Medium
-Cocoa,2,2026,201268.52,Medium
-Cocoa,3,2026,232699.31,Medium
-Cocoa,4,2026,223996.68,Medium
-Cocoa,5,2026,227150.58,Medium
-Cocoa,6,2026,223091.59,Medium
-Cocoa,7,2026,202173.85,Medium
-Cocoa,8,2026,208899.01,Medium
-Cocoa,9,2026,232845.77,Medium
-Cocoa,10,2026,200781.58,Medium
-Cocoa,11,2026,232050.42,Medium
-Cocoa,12,2026,229124.44,Medium
-Arecanut,1,2021,494441.23,Medium
-Arecanut,2,2021,433399.29,Medium
-Arecanut,3,2021,436355.46,Medium
-Arecanut,4,2021,486518.94,Medium
-Arecanut,5,2021,470129.99,Medium
-Arecanut,6,2021,477194.17,Medium
-Arecanut,7,2021,438139.36,Medium
-Arecanut,8,2021,430589.09,Medium
-Arecanut,9,2021,468004.24,Medium
-Arecanut,10,2021,440821.0,Medium
-Arecanut,11,2021,439992.68,Medium
-Arecanut,12,2021,464207.1,Medium
-Arecanut,1,2022,420562.9,Medium
-Arecanut,2,2022,453214.88,Medium
-Arecanut,3,2022,427488.88,Medium
-Arecanut,4,2022,436363.37,Medium
-Arecanut,5,2022,470223.06,Medium
-Arecanut,6,2022,478396.78,Medium
-Arecanut,7,2022,467968.39,Medium
-Arecanut,8,2022,482932.7,Medium
-Arecanut,9,2022,483230.89,Medium
-Arecanut,10,2022,470406.64,Medium
-Arecanut,11,2022,475903.52,Medium
-Arecanut,12,2022,488911.71,Medium
-Arecanut,1,2023,428816.84,Medium
-Arecanut,2,2023,440940.94,Medium
-Arecanut,3,2023,427120.14,Medium
-Arecanut,4,2023,444155.15,Medium
-Arecanut,5,2023,465001.52,Medium
-Arecanut,6,2023,467620.04,Medium
-Arecanut,7,2023,482874.61,Medium
-Arecanut,8,2023,480185.28,Medium
-Arecanut,9,2023,437100.92,Medium
-Arecanut,10,2023,466666.49,Medium
-Arecanut,11,2023,407505.59,Medium
-Arecanut,12,2023,414791.61,Medium
-Arecanut,1,2024,435541.72,Medium
-Arecanut,2,2024,410605.18,Medium
-Arecanut,3,2024,418545.32,Medium
-Arecanut,4,2024,456688.4,Medium
-Arecanut,5,2024,434115.29,Medium
-Arecanut,6,2024,489264.24,Medium
-Arecanut,7,2024,447384.17,Medium
-Arecanut,8,2024,441998.68,Medium
-Arecanut,9,2024,427497.44,Medium
-Arecanut,10,2024,471071.25,Medium
-Arecanut,11,2024,480487.86,Medium
-Arecanut,12,2024,438522.33,Medium
-Arecanut,1,2025,423312.37,Medium
-Arecanut,2,2025,482533.87,Medium
-Arecanut,3,2025,414779.03,Medium
-Arecanut,4,2025,413467.66,Medium
-Arecanut,5,2025,467715.93,Medium
-Arecanut,6,2025,481016.74,Medium
-Arecanut,7,2025,467775.9,Medium
-Arecanut,8,2025,472200.33,Medium
-Arecanut,9,2025,413653.01,Medium
-Arecanut,10,2025,406043.15,Medium
-Arecanut,11,2025,450715.69,Medium
-Arecanut,12,2025,449059.22,Medium
-Arecanut,1,2026,425567.55,Medium
-Arecanut,2,2026,467797.93,Medium
-Arecanut,3,2026,436084.65,Medium
-Arecanut,4,2026,414721.54,Medium
-Arecanut,5,2026,477875.36,Medium
-Arecanut,6,2026,426328.43,Medium
-Arecanut,7,2026,475276.19,Medium
-Arecanut,8,2026,466377.64,Medium
-Arecanut,9,2026,485999.72,Medium
-Arecanut,10,2026,474521.5,Medium
-Arecanut,11,2026,472670.88,Medium
-Arecanut,12,2026,405992.57,Medium
-Banana,1,2021,23970.78,Medium
-Banana,2,2021,23418.71,Medium
-Banana,3,2021,22705.65,Medium
-Banana,4,2021,25340.69,Medium
-Banana,5,2021,24720.2,Medium
-Banana,6,2021,25024.31,Medium
-Banana,7,2021,27386.19,Medium
-Banana,8,2021,34306.41,High
-Banana,9,2021,23075.47,Medium
-Banana,10,2021,27360.83,Medium
-Banana,11,2021,27028.85,Medium
-Banana,12,2021,26397.4,Medium
-Banana,1,2022,24119.8,Medium
-Banana,2,2022,23870.48,Medium
-Banana,3,2022,24055.87,Medium
-Banana,4,2022,26267.49,Medium
-Banana,5,2022,24406.23,Medium
-Banana,6,2022,25742.99,Medium
-Banana,7,2022,26635.16,Medium
-Banana,8,2022,37299.74,High
-Banana,9,2022,22824.4,Medium
-Banana,10,2022,25475.69,Medium
-Banana,11,2022,27397.35,Medium
-Banana,12,2022,24467.86,Medium
-Banana,1,2023,23862.59,Medium
-Banana,2,2023,27461.41,Medium
-Banana,3,2023,27004.02,Medium
-Banana,4,2023,23998.36,Medium
-Banana,5,2023,23291.45,Medium
-Banana,6,2023,24606.39,Medium
-Banana,7,2023,24708.02,Medium
-Banana,8,2023,32104.28,High
-Banana,9,2023,25852.36,Medium
-Banana,10,2023,25938.68,Medium
-Banana,11,2023,26812.87,Medium
-Banana,12,2023,27497.0,Medium
-Banana,1,2024,22549.82,Medium
-Banana,2,2024,24644.88,Medium
-Banana,3,2024,26327.34,Medium
-Banana,4,2024,24041.16,Medium
-Banana,5,2024,26410.94,Medium
-Banana,6,2024,22924.35,Medium
-Banana,7,2024,25152.17,Medium
-Banana,8,2024,36286.97,High
-Banana,9,2024,23831.25,Medium
-Banana,10,2024,27044.58,Medium
-Banana,11,2024,26280.16,Medium
-Banana,12,2024,24866.91,Medium
-Banana,1,2025,26222.68,Medium
-Banana,2,2025,23898.2,Medium
-Banana,3,2025,24821.1,Medium
-Banana,4,2025,26668.53,Medium
-Banana,5,2025,27117.57,Medium
-Banana,6,2025,24103.65,Medium
-Banana,7,2025,25059.44,Medium
-Banana,8,2025,33959.34,High
-Banana,9,2025,24123.31,Medium
-Banana,10,2025,23320.21,Medium
-Banana,11,2025,27358.4,Medium
-Banana,12,2025,25501.53,Medium
-Banana,1,2026,26627.05,Medium
-Banana,2,2026,24237.69,Medium
-Banana,3,2026,23260.5,Medium
-Banana,4,2026,24148.61,Medium
-Banana,5,2026,23313.84,Medium
-Banana,6,2026,24724.86,Medium
-Banana,7,2026,25363.32,Medium
-Banana,8,2026,37766.39,High
-Banana,9,2026,24293.97,Medium
-Banana,10,2026,26390.81,Medium
-Banana,11,2026,26201.1,Medium
-Banana,12,2026,25178.49,Medium
-Mango,1,2021,57195.27,Medium
-Mango,2,2021,58886.48,Medium
-Mango,3,2021,59687.51,Medium
-Mango,4,2021,39850.51,High
-Mango,5,2021,40116.01,High
-Mango,6,2021,54874.27,Medium
-Mango,7,2021,64234.46,Medium
-Mango,8,2021,65064.17,Medium
-Mango,9,2021,57642.68,Medium
-Mango,10,2021,64091.3,Medium
-Mango,11,2021,64618.49,Medium
-Mango,12,2021,58374.76,Medium
-Mango,1,2022,54867.16,Medium
-Mango,2,2022,54173.49,Medium
-Mango,3,2022,57360.65,Medium
-Mango,4,2022,46018.75,High
-Mango,5,2022,40316.8,High
-Mango,6,2022,65101.16,Medium
-Mango,7,2022,59926.51,Medium
-Mango,8,2022,59154.12,Medium
-Mango,9,2022,60469.64,Medium
-Mango,10,2022,63810.67,Medium
-Mango,11,2022,55394.98,Medium
-Mango,12,2022,64553.41,Medium
-Mango,1,2023,59544.71,Medium
-Mango,2,2023,61302.92,Medium
-Mango,3,2023,65633.4,Medium
-Mango,4,2023,41661.55,High
-Mango,5,2023,44577.6,High
-Mango,6,2023,54064.73,Medium
-Mango,7,2023,63246.57,Medium
-Mango,8,2023,57018.17,Medium
-Mango,9,2023,60559.09,Medium
-Mango,10,2023,57919.08,Medium
-Mango,11,2023,63448.59,Medium
-Mango,12,2023,55858.19,Medium
-Mango,1,2024,60384.9,Medium
-Mango,2,2024,56038.7,Medium
-Mango,3,2024,56595.82,Medium
-Mango,4,2024,43804.69,High
-Mango,5,2024,40586.4,High
-Mango,6,2024,55774.67,Medium
-Mango,7,2024,63236.7,Medium
-Mango,8,2024,59703.46,Medium
-Mango,9,2024,65244.61,Medium
-Mango,10,2024,54316.98,Medium
-Mango,11,2024,55615.85,Medium
-Mango,12,2024,59463.12,Medium
-Mango,1,2025,61914.92,Medium
-Mango,2,2025,60418.96,Medium
-Mango,3,2025,58558.57,Medium
-Mango,4,2025,38902.09,High
-Mango,5,2025,45093.69,High
-Mango,6,2025,56797.99,Medium
-Mango,7,2025,62101.45,Medium
-Mango,8,2025,63791.82,Medium
-Mango,9,2025,59037.92,Medium
-Mango,10,2025,57443.08,Medium
-Mango,11,2025,54216.78,Medium
-Mango,12,2025,62781.27,Medium
-Mango,1,2026,57963.4,Medium
-Mango,2,2026,62661.23,Medium
-Mango,3,2026,56820.22,Medium
-Mango,4,2026,45417.24,High
-Mango,5,2026,44968.13,High
-Mango,6,2026,59667.59,Medium
-Mango,7,2026,58037.6,Medium
-Mango,8,2026,63335.79,Medium
-Mango,9,2026,59973.3,Medium
-Mango,10,2026,58096.09,Medium
-Mango,11,2026,57674.39,Medium
-Mango,12,2026,64084.06,Medium
-Papaya,1,2021,20903.18,Medium
-Papaya,2,2021,20667.17,Medium
-Papaya,3,2021,19706.25,Medium
-Papaya,4,2021,19396.99,Medium
-Papaya,5,2021,20986.6,Medium
-Papaya,6,2021,21493.07,Medium
-Papaya,7,2021,21314.01,Medium
-Papaya,8,2021,19614.94,Medium
-Papaya,9,2021,19608.92,Medium
-Papaya,10,2021,21836.34,Medium
-Papaya,11,2021,19303.8,Medium
-Papaya,12,2021,21623.71,Medium
-Papaya,1,2022,19523.72,Medium
-Papaya,2,2022,20732.8,Medium
-Papaya,3,2022,19551.8,Medium
-Papaya,4,2022,20187.36,Medium
-Papaya,5,2022,20107.88,Medium
-Papaya,6,2022,18050.51,Medium
-Papaya,7,2022,20495.98,Medium
-Papaya,8,2022,18837.27,Medium
-Papaya,9,2022,21052.53,Medium
-Papaya,10,2022,21226.0,Medium
-Papaya,11,2022,18742.39,Medium
-Papaya,12,2022,19802.92,Medium
-Papaya,1,2023,18130.14,Medium
-Papaya,2,2023,21251.72,Medium
-Papaya,3,2023,19079.53,Medium
-Papaya,4,2023,19798.11,Medium
-Papaya,5,2023,19168.74,Medium
-Papaya,6,2023,20074.05,Medium
-Papaya,7,2023,18440.11,Medium
-Papaya,8,2023,21551.32,Medium
-Papaya,9,2023,18939.05,Medium
-Papaya,10,2023,20773.59,Medium
-Papaya,11,2023,18081.87,Medium
-Papaya,12,2023,21602.57,Medium
-Papaya,1,2024,18422.42,Medium
-Papaya,2,2024,20537.01,Medium
-Papaya,3,2024,19481.32,Medium
-Papaya,4,2024,19352.28,Medium
-Papaya,5,2024,20873.96,Medium
-Papaya,6,2024,18444.23,Medium
-Papaya,7,2024,18282.74,Medium
-Papaya,8,2024,20136.07,Medium
-Papaya,9,2024,20454.47,Medium
-Papaya,10,2024,19862.73,Medium
-Papaya,11,2024,21133.89,Medium
-Papaya,12,2024,18373.82,Medium
-Papaya,1,2025,19637.74,Medium
-Papaya,2,2025,20644.89,Medium
-Papaya,3,2025,20654.7,Medium
-Papaya,4,2025,19023.07,Medium
-Papaya,5,2025,20654.03,Medium
-Papaya,6,2025,21925.3,Medium
-Papaya,7,2025,21058.0,Medium
-Papaya,8,2025,19761.89,Medium
-Papaya,9,2025,18233.74,Medium
-Papaya,10,2025,19872.5,Medium
-Papaya,11,2025,18547.59,Medium
-Papaya,12,2025,20556.26,Medium
-Papaya,1,2026,21295.9,Medium
-Papaya,2,2026,19544.16,Medium
-Papaya,3,2026,21059.0,Medium
-Papaya,4,2026,21526.34,Medium
-Papaya,5,2026,18192.15,Medium
-Papaya,6,2026,21525.46,Medium
-Papaya,7,2026,21216.82,Medium
-Papaya,8,2026,21700.6,Medium
-Papaya,9,2026,21777.15,Medium
-Papaya,10,2026,21149.97,Medium
-Papaya,11,2026,21460.11,Medium
-Papaya,12,2026,19201.61,Medium
-Pineapple,1,2021,31979.38,Medium
-Pineapple,2,2021,28778.23,Medium
-Pineapple,3,2021,31688.56,Medium
-Pineapple,4,2021,29670.96,Medium
-Pineapple,5,2021,27873.21,Medium
-Pineapple,6,2021,27563.56,Medium
-Pineapple,7,2021,30622.22,Medium
-Pineapple,8,2021,28242.99,Medium
-Pineapple,9,2021,30947.61,Medium
-Pineapple,10,2021,30475.77,Medium
-Pineapple,11,2021,28369.35,Medium
-Pineapple,12,2021,29863.09,Medium
-Pineapple,1,2022,27044.26,Medium
-Pineapple,2,2022,31802.04,Medium
-Pineapple,3,2022,28402.23,Medium
-Pineapple,4,2022,31175.49,Medium
-Pineapple,5,2022,30827.45,Medium
-Pineapple,6,2022,29447.16,Medium
-Pineapple,7,2022,32085.81,Medium
-Pineapple,8,2022,30282.72,Medium
-Pineapple,9,2022,29568.45,Medium
-Pineapple,10,2022,29067.65,Medium
-Pineapple,11,2022,28943.03,Medium
-Pineapple,12,2022,29526.84,Medium
-Pineapple,1,2023,32527.59,Medium
-Pineapple,2,2023,28584.55,Medium
-Pineapple,3,2023,29605.73,Medium
-Pineapple,4,2023,27134.23,Medium
-Pineapple,5,2023,32134.11,Medium
-Pineapple,6,2023,27586.13,Medium
-Pineapple,7,2023,31728.58,Medium
-Pineapple,8,2023,30769.47,Medium
-Pineapple,9,2023,32755.98,Medium
-Pineapple,10,2023,32372.61,Medium
-Pineapple,11,2023,28572.3,Medium
-Pineapple,12,2023,27597.2,Medium
-Pineapple,1,2024,27550.13,Medium
-Pineapple,2,2024,28932.51,Medium
-Pineapple,3,2024,27133.02,Medium
-Pineapple,4,2024,32849.78,Medium
-Pineapple,5,2024,28301.79,Medium
-Pineapple,6,2024,30099.7,Medium
-Pineapple,7,2024,27992.8,Medium
-Pineapple,8,2024,28181.92,Medium
-Pineapple,9,2024,27897.6,Medium
-Pineapple,10,2024,28887.49,Medium
-Pineapple,11,2024,28729.68,Medium
-Pineapple,12,2024,29961.87,Medium
-Pineapple,1,2025,29765.63,Medium
-Pineapple,2,2025,30717.78,Medium
-Pineapple,3,2025,27075.89,Medium
-Pineapple,4,2025,30716.67,Medium
-Pineapple,5,2025,32533.66,Medium
-Pineapple,6,2025,28960.16,Medium
-Pineapple,7,2025,32378.71,Medium
-Pineapple,8,2025,30741.02,Medium
-Pineapple,9,2025,29601.53,Medium
-Pineapple,10,2025,27696.05,Medium
-Pineapple,11,2025,29961.98,Medium
-Pineapple,12,2025,30034.77,Medium
-Pineapple,1,2026,27259.98,Medium
-Pineapple,2,2026,29572.37,Medium
-Pineapple,3,2026,29112.22,Medium
-Pineapple,4,2026,27460.28,Medium
-Pineapple,5,2026,27508.98,Medium
-Pineapple,6,2026,27061.07,Medium
-Pineapple,7,2026,27392.76,Medium
-Pineapple,8,2026,30654.69,Medium
-Pineapple,9,2026,30623.29,Medium
-Pineapple,10,2026,31056.75,Medium
-Pineapple,11,2026,31477.97,Medium
-Pineapple,12,2026,28796.66,Medium
-Jackfruit,1,2021,14784.15,Medium
-Jackfruit,2,2021,15253.14,Medium
-Jackfruit,3,2021,13608.89,Medium
-Jackfruit,4,2021,16349.39,Medium
-Jackfruit,5,2021,14516.17,Medium
-Jackfruit,6,2021,15625.9,Medium
-Jackfruit,7,2021,14788.25,Medium
-Jackfruit,8,2021,14451.48,Medium
-Jackfruit,9,2021,14246.01,Medium
-Jackfruit,10,2021,14208.53,Medium
-Jackfruit,11,2021,15818.61,Medium
-Jackfruit,12,2021,15363.99,Medium
-Jackfruit,1,2022,15259.43,Medium
-Jackfruit,2,2022,15666.49,Medium
-Jackfruit,3,2022,15353.75,Medium
-Jackfruit,4,2022,16025.49,Medium
-Jackfruit,5,2022,16216.4,Medium
-Jackfruit,6,2022,14374.45,Medium
-Jackfruit,7,2022,15654.73,Medium
-Jackfruit,8,2022,15856.31,Medium
-Jackfruit,9,2022,15603.7,Medium
-Jackfruit,10,2022,14384.38,Medium
-Jackfruit,11,2022,13671.64,Medium
-Jackfruit,12,2022,14674.72,Medium
-Jackfruit,1,2023,13875.65,Medium
-Jackfruit,2,2023,14235.75,Medium
-Jackfruit,3,2023,15291.05,Medium
-Jackfruit,4,2023,13870.55,Medium
-Jackfruit,5,2023,15516.79,Medium
-Jackfruit,6,2023,13812.06,Medium
-Jackfruit,7,2023,15248.88,Medium
-Jackfruit,8,2023,15254.92,Medium
-Jackfruit,9,2023,13632.53,Medium
-Jackfruit,10,2023,14421.8,Medium
-Jackfruit,11,2023,14043.95,Medium
-Jackfruit,12,2023,13790.26,Medium
-Jackfruit,1,2024,14289.76,Medium
-Jackfruit,2,2024,14007.22,Medium
-Jackfruit,3,2024,15818.3,Medium
-Jackfruit,4,2024,16046.72,Medium
-Jackfruit,5,2024,16212.39,Medium
-Jackfruit,6,2024,14861.63,Medium
-Jackfruit,7,2024,14419.52,Medium
-Jackfruit,8,2024,14251.89,Medium
-Jackfruit,9,2024,16461.92,Medium
-Jackfruit,10,2024,16192.03,Medium
-Jackfruit,11,2024,14372.49,Medium
-Jackfruit,12,2024,16292.19,Medium
-Jackfruit,1,2025,14140.89,Medium
-Jackfruit,2,2025,14763.59,Medium
-Jackfruit,3,2025,13556.21,Medium
-Jackfruit,4,2025,16108.62,Medium
-Jackfruit,5,2025,14883.37,Medium
-Jackfruit,6,2025,16499.77,Medium
-Jackfruit,7,2025,14681.52,Medium
-Jackfruit,8,2025,15044.53,Medium
-Jackfruit,9,2025,14068.49,Medium
-Jackfruit,10,2025,15255.06,Medium
-Jackfruit,11,2025,13652.63,Medium
-Jackfruit,12,2025,15767.59,Medium
-Jackfruit,1,2026,14544.23,Medium
-Jackfruit,2,2026,16004.56,Medium
-Jackfruit,3,2026,14842.93,Medium
-Jackfruit,4,2026,15409.63,Medium
-Jackfruit,5,2026,14818.06,Medium
-Jackfruit,6,2026,15689.58,Medium
-Jackfruit,7,2026,14805.51,Medium
-Jackfruit,8,2026,15535.49,Medium
-Jackfruit,9,2026,13992.41,Medium
-Jackfruit,10,2026,15212.36,Medium
-Jackfruit,11,2026,13721.8,Medium
-Jackfruit,12,2026,13728.71,Medium
-Guava,1,2021,38665.19,Medium
-Guava,2,2021,39826.74,Medium
-Guava,3,2021,36174.61,Medium
-Guava,4,2021,39677.83,Medium
-Guava,5,2021,38170.17,Medium
-Guava,6,2021,42328.03,Medium
-Guava,7,2021,41923.02,Medium
-Guava,8,2021,36099.05,Medium
-Guava,9,2021,41325.03,Medium
-Guava,10,2021,41216.71,Medium
-Guava,11,2021,43072.91,Medium
-Guava,12,2021,36651.45,Medium
-Guava,1,2022,43943.09,Medium
-Guava,2,2022,36296.32,Medium
-Guava,3,2022,37195.36,Medium
-Guava,4,2022,36222.29,Medium
-Guava,5,2022,41383.18,Medium
-Guava,6,2022,37060.64,Medium
-Guava,7,2022,39505.7,Medium
-Guava,8,2022,39653.68,Medium
-Guava,9,2022,42768.25,Medium
-Guava,10,2022,41993.81,Medium
-Guava,11,2022,42622.67,Medium
-Guava,12,2022,39694.74,Medium
-Guava,1,2023,36586.77,Medium
-Guava,2,2023,37578.84,Medium
-Guava,3,2023,41486.02,Medium
-Guava,4,2023,41775.27,Medium
-Guava,5,2023,36615.36,Medium
-Guava,6,2023,42718.08,Medium
-Guava,7,2023,36370.62,Medium
-Guava,8,2023,43350.72,Medium
-Guava,9,2023,36612.86,Medium
-Guava,10,2023,39501.31,Medium
-Guava,11,2023,41145.03,Medium
-Guava,12,2023,41176.43,Medium
-Guava,1,2024,40056.77,Medium
-Guava,2,2024,37542.93,Medium
-Guava,3,2024,41594.03,Medium
-Guava,4,2024,43343.71,Medium
-Guava,5,2024,42248.83,Medium
-Guava,6,2024,37075.7,Medium
-Guava,7,2024,36824.89,Medium
-Guava,8,2024,36797.08,Medium
-Guava,9,2024,38322.06,Medium
-Guava,10,2024,41769.25,Medium
-Guava,11,2024,41107.27,Medium
-Guava,12,2024,37472.59,Medium
-Guava,1,2025,40252.56,Medium
-Guava,2,2025,43067.75,Medium
-Guava,3,2025,38629.78,Medium
-Guava,4,2025,41470.57,Medium
-Guava,5,2025,40656.18,Medium
-Guava,6,2025,36884.19,Medium
-Guava,7,2025,41865.09,Medium
-Guava,8,2025,38992.39,Medium
-Guava,9,2025,37122.13,Medium
-Guava,10,2025,38421.18,Medium
-Guava,11,2025,43834.12,Medium
-Guava,12,2025,36525.88,Medium
-Guava,1,2026,36504.55,Medium
-Guava,2,2026,42555.99,Medium
-Guava,3,2026,37057.72,Medium
-Guava,4,2026,41767.67,Medium
-Guava,5,2026,42629.36,Medium
-Guava,6,2026,38991.73,Medium
-Guava,7,2026,36572.37,Medium
-Guava,8,2026,38085.15,Medium
-Guava,9,2026,36386.82,Medium
-Guava,10,2026,41999.43,Medium
-Guava,11,2026,42146.43,Medium
-Guava,12,2026,39215.19,Medium
-Sapota,1,2021,31605.63,Medium
-Sapota,2,2021,33949.78,Medium
-Sapota,3,2021,35132.66,Medium
-Sapota,4,2021,35703.23,Medium
-Sapota,5,2021,31868.34,Medium
-Sapota,6,2021,37839.73,Medium
-Sapota,7,2021,34831.29,Medium
-Sapota,8,2021,32117.05,Medium
-Sapota,9,2021,38116.99,Medium
-Sapota,10,2021,34639.25,Medium
-Sapota,11,2021,35763.23,Medium
-Sapota,12,2021,32147.88,Medium
-Sapota,1,2022,35011.23,Medium
-Sapota,2,2022,34740.18,Medium
-Sapota,3,2022,37707.9,Medium
-Sapota,4,2022,32122.33,Medium
-Sapota,5,2022,33551.72,Medium
-Sapota,6,2022,36174.5,Medium
-Sapota,7,2022,38235.06,Medium
-Sapota,8,2022,37697.59,Medium
-Sapota,9,2022,36908.43,Medium
-Sapota,10,2022,35291.81,Medium
-Sapota,11,2022,34821.31,Medium
-Sapota,12,2022,33021.61,Medium
-Sapota,1,2023,32627.83,Medium
-Sapota,2,2023,31937.27,Medium
-Sapota,3,2023,35828.17,Medium
-Sapota,4,2023,33410.81,Medium
-Sapota,5,2023,38361.51,Medium
-Sapota,6,2023,35203.26,Medium
-Sapota,7,2023,34154.68,Medium
-Sapota,8,2023,34976.84,Medium
-Sapota,9,2023,36239.26,Medium
-Sapota,10,2023,36466.12,Medium
-Sapota,11,2023,32050.33,Medium
-Sapota,12,2023,35340.53,Medium
-Sapota,1,2024,37095.29,Medium
-Sapota,2,2024,38049.31,Medium
-Sapota,3,2024,38362.67,Medium
-Sapota,4,2024,37020.72,Medium
-Sapota,5,2024,37486.3,Medium
-Sapota,6,2024,32179.49,Medium
-Sapota,7,2024,34221.96,Medium
-Sapota,8,2024,31662.85,Medium
-Sapota,9,2024,38125.5,Medium
-Sapota,10,2024,35765.21,Medium
-Sapota,11,2024,35864.82,Medium
-Sapota,12,2024,33495.29,Medium
-Sapota,1,2025,37354.19,Medium
-Sapota,2,2025,38287.97,Medium
-Sapota,3,2025,34291.93,Medium
-Sapota,4,2025,38383.74,Medium
-Sapota,5,2025,38287.75,Medium
-Sapota,6,2025,37738.33,Medium
-Sapota,7,2025,31939.33,Medium
-Sapota,8,2025,36569.09,Medium
-Sapota,9,2025,32667.04,Medium
-Sapota,10,2025,38467.48,Medium
-Sapota,11,2025,32270.67,Medium
-Sapota,12,2025,35012.08,Medium
-Sapota,1,2026,32492.25,Medium
-Sapota,2,2026,34232.98,Medium
-Sapota,3,2026,38091.32,Medium
-Sapota,4,2026,35382.31,Medium
-Sapota,5,2026,32592.56,Medium
-Sapota,6,2026,33106.91,Medium
-Sapota,7,2026,33125.59,Medium
-Sapota,8,2026,33780.1,Medium
-Sapota,9,2026,38452.0,Medium
-Sapota,10,2026,35796.6,Medium
-Sapota,11,2026,35018.97,Medium
-Sapota,12,2026,31981.4,Medium
-Custard Apple,1,2021,50488.44,Medium
-Custard Apple,2,2021,53864.09,Medium
-Custard Apple,3,2021,47432.69,Medium
-Custard Apple,4,2021,46634.47,Medium
-Custard Apple,5,2021,54618.31,Medium
-Custard Apple,6,2021,50847.29,Medium
-Custard Apple,7,2021,54747.81,Medium
-Custard Apple,8,2021,48339.06,Medium
-Custard Apple,9,2021,53355.4,Medium
-Custard Apple,10,2021,51883.74,Medium
-Custard Apple,11,2021,49765.59,Medium
-Custard Apple,12,2021,51321.35,Medium
-Custard Apple,1,2022,50576.93,Medium
-Custard Apple,2,2022,53661.64,Medium
-Custard Apple,3,2022,49058.97,Medium
-Custard Apple,4,2022,53632.54,Medium
-Custard Apple,5,2022,47829.84,Medium
-Custard Apple,6,2022,46372.07,Medium
-Custard Apple,7,2022,51094.17,Medium
-Custard Apple,8,2022,51324.26,Medium
-Custard Apple,9,2022,48236.97,Medium
-Custard Apple,10,2022,47267.82,Medium
-Custard Apple,11,2022,50253.28,Medium
-Custard Apple,12,2022,49615.75,Medium
-Custard Apple,1,2023,49296.29,Medium
-Custard Apple,2,2023,54303.55,Medium
-Custard Apple,3,2023,53310.47,Medium
-Custard Apple,4,2023,54635.32,Medium
-Custard Apple,5,2023,49986.03,Medium
-Custard Apple,6,2023,45064.55,Medium
-Custard Apple,7,2023,53136.74,Medium
-Custard Apple,8,2023,54930.4,Medium
-Custard Apple,9,2023,45770.07,Medium
-Custard Apple,10,2023,47886.56,Medium
-Custard Apple,11,2023,53774.61,Medium
-Custard Apple,12,2023,54293.45,Medium
-Custard Apple,1,2024,47267.27,Medium
-Custard Apple,2,2024,45510.71,Medium
-Custard Apple,3,2024,53897.55,Medium
-Custard Apple,4,2024,47572.01,Medium
-Custard Apple,5,2024,54859.35,Medium
-Custard Apple,6,2024,48953.9,Medium
-Custard Apple,7,2024,53950.05,Medium
-Custard Apple,8,2024,51739.25,Medium
-Custard Apple,9,2024,53943.96,Medium
-Custard Apple,10,2024,53817.15,Medium
-Custard Apple,11,2024,49862.62,Medium
-Custard Apple,12,2024,49195.11,Medium
-Custard Apple,1,2025,50092.51,Medium
-Custard Apple,2,2025,48521.23,Medium
-Custard Apple,3,2025,49850.4,Medium
-Custard Apple,4,2025,54459.92,Medium
-Custard Apple,5,2025,47009.57,Medium
-Custard Apple,6,2025,46248.58,Medium
-Custard Apple,7,2025,46005.24,Medium
-Custard Apple,8,2025,48109.76,Medium
-Custard Apple,9,2025,47170.27,Medium
-Custard Apple,10,2025,50066.59,Medium
-Custard Apple,11,2025,50060.06,Medium
-Custard Apple,12,2025,49167.66,Medium
-Custard Apple,1,2026,49099.47,Medium
-Custard Apple,2,2026,49642.45,Medium
-Custard Apple,3,2026,46755.51,Medium
-Custard Apple,4,2026,54538.83,Medium
-Custard Apple,5,2026,51250.42,Medium
-Custard Apple,6,2026,50331.72,Medium
-Custard Apple,7,2026,52830.08,Medium
-Custard Apple,8,2026,46580.58,Medium
-Custard Apple,9,2026,45090.9,Medium
-Custard Apple,10,2026,46912.81,Medium
-Custard Apple,11,2026,53171.47,Medium
-Custard Apple,12,2026,49682.67,Medium
-Rice,1,2021,31692.7,Medium
-Rice,2,2021,31523.6,Medium
-Rice,3,2021,31246.54,Medium
-Rice,4,2021,30118.39,Medium
-Rice,5,2021,28477.69,Medium
-Rice,6,2021,28793.16,Medium
-Rice,7,2021,27354.33,Medium
-Rice,8,2021,28628.88,Medium
-Rice,9,2021,30307.19,Medium
-Rice,10,2021,28112.91,Medium
-Rice,11,2021,29004.64,Medium
-Rice,12,2021,29717.19,Medium
-Rice,1,2022,30152.96,Medium
-Rice,2,2022,31123.84,Medium
-Rice,3,2022,27739.27,Medium
-Rice,4,2022,28776.06,Medium
-Rice,5,2022,29416.8,Medium
-Rice,6,2022,29913.79,Medium
-Rice,7,2022,32522.98,Medium
-Rice,8,2022,27446.75,Medium
-Rice,9,2022,31563.15,Medium
-Rice,10,2022,31162.71,Medium
-Rice,11,2022,30107.83,Medium
-Rice,12,2022,32359.65,Medium
-Rice,1,2023,28881.93,Medium
-Rice,2,2023,28765.58,Medium
-Rice,3,2023,27593.06,Medium
-Rice,4,2023,29981.01,Medium
-Rice,5,2023,28050.19,Medium
-Rice,6,2023,28516.58,Medium
-Rice,7,2023,29956.59,Medium
-Rice,8,2023,30472.47,Medium
-Rice,9,2023,28909.89,Medium
-Rice,10,2023,29894.4,Medium
-Rice,11,2023,32637.92,Medium
-Rice,12,2023,32447.18,Medium
-Rice,1,2024,31519.3,Medium
-Rice,2,2024,30593.16,Medium
-Rice,3,2024,30592.17,Medium
-Rice,4,2024,28183.0,Medium
-Rice,5,2024,27657.9,Medium
-Rice,6,2024,32362.34,Medium
-Rice,7,2024,30984.96,Medium
-Rice,8,2024,30577.08,Medium
-Rice,9,2024,32840.52,Medium
-Rice,10,2024,30783.45,Medium
-Rice,11,2024,30286.56,Medium
-Rice,12,2024,30710.17,Medium
-Rice,1,2025,27826.54,Medium
-Rice,2,2025,29152.69,Medium
-Rice,3,2025,29067.14,Medium
-Rice,4,2025,32179.06,Medium
-Rice,5,2025,27108.8,Medium
-Rice,6,2025,32320.56,Medium
-Rice,7,2025,29147.22,Medium
-Rice,8,2025,28555.45,Medium
-Rice,9,2025,32244.4,Medium
-Rice,10,2025,31369.11,Medium
-Rice,11,2025,29825.81,Medium
-Rice,12,2025,31868.96,Medium
-Rice,1,2026,28771.57,Medium
-Rice,2,2026,29073.39,Medium
-Rice,3,2026,29074.22,Medium
-Rice,4,2026,32053.75,Medium
-Rice,5,2026,32727.85,Medium
-Rice,6,2026,29115.25,Medium
-Rice,7,2026,27057.68,Medium
-Rice,8,2026,28580.41,Medium
-Rice,9,2026,28730.83,Medium
-Rice,10,2026,31903.56,Medium
-Rice,11,2026,29071.14,Medium
-Rice,12,2026,32483.92,Medium
-Tapioca,1,2021,11032.48,Medium
-Tapioca,2,2021,12931.92,Medium
-Tapioca,3,2021,12624.91,Medium
-Tapioca,4,2021,10988.1,Medium
-Tapioca,5,2021,11441.63,Medium
-Tapioca,6,2021,11278.19,Medium
-Tapioca,7,2021,12421.94,Medium
-Tapioca,8,2021,11892.67,Medium
-Tapioca,9,2021,12249.75,Medium
-Tapioca,10,2021,12263.27,Medium
-Tapioca,11,2021,12337.11,Medium
-Tapioca,12,2021,10902.35,Medium
-Tapioca,1,2022,11196.11,Medium
-Tapioca,2,2022,11503.55,Medium
-Tapioca,3,2022,12570.43,Medium
-Tapioca,4,2022,12518.36,Medium
-Tapioca,5,2022,11081.53,Medium
-Tapioca,6,2022,11913.42,Medium
-Tapioca,7,2022,12153.83,Medium
-Tapioca,8,2022,12281.69,Medium
-Tapioca,9,2022,10861.92,Medium
-Tapioca,10,2022,11087.47,Medium
-Tapioca,11,2022,11367.93,Medium
-Tapioca,12,2022,11664.85,Medium
-Tapioca,1,2023,10924.71,Medium
-Tapioca,2,2023,11640.57,Medium
-Tapioca,3,2023,11698.67,Medium
-Tapioca,4,2023,11675.24,Medium
-Tapioca,5,2023,11203.98,Medium
-Tapioca,6,2023,11043.2,Medium
-Tapioca,7,2023,11428.32,Medium
-Tapioca,8,2023,12549.19,Medium
-Tapioca,9,2023,12048.33,Medium
-Tapioca,10,2023,12505.87,Medium
-Tapioca,11,2023,12200.78,Medium
-Tapioca,12,2023,12337.75,Medium
-Tapioca,1,2024,12905.08,Medium
-Tapioca,2,2024,12015.6,Medium
-Tapioca,3,2024,13047.39,Medium
-Tapioca,4,2024,11957.49,Medium
-Tapioca,5,2024,11223.61,Medium
-Tapioca,6,2024,12282.82,Medium
-Tapioca,7,2024,12135.43,Medium
-Tapioca,8,2024,11218.04,Medium
-Tapioca,9,2024,12062.03,Medium
-Tapioca,10,2024,11690.85,Medium
-Tapioca,11,2024,12180.75,Medium
-Tapioca,12,2024,10838.26,Medium
-Tapioca,1,2025,12321.66,Medium
-Tapioca,2,2025,11717.4,Medium
-Tapioca,3,2025,12675.71,Medium
-Tapioca,4,2025,11531.66,Medium
-Tapioca,5,2025,11241.47,Medium
-Tapioca,6,2025,11280.96,Medium
-Tapioca,7,2025,12392.44,Medium
-Tapioca,8,2025,12494.97,Medium
-Tapioca,9,2025,11146.98,Medium
-Tapioca,10,2025,12758.68,Medium
-Tapioca,11,2025,13052.47,Medium
-Tapioca,12,2025,13182.95,Medium
-Tapioca,1,2026,13027.24,Medium
-Tapioca,2,2026,11217.46,Medium
-Tapioca,3,2026,11105.53,Medium
-Tapioca,4,2026,11311.03,Medium
-Tapioca,5,2026,11322.1,Medium
-Tapioca,6,2026,13058.28,Medium
-Tapioca,7,2026,12692.38,Medium
-Tapioca,8,2026,11547.91,Medium
-Tapioca,9,2026,12631.17,Medium
-Tapioca,10,2026,11553.4,Medium
-Tapioca,11,2026,12459.76,Medium
-Tapioca,12,2026,11171.36,Medium
-Maize,1,2021,21581.12,Medium
-Maize,2,2021,18766.79,Medium
-Maize,3,2021,18185.86,Medium
-Maize,4,2021,18422.24,Medium
-Maize,5,2021,18200.14,Medium
-Maize,6,2021,19260.1,Medium
-Maize,7,2021,18357.9,Medium
-Maize,8,2021,20695.05,Medium
-Maize,9,2021,20266.95,Medium
-Maize,10,2021,18242.66,Medium
-Maize,11,2021,18182.72,Medium
-Maize,12,2021,19195.57,Medium
-Maize,1,2022,18695.68,Medium
-Maize,2,2022,18945.28,Medium
-Maize,3,2022,21339.33,Medium
-Maize,4,2022,20274.48,Medium
-Maize,5,2022,19315.35,Medium
-Maize,6,2022,21538.32,Medium
-Maize,7,2022,18201.08,Medium
-Maize,8,2022,19952.01,Medium
-Maize,9,2022,21826.04,Medium
-Maize,10,2022,18602.73,Medium
-Maize,11,2022,21325.0,Medium
-Maize,12,2022,18514.17,Medium
-Maize,1,2023,21077.06,Medium
-Maize,2,2023,20649.02,Medium
-Maize,3,2023,21400.45,Medium
-Maize,4,2023,19466.34,Medium
-Maize,5,2023,20376.2,Medium
-Maize,6,2023,20186.69,Medium
-Maize,7,2023,20605.49,Medium
-Maize,8,2023,20309.02,Medium
-Maize,9,2023,19292.28,Medium
-Maize,10,2023,21475.29,Medium
-Maize,11,2023,21705.79,Medium
-Maize,12,2023,21840.59,Medium
-Maize,1,2024,19155.73,Medium
-Maize,2,2024,20569.32,Medium
-Maize,3,2024,21353.45,Medium
-Maize,4,2024,20503.71,Medium
-Maize,5,2024,18433.76,Medium
-Maize,6,2024,21389.68,Medium
-Maize,7,2024,20023.86,Medium
-Maize,8,2024,21366.05,Medium
-Maize,9,2024,21658.44,Medium
-Maize,10,2024,19665.56,Medium
-Maize,11,2024,20984.5,Medium
-Maize,12,2024,18475.72,Medium
-Maize,1,2025,18544.9,Medium
-Maize,2,2025,21916.62,Medium
-Maize,3,2025,19922.4,Medium
-Maize,4,2025,20663.75,Medium
-Maize,5,2025,19835.39,Medium
-Maize,6,2025,19240.53,Medium
-Maize,7,2025,19039.29,Medium
-Maize,8,2025,20325.11,Medium
-Maize,9,2025,20582.06,Medium
-Maize,10,2025,20913.48,Medium
-Maize,11,2025,19022.29,Medium
-Maize,12,2025,21628.59,Medium
-Maize,1,2026,18909.88,Medium
-Maize,2,2026,20277.91,Medium
-Maize,3,2026,18791.04,Medium
-Maize,4,2026,21575.77,Medium
-Maize,5,2026,18971.87,Medium
-Maize,6,2026,20027.7,Medium
-Maize,7,2026,21255.68,Medium
-Maize,8,2026,21503.91,Medium
-Maize,9,2026,20198.19,Medium
-Maize,10,2026,21260.91,Medium
-Maize,11,2026,19924.05,Medium
-Maize,12,2026,20187.01,Medium
-Cowpea,1,2021,42893.37,Medium
-Cowpea,2,2021,42699.97,Medium
-Cowpea,3,2021,46493.72,Medium
-Cowpea,4,2021,42051.03,Medium
-Cowpea,5,2021,44444.03,Medium
-Cowpea,6,2021,48045.5,Medium
-Cowpea,7,2021,48309.27,Medium
-Cowpea,8,2021,47528.07,Medium
-Cowpea,9,2021,48194.66,Medium
-Cowpea,10,2021,47441.21,Medium
-Cowpea,11,2021,49421.47,Medium
-Cowpea,12,2021,44207.37,Medium
-Cowpea,1,2022,43474.01,Medium
-Cowpea,2,2022,42550.45,Medium
-Cowpea,3,2022,46053.15,Medium
-Cowpea,4,2022,45895.5,Medium
-Cowpea,5,2022,43088.63,Medium
-Cowpea,6,2022,46138.86,Medium
-Cowpea,7,2022,45193.35,Medium
-Cowpea,8,2022,40806.46,Medium
-Cowpea,9,2022,41201.83,Medium
-Cowpea,10,2022,47656.57,Medium
-Cowpea,11,2022,47552.24,Medium
-Cowpea,12,2022,44625.77,Medium
-Cowpea,1,2023,41379.07,Medium
-Cowpea,2,2023,41673.74,Medium
-Cowpea,3,2023,41851.52,Medium
-Cowpea,4,2023,45220.51,Medium
-Cowpea,5,2023,44879.05,Medium
-Cowpea,6,2023,47035.46,Medium
-Cowpea,7,2023,47275.69,Medium
-Cowpea,8,2023,48811.41,Medium
-Cowpea,9,2023,48856.85,Medium
-Cowpea,10,2023,49048.01,Medium
-Cowpea,11,2023,46234.6,Medium
-Cowpea,12,2023,47871.31,Medium
-Cowpea,1,2024,45279.78,Medium
-Cowpea,2,2024,44293.29,Medium
-Cowpea,3,2024,42467.24,Medium
-Cowpea,4,2024,44695.35,Medium
-Cowpea,5,2024,44743.57,Medium
-Cowpea,6,2024,47460.38,Medium
-Cowpea,7,2024,43404.4,Medium
-Cowpea,8,2024,43028.05,Medium
-Cowpea,9,2024,41155.17,Medium
-Cowpea,10,2024,41992.44,Medium
-Cowpea,11,2024,44014.1,Medium
-Cowpea,12,2024,46579.06,Medium
-Cowpea,1,2025,45670.36,Medium
-Cowpea,2,2025,41548.06,Medium
-Cowpea,3,2025,42934.72,Medium
-Cowpea,4,2025,46529.57,Medium
-Cowpea,5,2025,47195.64,Medium
-Cowpea,6,2025,45388.19,Medium
-Cowpea,7,2025,46387.27,Medium
-Cowpea,8,2025,46021.53,Medium
-Cowpea,9,2025,47331.26,Medium
-Cowpea,10,2025,47943.32,Medium
-Cowpea,11,2025,42369.65,Medium
-Cowpea,12,2025,45625.98,Medium
-Cowpea,1,2026,41708.98,Medium
-Cowpea,2,2026,42025.21,Medium
-Cowpea,3,2026,40786.43,Medium
-Cowpea,4,2026,43283.12,Medium
-Cowpea,5,2026,41817.81,Medium
-Cowpea,6,2026,44698.54,Medium
-Cowpea,7,2026,48147.84,Medium
-Cowpea,8,2026,43994.91,Medium
-Cowpea,9,2026,42648.99,Medium
-Cowpea,10,2026,42168.58,Medium
-Cowpea,11,2026,41769.13,Medium
-Cowpea,12,2026,46491.85,Medium
-Green gram,1,2021,73088.21,Medium
-Green gram,2,2021,71988.63,Medium
-Green gram,3,2021,70615.71,Medium
-Green gram,4,2021,79126.01,Medium
-Green gram,5,2021,69060.22,Medium
-Green gram,6,2021,77594.75,Medium
-Green gram,7,2021,72876.41,Medium
-Green gram,8,2021,76918.48,Medium
-Green gram,9,2021,81142.39,Medium
-Green gram,10,2021,78300.09,Medium
-Green gram,11,2021,69683.28,Medium
-Green gram,12,2021,72877.04,Medium
-Green gram,1,2022,79734.81,Medium
-Green gram,2,2022,75694.25,Medium
-Green gram,3,2022,72874.42,Medium
-Green gram,4,2022,75171.39,Medium
-Green gram,5,2022,81813.99,Medium
-Green gram,6,2022,77059.94,Medium
-Green gram,7,2022,79962.92,Medium
-Green gram,8,2022,69139.33,Medium
-Green gram,9,2022,81769.28,Medium
-Green gram,10,2022,70559.08,Medium
-Green gram,11,2022,78971.54,Medium
-Green gram,12,2022,74233.04,Medium
-Green gram,1,2023,71381.02,Medium
-Green gram,2,2023,73766.4,Medium
-Green gram,3,2023,76573.33,Medium
-Green gram,4,2023,71441.41,Medium
-Green gram,5,2023,69938.34,Medium
-Green gram,6,2023,71423.81,Medium
-Green gram,7,2023,72920.4,Medium
-Green gram,8,2023,77088.01,Medium
-Green gram,9,2023,70210.83,Medium
-Green gram,10,2023,69091.96,Medium
-Green gram,11,2023,67776.84,Medium
-Green gram,12,2023,75477.95,Medium
-Green gram,1,2024,67903.52,Medium
-Green gram,2,2024,76144.73,Medium
-Green gram,3,2024,77281.08,Medium
-Green gram,4,2024,80624.96,Medium
-Green gram,5,2024,68767.31,Medium
-Green gram,6,2024,71057.4,Medium
-Green gram,7,2024,68718.45,Medium
-Green gram,8,2024,75509.89,Medium
-Green gram,9,2024,82104.01,Medium
-Green gram,10,2024,70064.24,Medium
-Green gram,11,2024,67669.22,Medium
-Green gram,12,2024,71112.99,Medium
-Green gram,1,2025,77966.52,Medium
-Green gram,2,2025,68535.0,Medium
-Green gram,3,2025,81715.46,Medium
-Green gram,4,2025,81497.92,Medium
-Green gram,5,2025,72837.39,Medium
-Green gram,6,2025,71777.58,Medium
-Green gram,7,2025,69916.1,Medium
-Green gram,8,2025,75913.41,Medium
-Green gram,9,2025,77182.87,Medium
-Green gram,10,2025,78624.63,Medium
-Green gram,11,2025,68561.14,Medium
-Green gram,12,2025,72197.96,Medium
-Green gram,1,2026,70447.96,Medium
-Green gram,2,2026,82460.13,Medium
-Green gram,3,2026,75637.48,Medium
-Green gram,4,2026,82185.38,Medium
-Green gram,5,2026,77170.72,Medium
-Green gram,6,2026,72302.24,Medium
-Green gram,7,2026,74741.89,Medium
-Green gram,8,2026,79927.25,Medium
-Green gram,9,2026,74512.73,Medium
-Green gram,10,2026,68376.81,Medium
-Green gram,11,2026,69035.71,Medium
-Green gram,12,2026,68153.27,Medium
-Black gram,1,2021,74360.51,Medium
-Black gram,2,2021,71655.62,Medium
-Black gram,3,2021,76434.59,Medium
-Black gram,4,2021,74099.03,Medium
-Black gram,5,2021,71935.74,Medium
-Black gram,6,2021,64232.3,Medium
-Black gram,7,2021,64028.94,Medium
-Black gram,8,2021,72189.27,Medium
-Black gram,9,2021,64675.74,Medium
-Black gram,10,2021,65245.15,Medium
-Black gram,11,2021,76804.61,Medium
-Black gram,12,2021,66504.31,Medium
-Black gram,1,2022,68890.77,Medium
-Black gram,2,2022,76830.71,Medium
-Black gram,3,2022,65023.08,Medium
-Black gram,4,2022,76778.66,Medium
-Black gram,5,2022,75571.21,Medium
-Black gram,6,2022,63213.99,Medium
-Black gram,7,2022,64329.97,Medium
-Black gram,8,2022,70724.27,Medium
-Black gram,9,2022,67857.11,Medium
-Black gram,10,2022,68048.72,Medium
-Black gram,11,2022,68827.69,Medium
-Black gram,12,2022,75178.88,Medium
-Black gram,1,2023,70982.26,Medium
-Black gram,2,2023,65283.29,Medium
-Black gram,3,2023,74273.64,Medium
-Black gram,4,2023,75267.1,Medium
-Black gram,5,2023,72969.64,Medium
-Black gram,6,2023,74556.32,Medium
-Black gram,7,2023,69396.16,Medium
-Black gram,8,2023,65581.79,Medium
-Black gram,9,2023,72461.41,Medium
-Black gram,10,2023,69743.87,Medium
-Black gram,11,2023,63674.8,Medium
-Black gram,12,2023,72680.17,Medium
-Black gram,1,2024,73427.87,Medium
-Black gram,2,2024,73626.11,Medium
-Black gram,3,2024,72614.35,Medium
-Black gram,4,2024,65360.72,Medium
-Black gram,5,2024,66588.36,Medium
-Black gram,6,2024,65739.24,Medium
-Black gram,7,2024,70380.68,Medium
-Black gram,8,2024,75599.46,Medium
-Black gram,9,2024,70168.79,Medium
-Black gram,10,2024,74809.87,Medium
-Black gram,11,2024,69127.19,Medium
-Black gram,12,2024,69862.79,Medium
-Black gram,1,2025,67990.47,Medium
-Black gram,2,2025,68109.76,Medium
-Black gram,3,2025,75463.76,Medium
-Black gram,4,2025,70936.48,Medium
-Black gram,5,2025,64764.88,Medium
-Black gram,6,2025,68664.72,Medium
-Black gram,7,2025,70826.73,Medium
-Black gram,8,2025,65135.48,Medium
-Black gram,9,2025,64994.44,Medium
-Black gram,10,2025,76333.36,Medium
-Black gram,11,2025,67167.1,Medium
-Black gram,12,2025,72581.11,Medium
-Black gram,1,2026,67461.05,Medium
-Black gram,2,2026,64759.86,Medium
-Black gram,3,2026,67898.91,Medium
-Black gram,4,2026,68157.89,Medium
-Black gram,5,2026,68984.9,Medium
-Black gram,6,2026,70772.66,Medium
-Black gram,7,2026,63148.44,Medium
-Black gram,8,2026,64300.75,Medium
-Black gram,9,2026,66125.38,Medium
-Black gram,10,2026,71280.28,Medium
-Black gram,11,2026,70996.7,Medium
-Black gram,12,2026,76469.73,Medium
-Ginger,1,2021,87784.45,High
-Ginger,2,2021,84139.28,Medium
-Ginger,3,2021,78778.56,Medium
-Ginger,4,2021,72480.0,Medium
-Ginger,5,2021,74859.09,Medium
-Ginger,6,2021,76828.59,Medium
-Ginger,7,2021,81132.29,Medium
-Ginger,8,2021,72516.01,Medium
-Ginger,9,2021,72795.05,Medium
-Ginger,10,2021,84763.27,Medium
-Ginger,11,2021,73412.49,Medium
-Ginger,12,2021,93413.38,High
-Ginger,1,2022,98242.37,High
-Ginger,2,2022,81839.76,Medium
-Ginger,3,2022,76397.5,Medium
-Ginger,4,2022,81722.93,Medium
-Ginger,5,2022,77152.64,Medium
-Ginger,6,2022,84310.27,Medium
-Ginger,7,2022,73575.64,Medium
-Ginger,8,2022,82228.41,Medium
-Ginger,9,2022,84613.56,Medium
-Ginger,10,2022,83835.89,Medium
-Ginger,11,2022,81828.85,Medium
-Ginger,12,2022,89878.83,High
-Ginger,1,2023,86953.12,High
-Ginger,2,2023,79438.64,Medium
-Ginger,3,2023,74571.53,Medium
-Ginger,4,2023,75301.46,Medium
-Ginger,5,2023,84117.72,Medium
-Ginger,6,2023,77811.27,Medium
-Ginger,7,2023,82234.82,Medium
-Ginger,8,2023,79950.18,Medium
-Ginger,9,2023,81543.4,Medium
-Ginger,10,2023,74791.26,Medium
-Ginger,11,2023,77876.5,Medium
-Ginger,12,2023,93154.37,High
-Ginger,1,2024,94282.84,High
-Ginger,2,2024,78165.41,Medium
-Ginger,3,2024,75067.06,Medium
-Ginger,4,2024,83784.19,Medium
-Ginger,5,2024,73091.15,Medium
-Ginger,6,2024,85248.04,Medium
-Ginger,7,2024,78139.9,Medium
-Ginger,8,2024,85708.82,Medium
-Ginger,9,2024,75564.35,Medium
-Ginger,10,2024,72736.47,Medium
-Ginger,11,2024,78075.99,Medium
-Ginger,12,2024,98207.8,High
-Ginger,1,2025,105103.62,High
-Ginger,2,2025,85420.84,Medium
-Ginger,3,2025,83077.7,Medium
-Ginger,4,2025,72857.94,Medium
-Ginger,5,2025,83929.25,Medium
-Ginger,6,2025,77937.28,Medium
-Ginger,7,2025,72699.87,Medium
-Ginger,8,2025,87327.0,Medium
-Ginger,9,2025,75457.22,Medium
-Ginger,10,2025,74781.37,Medium
-Ginger,11,2025,80609.42,Medium
-Ginger,12,2025,99122.09,High
-Ginger,1,2026,86682.02,High
-Ginger,2,2026,77526.56,Medium
-Ginger,3,2026,73534.15,Medium
-Ginger,4,2026,72408.62,Medium
-Ginger,5,2026,75648.2,Medium
-Ginger,6,2026,84237.03,Medium
-Ginger,7,2026,79973.95,Medium
-Ginger,8,2026,75298.06,Medium
-Ginger,9,2026,80784.41,Medium
-Ginger,10,2026,78138.95,Medium
-Ginger,11,2026,75635.67,Medium
-Ginger,12,2026,97963.74,High
-Turmeric,1,2021,82272.5,Medium
-Turmeric,2,2021,86788.49,Medium
-Turmeric,3,2021,81838.57,Medium
-Turmeric,4,2021,93533.32,Medium
-Turmeric,5,2021,85287.86,Medium
-Turmeric,6,2021,97645.3,Medium
-Turmeric,7,2021,89957.83,Medium
-Turmeric,8,2021,84215.41,Medium
-Turmeric,9,2021,88159.76,Medium
-Turmeric,10,2021,83821.44,Medium
-Turmeric,11,2021,81307.07,Medium
-Turmeric,12,2021,82107.21,Medium
-Turmeric,1,2022,81269.5,Medium
-Turmeric,2,2022,86317.94,Medium
-Turmeric,3,2022,89549.51,Medium
-Turmeric,4,2022,91518.79,Medium
-Turmeric,5,2022,83528.31,Medium
-Turmeric,6,2022,81789.31,Medium
-Turmeric,7,2022,83955.93,Medium
-Turmeric,8,2022,81156.61,Medium
-Turmeric,9,2022,95501.29,Medium
-Turmeric,10,2022,96353.52,Medium
-Turmeric,11,2022,89476.4,Medium
-Turmeric,12,2022,81257.48,Medium
-Turmeric,1,2023,89670.18,Medium
-Turmeric,2,2023,94813.65,Medium
-Turmeric,3,2023,89383.28,Medium
-Turmeric,4,2023,91245.08,Medium
-Turmeric,5,2023,81918.17,Medium
-Turmeric,6,2023,82546.19,Medium
-Turmeric,7,2023,90514.47,Medium
-Turmeric,8,2023,89408.81,Medium
-Turmeric,9,2023,86613.46,Medium
-Turmeric,10,2023,95173.5,Medium
-Turmeric,11,2023,87229.48,Medium
-Turmeric,12,2023,94960.46,Medium
-Turmeric,1,2024,98050.26,Medium
-Turmeric,2,2024,94421.46,Medium
-Turmeric,3,2024,87952.66,Medium
-Turmeric,4,2024,88473.31,Medium
-Turmeric,5,2024,98051.35,Medium
-Turmeric,6,2024,90205.72,Medium
-Turmeric,7,2024,82356.18,Medium
-Turmeric,8,2024,92743.92,Medium
-Turmeric,9,2024,82837.77,Medium
-Turmeric,10,2024,81260.07,Medium
-Turmeric,11,2024,90589.91,Medium
-Turmeric,12,2024,96676.04,Medium
-Turmeric,1,2025,95300.29,Medium
-Turmeric,2,2025,89500.53,Medium
-Turmeric,3,2025,98296.87,Medium
-Turmeric,4,2025,86620.08,Medium
-Turmeric,5,2025,81716.71,Medium
-Turmeric,6,2025,97716.88,Medium
-Turmeric,7,2025,93483.43,Medium
-Turmeric,8,2025,98360.67,Medium
-Turmeric,9,2025,81519.33,Medium
-Turmeric,10,2025,97063.66,Medium
-Turmeric,11,2025,94305.03,Medium
-Turmeric,12,2025,92507.44,Medium
-Turmeric,1,2026,89759.11,Medium
-Turmeric,2,2026,96130.01,Medium
-Turmeric,3,2026,93974.19,Medium
-Turmeric,4,2026,85399.83,Medium
-Turmeric,5,2026,96006.73,Medium
-Turmeric,6,2026,83063.84,Medium
-Turmeric,7,2026,88971.43,Medium
-Turmeric,8,2026,91860.94,Medium
-Turmeric,9,2026,83181.2,Medium
-Turmeric,10,2026,95897.32,Medium
-Turmeric,11,2026,81217.32,Medium
-Turmeric,12,2026,91657.54,Medium
-Clove,1,2021,740201.67,Medium
-Clove,2,2021,779008.12,Medium
-Clove,3,2021,877336.89,Medium
-Clove,4,2021,785241.43,Medium
-Clove,5,2021,820226.89,Medium
-Clove,6,2021,776542.8,Medium
-Clove,7,2021,867403.0,Medium
-Clove,8,2021,854242.24,Medium
-Clove,9,2021,862303.33,Medium
-Clove,10,2021,786339.14,Medium
-Clove,11,2021,725439.08,Medium
-Clove,12,2021,822473.91,Medium
-Clove,1,2022,721289.47,Medium
-Clove,2,2022,776270.0,Medium
-Clove,3,2022,851126.77,Medium
-Clove,4,2022,854052.68,Medium
-Clove,5,2022,845819.56,Medium
-Clove,6,2022,732582.31,Medium
-Clove,7,2022,875387.82,Medium
-Clove,8,2022,783518.22,Medium
-Clove,9,2022,838738.04,Medium
-Clove,10,2022,831491.66,Medium
-Clove,11,2022,739575.52,Medium
-Clove,12,2022,795230.3,Medium
-Clove,1,2023,850460.61,Medium
-Clove,2,2023,827149.19,Medium
-Clove,3,2023,867841.75,Medium
-Clove,4,2023,867175.96,Medium
-Clove,5,2023,819669.04,Medium
-Clove,6,2023,839605.91,Medium
-Clove,7,2023,811017.85,Medium
-Clove,8,2023,768455.98,Medium
-Clove,9,2023,762439.77,Medium
-Clove,10,2023,733769.13,Medium
-Clove,11,2023,756189.45,Medium
-Clove,12,2023,839519.25,Medium
-Clove,1,2024,720398.68,Medium
-Clove,2,2024,877247.68,Medium
-Clove,3,2024,847704.39,Medium
-Clove,4,2024,805250.68,Medium
-Clove,5,2024,808996.4,Medium
-Clove,6,2024,825864.81,Medium
-Clove,7,2024,826114.96,Medium
-Clove,8,2024,802322.43,Medium
-Clove,9,2024,853030.04,Medium
-Clove,10,2024,724396.9,Medium
-Clove,11,2024,778539.03,Medium
-Clove,12,2024,863483.8,Medium
-Clove,1,2025,790943.86,Medium
-Clove,2,2025,824325.44,Medium
-Clove,3,2025,834498.24,Medium
-Clove,4,2025,846689.97,Medium
-Clove,5,2025,781783.72,Medium
-Clove,6,2025,877756.12,Medium
-Clove,7,2025,741677.71,Medium
-Clove,8,2025,780699.15,Medium
-Clove,9,2025,871901.27,Medium
-Clove,10,2025,829744.27,Medium
-Clove,11,2025,866353.18,Medium
-Clove,12,2025,766125.4,Medium
-Clove,1,2026,837310.15,Medium
-Clove,2,2026,820094.83,Medium
-Clove,3,2026,773045.62,Medium
-Clove,4,2026,871393.39,Medium
-Clove,5,2026,809830.24,Medium
-Clove,6,2026,869800.39,Medium
-Clove,7,2026,765757.5,Medium
-Clove,8,2026,807692.83,Medium
-Clove,9,2026,736585.93,Medium
-Clove,10,2026,784249.02,Medium
-Clove,11,2026,850466.84,Medium
-Clove,12,2026,775714.65,Medium
-Nutmeg,1,2021,485181.05,Medium
-Nutmeg,2,2021,492082.55,Medium
-Nutmeg,3,2021,515777.0,Medium
-Nutmeg,4,2021,502000.67,Medium
-Nutmeg,5,2021,518982.94,Medium
-Nutmeg,6,2021,508800.28,Medium
-Nutmeg,7,2021,481654.13,Medium
-Nutmeg,8,2021,491943.49,Medium
-Nutmeg,9,2021,477968.45,Medium
-Nutmeg,10,2021,450011.19,Medium
-Nutmeg,11,2021,514397.99,Medium
-Nutmeg,12,2021,483832.82,Medium
-Nutmeg,1,2022,524609.42,Medium
-Nutmeg,2,2022,508897.85,Medium
-Nutmeg,3,2022,504320.57,Medium
-Nutmeg,4,2022,487198.03,Medium
-Nutmeg,5,2022,535342.86,Medium
-Nutmeg,6,2022,459854.03,Medium
-Nutmeg,7,2022,504151.5,Medium
-Nutmeg,8,2022,530275.7,Medium
-Nutmeg,9,2022,456341.48,Medium
-Nutmeg,10,2022,507616.21,Medium
-Nutmeg,11,2022,471521.31,Medium
-Nutmeg,12,2022,484805.07,Medium
-Nutmeg,1,2023,517929.83,Medium
-Nutmeg,2,2023,460472.57,Medium
-Nutmeg,3,2023,489125.98,Medium
-Nutmeg,4,2023,546815.61,Medium
-Nutmeg,5,2023,509099.73,Medium
-Nutmeg,6,2023,473483.46,Medium
-Nutmeg,7,2023,547303.66,Medium
-Nutmeg,8,2023,500752.76,Medium
-Nutmeg,9,2023,536964.93,Medium
-Nutmeg,10,2023,486558.66,Medium
-Nutmeg,11,2023,528473.33,Medium
-Nutmeg,12,2023,524184.48,Medium
-Nutmeg,1,2024,536406.16,Medium
-Nutmeg,2,2024,473705.76,Medium
-Nutmeg,3,2024,489147.35,Medium
-Nutmeg,4,2024,517290.37,Medium
-Nutmeg,5,2024,535815.45,Medium
-Nutmeg,6,2024,498565.64,Medium
-Nutmeg,7,2024,506995.09,Medium
-Nutmeg,8,2024,467021.06,Medium
-Nutmeg,9,2024,500136.44,Medium
-Nutmeg,10,2024,538365.17,Medium
-Nutmeg,11,2024,485591.41,Medium
-Nutmeg,12,2024,477006.62,Medium
-Nutmeg,1,2025,459629.75,Medium
-Nutmeg,2,2025,543706.94,Medium
-Nutmeg,3,2025,465330.8,Medium
-Nutmeg,4,2025,523293.39,Medium
-Nutmeg,5,2025,493347.76,Medium
-Nutmeg,6,2025,503554.94,Medium
-Nutmeg,7,2025,515072.28,Medium
-Nutmeg,8,2025,529981.71,Medium
-Nutmeg,9,2025,522483.23,Medium
-Nutmeg,10,2025,507867.56,Medium
-Nutmeg,11,2025,461182.66,Medium
-Nutmeg,12,2025,524946.52,Medium
-Nutmeg,1,2026,531586.97,Medium
-Nutmeg,2,2026,479620.77,Medium
-Nutmeg,3,2026,460173.1,Medium
-Nutmeg,4,2026,497550.5,Medium
-Nutmeg,5,2026,523792.33,Medium
-Nutmeg,6,2026,457335.4,Medium
-Nutmeg,7,2026,485995.17,Medium
-Nutmeg,8,2026,490879.0,Medium
-Nutmeg,9,2026,488182.33,Medium
-Nutmeg,10,2026,511310.56,Medium
-Nutmeg,11,2026,488800.47,Medium
-Nutmeg,12,2026,471498.48,Medium
-Cinnamon,1,2021,380734.06,Medium
-Cinnamon,2,2021,398763.43,Medium
-Cinnamon,3,2021,386533.43,Medium
-Cinnamon,4,2021,406428.14,Medium
-Cinnamon,5,2021,437158.57,Medium
-Cinnamon,6,2021,396024.26,Medium
-Cinnamon,7,2021,432703.23,Medium
-Cinnamon,8,2021,377211.85,Medium
-Cinnamon,9,2021,435523.66,Medium
-Cinnamon,10,2021,364196.82,Medium
-Cinnamon,11,2021,383274.14,Medium
-Cinnamon,12,2021,401149.91,Medium
-Cinnamon,1,2022,404938.52,Medium
-Cinnamon,2,2022,432423.98,Medium
-Cinnamon,3,2022,432343.7,Medium
-Cinnamon,4,2022,418329.48,Medium
-Cinnamon,5,2022,380666.44,Medium
-Cinnamon,6,2022,403243.8,Medium
-Cinnamon,7,2022,415739.25,Medium
-Cinnamon,8,2022,439354.84,Medium
-Cinnamon,9,2022,414925.43,Medium
-Cinnamon,10,2022,384193.24,Medium
-Cinnamon,11,2022,369905.43,Medium
-Cinnamon,12,2022,439910.5,Medium
-Cinnamon,1,2023,397726.85,Medium
-Cinnamon,2,2023,413280.03,Medium
-Cinnamon,3,2023,382185.62,Medium
-Cinnamon,4,2023,377799.65,Medium
-Cinnamon,5,2023,421583.16,Medium
-Cinnamon,6,2023,398730.94,Medium
-Cinnamon,7,2023,408577.57,Medium
-Cinnamon,8,2023,422556.99,Medium
-Cinnamon,9,2023,434022.94,Medium
-Cinnamon,10,2023,362044.83,Medium
-Cinnamon,11,2023,394184.12,Medium
-Cinnamon,12,2023,412281.07,Medium
-Cinnamon,1,2024,378184.94,Medium
-Cinnamon,2,2024,386611.99,Medium
-Cinnamon,3,2024,387032.23,Medium
-Cinnamon,4,2024,436574.7,Medium
-Cinnamon,5,2024,366267.05,Medium
-Cinnamon,6,2024,366820.65,Medium
-Cinnamon,7,2024,407382.79,Medium
-Cinnamon,8,2024,416031.26,Medium
-Cinnamon,9,2024,406698.05,Medium
-Cinnamon,10,2024,367931.55,Medium
-Cinnamon,11,2024,413257.49,Medium
-Cinnamon,12,2024,368823.33,Medium
-Cinnamon,1,2025,399593.43,Medium
-Cinnamon,2,2025,375674.21,Medium
-Cinnamon,3,2025,398283.48,Medium
-Cinnamon,4,2025,373616.8,Medium
-Cinnamon,5,2025,384288.32,Medium
-Cinnamon,6,2025,397315.44,Medium
-Cinnamon,7,2025,390499.97,Medium
-Cinnamon,8,2025,396199.57,Medium
-Cinnamon,9,2025,386834.12,Medium
-Cinnamon,10,2025,404268.7,Medium
-Cinnamon,11,2025,403320.3,Medium
-Cinnamon,12,2025,427918.47,Medium
-Cinnamon,1,2026,426999.19,Medium
-Cinnamon,2,2026,367415.46,Medium
-Cinnamon,3,2026,429576.35,Medium
-Cinnamon,4,2026,438069.35,Medium
-Cinnamon,5,2026,363387.57,Medium
-Cinnamon,6,2026,375824.01,Medium
-Cinnamon,7,2026,403101.14,Medium
-Cinnamon,8,2026,408919.8,Medium
-Cinnamon,9,2026,410829.78,Medium
-Cinnamon,10,2026,384123.71,Medium
-Cinnamon,11,2026,389741.44,Medium
-Cinnamon,12,2026,379986.55,Medium
-Vanilla,1,2021,14061649.36,Medium
-Vanilla,2,2021,14283086.1,Medium
-Vanilla,3,2021,13687775.02,Medium
-Vanilla,4,2021,16140231.17,Medium
-Vanilla,5,2021,13997544.41,Medium
-Vanilla,6,2021,14616123.87,Medium
-Vanilla,7,2021,14426987.59,Medium
-Vanilla,8,2021,15956032.44,Medium
-Vanilla,9,2021,15892533.69,Medium
-Vanilla,10,2021,15907714.08,Medium
-Vanilla,11,2021,16229804.37,Medium
-Vanilla,12,2021,15319827.39,Medium
-Vanilla,1,2022,16169159.34,Medium
-Vanilla,2,2022,14453690.21,Medium
-Vanilla,3,2022,14643119.26,Medium
-Vanilla,4,2022,14597679.57,Medium
-Vanilla,5,2022,15245235.1,Medium
-Vanilla,6,2022,15127290.78,Medium
-Vanilla,7,2022,15941977.87,Medium
-Vanilla,8,2022,14683307.13,Medium
-Vanilla,9,2022,13876699.05,Medium
-Vanilla,10,2022,15568149.91,Medium
-Vanilla,11,2022,14001441.32,Medium
-Vanilla,12,2022,15714735.08,Medium
-Vanilla,1,2023,14064668.45,Medium
-Vanilla,2,2023,14583005.85,Medium
-Vanilla,3,2023,15483070.77,Medium
-Vanilla,4,2023,14449652.69,Medium
-Vanilla,5,2023,15333500.14,Medium
-Vanilla,6,2023,15599632.23,Medium
-Vanilla,7,2023,14889217.33,Medium
-Vanilla,8,2023,14856397.26,Medium
-Vanilla,9,2023,13862538.18,Medium
-Vanilla,10,2023,16383057.01,Medium
-Vanilla,11,2023,15306658.67,Medium
-Vanilla,12,2023,14998011.67,Medium
-Vanilla,1,2024,14170611.15,Medium
-Vanilla,2,2024,16018371.82,Medium
-Vanilla,3,2024,15895446.89,Medium
-Vanilla,4,2024,14014302.07,Medium
-Vanilla,5,2024,15079294.84,Medium
-Vanilla,6,2024,14452721.48,Medium
-Vanilla,7,2024,15931135.22,Medium
-Vanilla,8,2024,16083731.56,Medium
-Vanilla,9,2024,15369965.51,Medium
-Vanilla,10,2024,15137441.11,Medium
-Vanilla,11,2024,14619987.49,Medium
-Vanilla,12,2024,13657808.15,Medium
-Vanilla,1,2025,15313904.12,Medium
-Vanilla,2,2025,15146862.26,Medium
-Vanilla,3,2025,16067546.05,Medium
-Vanilla,4,2025,15089450.14,Medium
-Vanilla,5,2025,14107359.75,Medium
-Vanilla,6,2025,13786344.69,Medium
-Vanilla,7,2025,15549795.38,Medium
-Vanilla,8,2025,15527922.92,Medium
-Vanilla,9,2025,16043796.46,Medium
-Vanilla,10,2025,15574248.14,Medium
-Vanilla,11,2025,14551132.34,Medium
-Vanilla,12,2025,14298935.38,Medium
-Vanilla,1,2026,14296219.05,Medium
-Vanilla,2,2026,15909671.36,Medium
-Vanilla,3,2026,14591192.99,Medium
-Vanilla,4,2026,15315651.83,Medium
-Vanilla,5,2026,15885523.24,Medium
-Vanilla,6,2026,15691072.48,Medium
-Vanilla,7,2026,14318799.65,Medium
-Vanilla,8,2026,13963331.18,Medium
-Vanilla,9,2026,14256322.43,Medium
-Vanilla,10,2026,15036093.72,Medium
-Vanilla,11,2026,15509635.49,Medium
-Vanilla,12,2026,13560602.16,Medium
-Bitter gourd,1,2021,35173.08,Medium
-Bitter gourd,2,2021,31644.27,Medium
-Bitter gourd,3,2021,34518.08,Medium
-Bitter gourd,4,2021,32886.69,Medium
-Bitter gourd,5,2021,34717.58,Medium
-Bitter gourd,6,2021,36515.65,Medium
-Bitter gourd,7,2021,37607.55,Medium
-Bitter gourd,8,2021,32918.63,Medium
-Bitter gourd,9,2021,31988.03,Medium
-Bitter gourd,10,2021,35241.89,Medium
-Bitter gourd,11,2021,37181.23,Medium
-Bitter gourd,12,2021,38454.46,Medium
-Bitter gourd,1,2022,34386.34,Medium
-Bitter gourd,2,2022,33750.41,Medium
-Bitter gourd,3,2022,37773.43,Medium
-Bitter gourd,4,2022,31817.57,Medium
-Bitter gourd,5,2022,35803.16,Medium
-Bitter gourd,6,2022,36290.68,Medium
-Bitter gourd,7,2022,37705.52,Medium
-Bitter gourd,8,2022,34329.42,Medium
-Bitter gourd,9,2022,31785.34,Medium
-Bitter gourd,10,2022,33776.9,Medium
-Bitter gourd,11,2022,38003.97,Medium
-Bitter gourd,12,2022,37099.71,Medium
-Bitter gourd,1,2023,37250.45,Medium
-Bitter gourd,2,2023,31679.89,Medium
-Bitter gourd,3,2023,32856.91,Medium
-Bitter gourd,4,2023,38426.04,Medium
-Bitter gourd,5,2023,31641.06,Medium
-Bitter gourd,6,2023,34411.94,Medium
-Bitter gourd,7,2023,38325.8,Medium
-Bitter gourd,8,2023,33231.07,Medium
-Bitter gourd,9,2023,32611.19,Medium
-Bitter gourd,10,2023,32895.7,Medium
-Bitter gourd,11,2023,34606.94,Medium
-Bitter gourd,12,2023,34218.95,Medium
-Bitter gourd,1,2024,36670.44,Medium
-Bitter gourd,2,2024,34634.35,Medium
-Bitter gourd,3,2024,36328.88,Medium
-Bitter gourd,4,2024,33109.96,Medium
-Bitter gourd,5,2024,36686.0,Medium
-Bitter gourd,6,2024,35699.04,Medium
-Bitter gourd,7,2024,33707.84,Medium
-Bitter gourd,8,2024,37188.33,Medium
-Bitter gourd,9,2024,32723.65,Medium
-Bitter gourd,10,2024,36501.92,Medium
-Bitter gourd,11,2024,33318.49,Medium
-Bitter gourd,12,2024,32807.88,Medium
-Bitter gourd,1,2025,38320.18,Medium
-Bitter gourd,2,2025,37384.01,Medium
-Bitter gourd,3,2025,37522.9,Medium
-Bitter gourd,4,2025,33268.59,Medium
-Bitter gourd,5,2025,37994.86,Medium
-Bitter gourd,6,2025,33217.91,Medium
-Bitter gourd,7,2025,35201.21,Medium
-Bitter gourd,8,2025,32584.68,Medium
-Bitter gourd,9,2025,34954.9,Medium
-Bitter gourd,10,2025,37190.32,Medium
-Bitter gourd,11,2025,31755.24,Medium
-Bitter gourd,12,2025,34257.02,Medium
-Bitter gourd,1,2026,36649.14,Medium
-Bitter gourd,2,2026,37079.23,Medium
-Bitter gourd,3,2026,34036.83,Medium
-Bitter gourd,4,2026,36169.74,Medium
-Bitter gourd,5,2026,34319.79,Medium
-Bitter gourd,6,2026,37248.18,Medium
-Bitter gourd,7,2026,38211.43,Medium
-Bitter gourd,8,2026,32096.08,Medium
-Bitter gourd,9,2026,36111.64,Medium
-Bitter gourd,10,2026,37543.2,Medium
-Bitter gourd,11,2026,31726.68,Medium
-Bitter gourd,12,2026,34781.54,Medium
-Snake gourd,1,2021,25601.05,Medium
-Snake gourd,2,2021,26149.96,Medium
-Snake gourd,3,2021,25785.53,Medium
-Snake gourd,4,2021,27259.17,Medium
-Snake gourd,5,2021,25029.58,Medium
-Snake gourd,6,2021,25891.13,Medium
-Snake gourd,7,2021,25302.26,Medium
-Snake gourd,8,2021,23504.61,Medium
-Snake gourd,9,2021,24810.69,Medium
-Snake gourd,10,2021,25241.8,Medium
-Snake gourd,11,2021,24000.39,Medium
-Snake gourd,12,2021,25804.15,Medium
-Snake gourd,1,2022,26846.86,Medium
-Snake gourd,2,2022,25857.51,Medium
-Snake gourd,3,2022,23367.38,Medium
-Snake gourd,4,2022,25299.2,Medium
-Snake gourd,5,2022,26777.92,Medium
-Snake gourd,6,2022,27117.69,Medium
-Snake gourd,7,2022,24572.81,Medium
-Snake gourd,8,2022,27448.85,Medium
-Snake gourd,9,2022,25275.29,Medium
-Snake gourd,10,2022,22982.89,Medium
-Snake gourd,11,2022,25605.62,Medium
-Snake gourd,12,2022,23600.71,Medium
-Snake gourd,1,2023,23087.36,Medium
-Snake gourd,2,2023,25317.82,Medium
-Snake gourd,3,2023,24967.16,Medium
-Snake gourd,4,2023,25582.61,Medium
-Snake gourd,5,2023,26010.35,Medium
-Snake gourd,6,2023,25470.89,Medium
-Snake gourd,7,2023,22681.49,Medium
-Snake gourd,8,2023,22652.31,Medium
-Snake gourd,9,2023,27339.74,Medium
-Snake gourd,10,2023,23723.0,Medium
-Snake gourd,11,2023,27308.11,Medium
-Snake gourd,12,2023,26993.96,Medium
-Snake gourd,1,2024,24098.28,Medium
-Snake gourd,2,2024,23401.89,Medium
-Snake gourd,3,2024,27023.91,Medium
-Snake gourd,4,2024,25189.6,Medium
-Snake gourd,5,2024,22908.68,Medium
-Snake gourd,6,2024,26566.58,Medium
-Snake gourd,7,2024,26093.25,Medium
-Snake gourd,8,2024,23205.54,Medium
-Snake gourd,9,2024,23836.55,Medium
-Snake gourd,10,2024,25604.2,Medium
-Snake gourd,11,2024,25740.83,Medium
-Snake gourd,12,2024,24535.09,Medium
-Snake gourd,1,2025,24604.16,Medium
-Snake gourd,2,2025,22530.56,Medium
-Snake gourd,3,2025,27060.33,Medium
-Snake gourd,4,2025,25951.94,Medium
-Snake gourd,5,2025,23648.43,Medium
-Snake gourd,6,2025,23965.7,Medium
-Snake gourd,7,2025,23544.9,Medium
-Snake gourd,8,2025,26790.91,Medium
-Snake gourd,9,2025,25403.62,Medium
-Snake gourd,10,2025,22827.74,Medium
-Snake gourd,11,2025,26157.09,Medium
-Snake gourd,12,2025,25542.22,Medium
-Snake gourd,1,2026,25356.04,Medium
-Snake gourd,2,2026,23966.07,Medium
-Snake gourd,3,2026,23214.84,Medium
-Snake gourd,4,2026,23674.45,Medium
-Snake gourd,5,2026,26273.07,Medium
-Snake gourd,6,2026,23663.21,Medium
-Snake gourd,7,2026,24312.49,Medium
-Snake gourd,8,2026,26607.9,Medium
-Snake gourd,9,2026,22936.83,Medium
-Snake gourd,10,2026,24343.97,Medium
-Snake gourd,11,2026,23850.57,Medium
-Snake gourd,12,2026,23654.28,Medium
-Ash gourd,1,2021,20161.26,Medium
-Ash gourd,2,2021,18507.35,Medium
-Ash gourd,3,2021,20571.99,Medium
-Ash gourd,4,2021,18660.4,Medium
-Ash gourd,5,2021,20037.99,Medium
-Ash gourd,6,2021,19285.73,Medium
-Ash gourd,7,2021,20846.09,Medium
-Ash gourd,8,2021,21230.78,Medium
-Ash gourd,9,2021,19264.97,Medium
-Ash gourd,10,2021,21571.72,Medium
-Ash gourd,11,2021,18922.11,Medium
-Ash gourd,12,2021,19671.18,Medium
-Ash gourd,1,2022,18564.14,Medium
-Ash gourd,2,2022,18554.02,Medium
-Ash gourd,3,2022,21431.69,Medium
-Ash gourd,4,2022,20549.43,Medium
-Ash gourd,5,2022,18597.41,Medium
-Ash gourd,6,2022,19762.39,Medium
-Ash gourd,7,2022,19074.6,Medium
-Ash gourd,8,2022,18205.54,Medium
-Ash gourd,9,2022,20813.48,Medium
-Ash gourd,10,2022,19881.12,Medium
-Ash gourd,11,2022,19978.5,Medium
-Ash gourd,12,2022,19978.05,Medium
-Ash gourd,1,2023,18208.06,Medium
-Ash gourd,2,2023,21589.56,Medium
-Ash gourd,3,2023,19548.09,Medium
-Ash gourd,4,2023,19701.44,Medium
-Ash gourd,5,2023,20253.9,Medium
-Ash gourd,6,2023,21212.01,Medium
-Ash gourd,7,2023,18764.49,Medium
-Ash gourd,8,2023,19699.48,Medium
-Ash gourd,9,2023,21464.26,Medium
-Ash gourd,10,2023,20668.3,Medium
-Ash gourd,11,2023,21072.19,Medium
-Ash gourd,12,2023,19058.73,Medium
-Ash gourd,1,2024,21220.03,Medium
-Ash gourd,2,2024,21828.82,Medium
-Ash gourd,3,2024,18247.44,Medium
-Ash gourd,4,2024,20277.13,Medium
-Ash gourd,5,2024,21519.87,Medium
-Ash gourd,6,2024,21336.36,Medium
-Ash gourd,7,2024,21263.07,Medium
-Ash gourd,8,2024,19777.49,Medium
-Ash gourd,9,2024,21921.45,Medium
-Ash gourd,10,2024,19575.31,Medium
-Ash gourd,11,2024,19662.41,Medium
-Ash gourd,12,2024,21673.82,Medium
-Ash gourd,1,2025,19576.83,Medium
-Ash gourd,2,2025,20739.66,Medium
-Ash gourd,3,2025,18924.33,Medium
-Ash gourd,4,2025,18887.34,Medium
-Ash gourd,5,2025,19264.34,Medium
-Ash gourd,6,2025,18852.35,Medium
-Ash gourd,7,2025,18406.24,Medium
-Ash gourd,8,2025,21066.5,Medium
-Ash gourd,9,2025,21143.9,Medium
-Ash gourd,10,2025,21252.37,Medium
-Ash gourd,11,2025,19654.18,Medium
-Ash gourd,12,2025,19998.78,Medium
-Ash gourd,1,2026,19058.03,Medium
-Ash gourd,2,2026,19145.71,Medium
-Ash gourd,3,2026,19372.02,Medium
-Ash gourd,4,2026,18995.11,Medium
-Ash gourd,5,2026,20071.74,Medium
-Ash gourd,6,2026,21303.74,Medium
-Ash gourd,7,2026,19731.78,Medium
-Ash gourd,8,2026,19243.17,Medium
-Ash gourd,9,2026,20854.78,Medium
-Ash gourd,10,2026,18691.17,Medium
-Ash gourd,11,2026,20645.28,Medium
-Ash gourd,12,2026,20357.1,Medium
-Brinjal,1,2021,32751.17,Medium
-Brinjal,2,2021,30045.83,Medium
-Brinjal,3,2021,32704.97,Medium
-Brinjal,4,2021,31472.43,Medium
-Brinjal,5,2021,32916.62,Medium
-Brinjal,6,2021,29861.14,Medium
-Brinjal,7,2021,31796.8,Medium
-Brinjal,8,2021,31222.7,Medium
-Brinjal,9,2021,32708.3,Medium
-Brinjal,10,2021,28204.27,Medium
-Brinjal,11,2021,29573.98,Medium
-Brinjal,12,2021,32248.95,Medium
-Brinjal,1,2022,29128.05,Medium
-Brinjal,2,2022,30510.47,Medium
-Brinjal,3,2022,27939.57,Medium
-Brinjal,4,2022,28679.95,Medium
-Brinjal,5,2022,27612.17,Medium
-Brinjal,6,2022,28031.36,Medium
-Brinjal,7,2022,28152.12,Medium
-Brinjal,8,2022,27756.61,Medium
-Brinjal,9,2022,32480.21,Medium
-Brinjal,10,2022,30333.76,Medium
-Brinjal,11,2022,31690.32,Medium
-Brinjal,12,2022,28277.36,Medium
-Brinjal,1,2023,27684.6,Medium
-Brinjal,2,2023,32103.77,Medium
-Brinjal,3,2023,27338.42,Medium
-Brinjal,4,2023,28889.33,Medium
-Brinjal,5,2023,31022.16,Medium
-Brinjal,6,2023,32142.17,Medium
-Brinjal,7,2023,31268.75,Medium
-Brinjal,8,2023,27321.53,Medium
-Brinjal,9,2023,30183.46,Medium
-Brinjal,10,2023,28753.96,Medium
-Brinjal,11,2023,31606.63,Medium
-Brinjal,12,2023,31794.78,Medium
-Brinjal,1,2024,31436.09,Medium
-Brinjal,2,2024,32632.56,Medium
-Brinjal,3,2024,28185.59,Medium
-Brinjal,4,2024,32806.22,Medium
-Brinjal,5,2024,30341.32,Medium
-Brinjal,6,2024,27693.24,Medium
-Brinjal,7,2024,28603.75,Medium
-Brinjal,8,2024,31240.76,Medium
-Brinjal,9,2024,27467.81,Medium
-Brinjal,10,2024,29148.85,Medium
-Brinjal,11,2024,27661.04,Medium
-Brinjal,12,2024,31931.3,Medium
-Brinjal,1,2025,30625.77,Medium
-Brinjal,2,2025,28038.46,Medium
-Brinjal,3,2025,31697.85,Medium
-Brinjal,4,2025,32772.47,Medium
-Brinjal,5,2025,29834.22,Medium
-Brinjal,6,2025,31995.68,Medium
-Brinjal,7,2025,32796.98,Medium
-Brinjal,8,2025,31710.33,Medium
-Brinjal,9,2025,32395.76,Medium
-Brinjal,10,2025,32184.12,Medium
-Brinjal,11,2025,32339.28,Medium
-Brinjal,12,2025,29104.44,Medium
-Brinjal,1,2026,28673.69,Medium
-Brinjal,2,2026,27393.29,Medium
-Brinjal,3,2026,32746.15,Medium
-Brinjal,4,2026,27009.81,Medium
-Brinjal,5,2026,32125.74,Medium
-Brinjal,6,2026,27858.67,Medium
-Brinjal,7,2026,29568.64,Medium
-Brinjal,8,2026,30213.86,Medium
-Brinjal,9,2026,30403.3,Medium
-Brinjal,10,2026,32665.34,Medium
-Brinjal,11,2026,32959.76,Medium
-Brinjal,12,2026,28934.3,Medium
-Okra,1,2021,37049.06,Medium
-Okra,2,2021,37305.29,Medium
-Okra,3,2021,35631.01,Medium
-Okra,4,2021,35845.65,Medium
-Okra,5,2021,32611.23,Medium
-Okra,6,2021,38191.82,Medium
-Okra,7,2021,38259.65,Medium
-Okra,8,2021,34277.32,Medium
-Okra,9,2021,35321.36,Medium
-Okra,10,2021,32724.51,Medium
-Okra,11,2021,34403.27,Medium
-Okra,12,2021,34218.94,Medium
-Okra,1,2022,36808.81,Medium
-Okra,2,2022,34819.26,Medium
-Okra,3,2022,36548.99,Medium
-Okra,4,2022,33793.19,Medium
-Okra,5,2022,32453.09,Medium
-Okra,6,2022,33848.78,Medium
-Okra,7,2022,35384.06,Medium
-Okra,8,2022,34455.73,Medium
-Okra,9,2022,32742.0,Medium
-Okra,10,2022,35671.83,Medium
-Okra,11,2022,38313.19,Medium
-Okra,12,2022,35278.14,Medium
-Okra,1,2023,37824.2,Medium
-Okra,2,2023,33814.63,Medium
-Okra,3,2023,35989.47,Medium
-Okra,4,2023,35407.73,Medium
-Okra,5,2023,34931.49,Medium
-Okra,6,2023,32240.26,Medium
-Okra,7,2023,33465.78,Medium
-Okra,8,2023,36533.07,Medium
-Okra,9,2023,33051.88,Medium
-Okra,10,2023,32146.28,Medium
-Okra,11,2023,33140.78,Medium
-Okra,12,2023,31990.98,Medium
-Okra,1,2024,36039.28,Medium
-Okra,2,2024,35094.14,Medium
-Okra,3,2024,36377.19,Medium
-Okra,4,2024,33107.04,Medium
-Okra,5,2024,38021.44,Medium
-Okra,6,2024,32454.19,Medium
-Okra,7,2024,33936.17,Medium
-Okra,8,2024,34577.8,Medium
-Okra,9,2024,37755.46,Medium
-Okra,10,2024,37931.82,Medium
-Okra,11,2024,37937.53,Medium
-Okra,12,2024,37907.82,Medium
-Okra,1,2025,38336.36,Medium
-Okra,2,2025,37297.49,Medium
-Okra,3,2025,37336.72,Medium
-Okra,4,2025,37147.49,Medium
-Okra,5,2025,34040.18,Medium
-Okra,6,2025,36284.09,Medium
-Okra,7,2025,35359.92,Medium
-Okra,8,2025,35935.65,Medium
-Okra,9,2025,35557.69,Medium
-Okra,10,2025,36215.76,Medium
-Okra,11,2025,35341.84,Medium
-Okra,12,2025,33374.28,Medium
-Okra,1,2026,35484.84,Medium
-Okra,2,2026,37890.86,Medium
-Okra,3,2026,31946.08,Medium
-Okra,4,2026,35714.78,Medium
-Okra,5,2026,36055.32,Medium
-Okra,6,2026,37151.8,Medium
-Okra,7,2026,37692.7,Medium
-Okra,8,2026,35655.69,Medium
-Okra,9,2026,36282.21,Medium
-Okra,10,2026,32675.58,Medium
-Okra,11,2026,34859.06,Medium
-Okra,12,2026,34777.17,Medium
-Tomato,1,2021,23296.86,Medium
-Tomato,2,2021,23107.35,Medium
-Tomato,3,2021,22556.33,Medium
-Tomato,4,2021,26025.45,Medium
-Tomato,5,2021,23722.37,Medium
-Tomato,6,2021,24782.18,Medium
-Tomato,7,2021,24550.81,Medium
-Tomato,8,2021,23465.72,Medium
-Tomato,9,2021,24678.09,Medium
-Tomato,10,2021,26722.28,Medium
-Tomato,11,2021,24122.59,Medium
-Tomato,12,2021,25974.49,Medium
-Tomato,1,2022,24084.78,Medium
-Tomato,2,2022,26935.87,Medium
-Tomato,3,2022,27247.64,Medium
-Tomato,4,2022,27184.17,Medium
-Tomato,5,2022,26027.54,Medium
-Tomato,6,2022,24696.76,Medium
-Tomato,7,2022,26814.08,Medium
-Tomato,8,2022,23258.98,Medium
-Tomato,9,2022,26630.79,Medium
-Tomato,10,2022,24421.32,Medium
-Tomato,11,2022,22767.3,Medium
-Tomato,12,2022,26446.73,Medium
-Tomato,1,2023,27082.27,Medium
-Tomato,2,2023,24342.52,Medium
-Tomato,3,2023,24679.63,Medium
-Tomato,4,2023,23884.42,Medium
-Tomato,5,2023,26962.31,Medium
-Tomato,6,2023,25501.4,Medium
-Tomato,7,2023,25749.58,Medium
-Tomato,8,2023,25488.82,Medium
-Tomato,9,2023,22898.07,Medium
-Tomato,10,2023,26334.84,Medium
-Tomato,11,2023,25708.16,Medium
-Tomato,12,2023,24652.02,Medium
-Tomato,1,2024,22617.3,Medium
-Tomato,2,2024,23256.07,Medium
-Tomato,3,2024,24005.76,Medium
-Tomato,4,2024,23296.02,Medium
-Tomato,5,2024,23381.57,Medium
-Tomato,6,2024,23247.64,Medium
-Tomato,7,2024,24965.91,Medium
-Tomato,8,2024,27310.32,Medium
-Tomato,9,2024,24171.0,Medium
-Tomato,10,2024,24508.83,Medium
-Tomato,11,2024,24133.82,Medium
-Tomato,12,2024,23298.07,Medium
-Tomato,1,2025,24026.05,Medium
-Tomato,2,2025,23893.72,Medium
-Tomato,3,2025,25550.34,Medium
-Tomato,4,2025,24169.41,Medium
-Tomato,5,2025,22530.35,Medium
-Tomato,6,2025,25939.66,Medium
-Tomato,7,2025,26812.32,Medium
-Tomato,8,2025,25062.09,Medium
-Tomato,9,2025,22805.98,Medium
-Tomato,10,2025,26013.27,Medium
-Tomato,11,2025,27246.1,Medium
-Tomato,12,2025,22587.09,Medium
-Tomato,1,2026,23368.63,Medium
-Tomato,2,2026,24525.25,Medium
-Tomato,3,2026,27458.85,Medium
-Tomato,4,2026,23416.92,Medium
-Tomato,5,2026,23981.82,Medium
-Tomato,6,2026,26864.68,Medium
-Tomato,7,2026,26537.13,Medium
-Tomato,8,2026,25745.22,Medium
-Tomato,9,2026,23774.81,Medium
-Tomato,10,2026,26160.43,Medium
-Tomato,11,2026,24083.31,Medium
-Tomato,12,2026,22992.73,Medium
-Chilli,1,2021,87338.6,Medium
-Chilli,2,2021,83090.01,Medium
-Chilli,3,2021,80958.57,Medium
-Chilli,4,2021,86916.86,Medium
-Chilli,5,2021,75048.39,Medium
-Chilli,6,2021,75390.16,Medium
-Chilli,7,2021,78245.9,Medium
-Chilli,8,2021,87395.16,Medium
-Chilli,9,2021,73352.27,Medium
-Chilli,10,2021,87083.24,Medium
-Chilli,11,2021,75913.67,Medium
-Chilli,12,2021,86699.4,Medium
-Chilli,1,2022,81569.0,Medium
-Chilli,2,2022,86296.84,Medium
-Chilli,3,2022,79751.81,Medium
-Chilli,4,2022,76143.16,Medium
-Chilli,5,2022,73814.36,Medium
-Chilli,6,2022,85565.69,Medium
-Chilli,7,2022,74703.81,Medium
-Chilli,8,2022,78629.26,Medium
-Chilli,9,2022,84028.48,Medium
-Chilli,10,2022,80546.75,Medium
-Chilli,11,2022,76314.06,Medium
-Chilli,12,2022,78853.99,Medium
-Chilli,1,2023,75004.99,Medium
-Chilli,2,2023,76175.99,Medium
-Chilli,3,2023,75941.23,Medium
-Chilli,4,2023,85570.95,Medium
-Chilli,5,2023,85594.4,Medium
-Chilli,6,2023,81735.59,Medium
-Chilli,7,2023,79140.93,Medium
-Chilli,8,2023,87169.85,Medium
-Chilli,9,2023,77128.11,Medium
-Chilli,10,2023,80242.74,Medium
-Chilli,11,2023,83207.64,Medium
-Chilli,12,2023,78221.15,Medium
-Chilli,1,2024,78457.5,Medium
-Chilli,2,2024,72918.82,Medium
-Chilli,3,2024,86438.62,Medium
-Chilli,4,2024,82426.89,Medium
-Chilli,5,2024,81029.03,Medium
-Chilli,6,2024,83545.66,Medium
-Chilli,7,2024,87526.16,Medium
-Chilli,8,2024,86172.06,Medium
-Chilli,9,2024,87871.36,Medium
-Chilli,10,2024,82124.38,Medium
-Chilli,11,2024,79566.2,Medium
-Chilli,12,2024,72434.72,Medium
-Chilli,1,2025,86812.1,Medium
-Chilli,2,2025,81799.3,Medium
-Chilli,3,2025,73612.48,Medium
-Chilli,4,2025,80680.66,Medium
-Chilli,5,2025,83644.31,Medium
-Chilli,6,2025,80610.29,Medium
-Chilli,7,2025,75291.7,Medium
-Chilli,8,2025,83148.72,Medium
-Chilli,9,2025,75635.37,Medium
-Chilli,10,2025,78290.37,Medium
-Chilli,11,2025,82424.17,Medium
-Chilli,12,2025,75718.46,Medium
-Chilli,1,2026,81850.33,Medium
-Chilli,2,2026,74745.98,Medium
-Chilli,3,2026,86565.75,Medium
-Chilli,4,2026,81092.06,Medium
-Chilli,5,2026,80253.3,Medium
-Chilli,6,2026,75560.6,Medium
-Chilli,7,2026,78579.89,Medium
-Chilli,8,2026,82710.87,Medium
-Chilli,9,2026,79576.49,Medium
-Chilli,10,2026,84796.09,Medium
-Chilli,11,2026,79522.39,Medium
-Chilli,12,2026,79452.29,Medium
-Cucumber,1,2021,18176.04,Medium
-Cucumber,2,2021,18493.79,Medium
-Cucumber,3,2021,20463.62,Medium
-Cucumber,4,2021,20923.64,Medium
-Cucumber,5,2021,18075.75,Medium
-Cucumber,6,2021,21927.36,Medium
-Cucumber,7,2021,20334.38,Medium
-Cucumber,8,2021,19886.5,Medium
-Cucumber,9,2021,21431.65,Medium
-Cucumber,10,2021,20521.95,Medium
-Cucumber,11,2021,18422.08,Medium
-Cucumber,12,2021,20185.22,Medium
-Cucumber,1,2022,20887.95,Medium
-Cucumber,2,2022,19742.73,Medium
-Cucumber,3,2022,21140.09,Medium
-Cucumber,4,2022,18700.03,Medium
-Cucumber,5,2022,19009.5,Medium
-Cucumber,6,2022,21720.76,Medium
-Cucumber,7,2022,18564.92,Medium
-Cucumber,8,2022,18407.1,Medium
-Cucumber,9,2022,18874.91,Medium
-Cucumber,10,2022,21512.25,Medium
-Cucumber,11,2022,21031.77,Medium
-Cucumber,12,2022,21018.89,Medium
-Cucumber,1,2023,21068.91,Medium
-Cucumber,2,2023,19832.6,Medium
-Cucumber,3,2023,20274.37,Medium
-Cucumber,4,2023,21125.12,Medium
-Cucumber,5,2023,18176.24,Medium
-Cucumber,6,2023,20817.07,Medium
-Cucumber,7,2023,21851.51,Medium
-Cucumber,8,2023,19536.72,Medium
-Cucumber,9,2023,19115.46,Medium
-Cucumber,10,2023,18105.2,Medium
-Cucumber,11,2023,18816.06,Medium
-Cucumber,12,2023,20752.45,Medium
-Cucumber,1,2024,20020.36,Medium
-Cucumber,2,2024,19814.66,Medium
-Cucumber,3,2024,18057.2,Medium
-Cucumber,4,2024,18070.94,Medium
-Cucumber,5,2024,21891.16,Medium
-Cucumber,6,2024,19737.49,Medium
-Cucumber,7,2024,20144.32,Medium
-Cucumber,8,2024,19561.33,Medium
-Cucumber,9,2024,20035.75,Medium
-Cucumber,10,2024,20916.07,Medium
-Cucumber,11,2024,19512.58,Medium
-Cucumber,12,2024,19019.21,Medium
-Cucumber,1,2025,18604.92,Medium
-Cucumber,2,2025,19687.67,Medium
-Cucumber,3,2025,18642.16,Medium
-Cucumber,4,2025,21959.61,Medium
-Cucumber,5,2025,21068.81,Medium
-Cucumber,6,2025,20268.36,Medium
-Cucumber,7,2025,19663.94,Medium
-Cucumber,8,2025,20346.35,Medium
-Cucumber,9,2025,21643.67,Medium
-Cucumber,10,2025,20039.33,Medium
-Cucumber,11,2025,18106.13,Medium
-Cucumber,12,2025,18741.94,Medium
-Cucumber,1,2026,21031.9,Medium
-Cucumber,2,2026,18807.1,Medium
-Cucumber,3,2026,19691.72,Medium
-Cucumber,4,2026,18225.49,Medium
-Cucumber,5,2026,19204.65,Medium
-Cucumber,6,2026,21003.65,Medium
-Cucumber,7,2026,18256.19,Medium
-Cucumber,8,2026,21564.12,Medium
-Cucumber,9,2026,18453.88,Medium
-Cucumber,10,2026,21119.66,Medium
-Cucumber,11,2026,21164.61,Medium
-Cucumber,12,2026,18270.11,Medium
+Crop,Month,Year,Price_Per_Ton,Demand_Level,State
+Coconut,1,2021.0,37087.76,Medium,
+Coconut,2,2021.0,38624.17,Medium,
+Coconut,3,2021.0,39386.88,Medium,
+Coconut,4,2021.0,36234.26,Medium,
+Coconut,5,2021.0,43233.99,Medium,
+Coconut,6,2021.0,43309.54,Medium,
+Coconut,7,2021.0,40679.39,Medium,
+Coconut,8,2021.0,38821.46,Medium,
+Coconut,9,2021.0,39586.24,Medium,
+Coconut,10,2021.0,39989.14,Medium,
+Coconut,11,2021.0,38743.46,Medium,
+Coconut,12,2021.0,43845.76,Medium,
+Coconut,1,2022.0,36296.7,Medium,
+Coconut,2,2022.0,36196.75,Medium,
+Coconut,3,2022.0,42101.74,Medium,
+Coconut,4,2022.0,38264.85,Medium,
+Coconut,5,2022.0,42413.35,Medium,
+Coconut,6,2022.0,43682.98,Medium,
+Coconut,7,2022.0,43365.34,Medium,
+Coconut,8,2022.0,41811.98,Medium,
+Coconut,9,2022.0,42771.15,Medium,
+Coconut,10,2022.0,42988.4,Medium,
+Coconut,11,2022.0,40760.69,Medium,
+Coconut,12,2022.0,43979.26,Medium,
+Coconut,1,2023.0,41615.86,Medium,
+Coconut,2,2023.0,38824.91,Medium,
+Coconut,3,2023.0,39533.32,Medium,
+Coconut,4,2023.0,37529.39,Medium,
+Coconut,5,2023.0,37665.98,Medium,
+Coconut,6,2023.0,37272.94,Medium,
+Coconut,7,2023.0,42511.32,Medium,
+Coconut,8,2023.0,41441.1,Medium,
+Coconut,9,2023.0,41921.7,Medium,
+Coconut,10,2023.0,38818.17,Medium,
+Coconut,11,2023.0,40072.59,Medium,
+Coconut,12,2023.0,42329.95,Medium,
+Coconut,1,2024.0,40224.88,Medium,
+Coconut,2,2024.0,42013.41,Medium,
+Coconut,3,2024.0,40742.14,Medium,
+Coconut,4,2024.0,36219.29,Medium,
+Coconut,5,2024.0,41991.0,Medium,
+Coconut,6,2024.0,42728.9,Medium,
+Coconut,7,2024.0,40588.09,Medium,
+Coconut,8,2024.0,39703.94,Medium,
+Coconut,9,2024.0,40379.65,Medium,
+Coconut,10,2024.0,41396.29,Medium,
+Coconut,11,2024.0,39318.58,Medium,
+Coconut,12,2024.0,36690.49,Medium,
+Coconut,1,2025.0,38450.6,Medium,
+Coconut,2,2025.0,37122.03,Medium,
+Coconut,3,2025.0,38444.16,Medium,
+Coconut,4,2025.0,42319.36,Medium,
+Coconut,5,2025.0,40593.64,Medium,
+Coconut,6,2025.0,40732.13,Medium,
+Coconut,7,2025.0,42925.56,Medium,
+Coconut,8,2025.0,40683.26,Medium,
+Coconut,9,2025.0,39979.07,Medium,
+Coconut,10,2025.0,42067.85,Medium,
+Coconut,11,2025.0,40198.82,Medium,
+Coconut,12,2025.0,43162.8,Medium,
+Coconut,1,2026.0,37976.29,Medium,
+Coconut,2,2026.0,43290.62,Medium,
+Coconut,3,2026.0,39797.89,Medium,
+Coconut,4,2026.0,36372.03,Medium,
+Coconut,5,2026.0,40590.4,Medium,
+Coconut,6,2026.0,38951.7,Medium,
+Coconut,7,2026.0,37009.69,Medium,
+Coconut,8,2026.0,40860.85,Medium,
+Coconut,9,2026.0,37059.29,Medium,
+Coconut,10,2026.0,41452.81,Medium,
+Coconut,11,2026.0,41767.9,Medium,
+Coconut,12,2026.0,41660.07,Medium,
+Rubber,1,2021.0,171049.61,Medium,
+Rubber,2,2021.0,170864.36,Medium,
+Rubber,3,2021.0,154048.72,Medium,
+Rubber,4,2021.0,146943.29,Medium,
+Rubber,5,2021.0,174615.31,Medium,
+Rubber,6,2021.0,158859.46,Medium,
+Rubber,7,2021.0,147974.78,Medium,
+Rubber,8,2021.0,162570.4,Medium,
+Rubber,9,2021.0,161599.91,Medium,
+Rubber,10,2021.0,168144.4,Medium,
+Rubber,11,2021.0,147619.18,Medium,
+Rubber,12,2021.0,146419.4,Medium,
+Rubber,1,2022.0,170060.39,Medium,
+Rubber,2,2022.0,160807.78,Medium,
+Rubber,3,2022.0,173895.48,Medium,
+Rubber,4,2022.0,156132.88,Medium,
+Rubber,5,2022.0,162711.96,Medium,
+Rubber,6,2022.0,154796.12,Medium,
+Rubber,7,2022.0,151121.78,Medium,
+Rubber,8,2022.0,157421.41,Medium,
+Rubber,9,2022.0,172601.07,Medium,
+Rubber,10,2022.0,145223.43,Medium,
+Rubber,11,2022.0,148812.25,Medium,
+Rubber,12,2022.0,169757.65,Medium,
+Rubber,1,2023.0,173650.06,Medium,
+Rubber,2,2023.0,173267.82,Medium,
+Rubber,3,2023.0,150580.27,Medium,
+Rubber,4,2023.0,162406.63,Medium,
+Rubber,5,2023.0,151565.03,Medium,
+Rubber,6,2023.0,175812.61,Medium,
+Rubber,7,2023.0,156429.53,Medium,
+Rubber,8,2023.0,167612.32,Medium,
+Rubber,9,2023.0,159719.81,Medium,
+Rubber,10,2023.0,144980.21,Medium,
+Rubber,11,2023.0,166863.56,Medium,
+Rubber,12,2023.0,159135.85,Medium,
+Rubber,1,2024.0,163596.68,Medium,
+Rubber,2,2024.0,168164.59,Medium,
+Rubber,3,2024.0,146353.91,Medium,
+Rubber,4,2024.0,167295.79,Medium,
+Rubber,5,2024.0,145255.72,Medium,
+Rubber,6,2024.0,167712.33,Medium,
+Rubber,7,2024.0,152083.62,Medium,
+Rubber,8,2024.0,145260.78,Medium,
+Rubber,9,2024.0,156874.71,Medium,
+Rubber,10,2024.0,157446.26,Medium,
+Rubber,11,2024.0,171617.39,Medium,
+Rubber,12,2024.0,152797.13,Medium,
+Rubber,1,2025.0,152244.54,Medium,
+Rubber,2,2025.0,153482.94,Medium,
+Rubber,3,2025.0,161365.13,Medium,
+Rubber,4,2025.0,161382.67,Medium,
+Rubber,5,2025.0,159133.19,Medium,
+Rubber,6,2025.0,167357.76,Medium,
+Rubber,7,2025.0,175975.75,Medium,
+Rubber,8,2025.0,151722.38,Medium,
+Rubber,9,2025.0,156121.48,Medium,
+Rubber,10,2025.0,172241.98,Medium,
+Rubber,11,2025.0,144812.59,Medium,
+Rubber,12,2025.0,169306.67,Medium,
+Rubber,1,2026.0,162311.98,Medium,
+Rubber,2,2026.0,168539.87,Medium,
+Rubber,3,2026.0,149368.36,Medium,
+Rubber,4,2026.0,170531.66,Medium,
+Rubber,5,2026.0,156975.56,Medium,
+Rubber,6,2026.0,175098.24,Medium,
+Rubber,7,2026.0,148801.98,Medium,
+Rubber,8,2026.0,170768.58,Medium,
+Rubber,9,2026.0,169505.89,Medium,
+Rubber,10,2026.0,153206.59,Medium,
+Rubber,11,2026.0,172400.83,Medium,
+Rubber,12,2026.0,145211.26,Medium,
+Black Pepper,1,2021.0,464968.74,Medium,
+Black Pepper,2,2021.0,547022.75,Medium,
+Black Pepper,3,2021.0,482130.39,Medium,
+Black Pepper,4,2021.0,549503.07,Medium,
+Black Pepper,5,2021.0,492871.28,Medium,
+Black Pepper,6,2021.0,463154.52,Medium,
+Black Pepper,7,2021.0,486262.57,Medium,
+Black Pepper,8,2021.0,519774.25,Medium,
+Black Pepper,9,2021.0,470105.46,Medium,
+Black Pepper,10,2021.0,525100.02,Medium,
+Black Pepper,11,2021.0,482103.52,Medium,
+Black Pepper,12,2021.0,499492.83,Medium,
+Black Pepper,1,2022.0,471131.06,Medium,
+Black Pepper,2,2022.0,450031.01,Medium,
+Black Pepper,3,2022.0,509640.93,Medium,
+Black Pepper,4,2022.0,471965.79,Medium,
+Black Pepper,5,2022.0,468753.0,Medium,
+Black Pepper,6,2022.0,542912.33,Medium,
+Black Pepper,7,2022.0,479084.44,Medium,
+Black Pepper,8,2022.0,496807.75,Medium,
+Black Pepper,9,2022.0,480602.72,Medium,
+Black Pepper,10,2022.0,510972.0,Medium,
+Black Pepper,11,2022.0,497184.36,Medium,
+Black Pepper,12,2022.0,455246.21,Medium,
+Black Pepper,1,2023.0,452739.06,Medium,
+Black Pepper,2,2023.0,457638.78,Medium,
+Black Pepper,3,2023.0,482496.62,Medium,
+Black Pepper,4,2023.0,464510.23,Medium,
+Black Pepper,5,2023.0,508370.15,Medium,
+Black Pepper,6,2023.0,455170.57,Medium,
+Black Pepper,7,2023.0,513032.64,Medium,
+Black Pepper,8,2023.0,497557.15,Medium,
+Black Pepper,9,2023.0,450943.25,Medium,
+Black Pepper,10,2023.0,476089.21,Medium,
+Black Pepper,11,2023.0,511129.88,Medium,
+Black Pepper,12,2023.0,474039.62,Medium,
+Black Pepper,1,2024.0,473032.42,Medium,
+Black Pepper,2,2024.0,537938.44,Medium,
+Black Pepper,3,2024.0,475309.4,Medium,
+Black Pepper,4,2024.0,497249.22,Medium,
+Black Pepper,5,2024.0,511481.71,Medium,
+Black Pepper,6,2024.0,454637.55,Medium,
+Black Pepper,7,2024.0,516430.16,Medium,
+Black Pepper,8,2024.0,523084.34,Medium,
+Black Pepper,9,2024.0,510176.02,Medium,
+Black Pepper,10,2024.0,466532.27,Medium,
+Black Pepper,11,2024.0,477312.42,Medium,
+Black Pepper,12,2024.0,454245.0,Medium,
+Black Pepper,1,2025.0,456631.63,Medium,
+Black Pepper,2,2025.0,504063.17,Medium,
+Black Pepper,3,2025.0,458718.19,Medium,
+Black Pepper,4,2025.0,488076.96,Medium,
+Black Pepper,5,2025.0,457040.63,Medium,
+Black Pepper,6,2025.0,472875.37,Medium,
+Black Pepper,7,2025.0,463791.92,Medium,
+Black Pepper,8,2025.0,504899.85,Medium,
+Black Pepper,9,2025.0,458184.85,Medium,
+Black Pepper,10,2025.0,486725.9,Medium,
+Black Pepper,11,2025.0,476457.79,Medium,
+Black Pepper,12,2025.0,491981.83,Medium,
+Black Pepper,1,2026.0,481618.89,Medium,
+Black Pepper,2,2026.0,498255.24,Medium,
+Black Pepper,3,2026.0,453490.12,Medium,
+Black Pepper,4,2026.0,503454.41,Medium,
+Black Pepper,5,2026.0,522253.39,Medium,
+Black Pepper,6,2026.0,467697.99,Medium,
+Black Pepper,7,2026.0,453398.06,Medium,
+Black Pepper,8,2026.0,534412.61,Medium,
+Black Pepper,9,2026.0,524099.19,Medium,
+Black Pepper,10,2026.0,549481.93,Medium,
+Black Pepper,11,2026.0,488109.79,Medium,
+Black Pepper,12,2026.0,523770.4,Medium,
+Cardamom,1,2021.0,1126868.9,Medium,
+Cardamom,2,2021.0,1235345.53,Medium,
+Cardamom,3,2021.0,1169359.93,Medium,
+Cardamom,4,2021.0,1160719.87,Medium,
+Cardamom,5,2021.0,1235029.03,Medium,
+Cardamom,6,2021.0,1176527.97,Medium,
+Cardamom,7,2021.0,1296874.69,Medium,
+Cardamom,8,2021.0,1152125.07,Medium,
+Cardamom,9,2021.0,1297321.02,Medium,
+Cardamom,10,2021.0,1315569.54,Medium,
+Cardamom,11,2021.0,1302517.45,Medium,
+Cardamom,12,2021.0,1149568.65,Medium,
+Cardamom,1,2022.0,1293128.16,Medium,
+Cardamom,2,2022.0,1112527.82,Medium,
+Cardamom,3,2022.0,1272221.06,Medium,
+Cardamom,4,2022.0,1126104.04,Medium,
+Cardamom,5,2022.0,1295248.21,Medium,
+Cardamom,6,2022.0,1180062.09,Medium,
+Cardamom,7,2022.0,1248909.76,Medium,
+Cardamom,8,2022.0,1083846.2,Medium,
+Cardamom,9,2022.0,1140573.79,Medium,
+Cardamom,10,2022.0,1269882.72,Medium,
+Cardamom,11,2022.0,1235802.22,Medium,
+Cardamom,12,2022.0,1208051.34,Medium,
+Cardamom,1,2023.0,1103061.54,Medium,
+Cardamom,2,2023.0,1175961.8,Medium,
+Cardamom,3,2023.0,1243016.81,Medium,
+Cardamom,4,2023.0,1251491.92,Medium,
+Cardamom,5,2023.0,1231270.97,Medium,
+Cardamom,6,2023.0,1162894.02,Medium,
+Cardamom,7,2023.0,1253462.94,Medium,
+Cardamom,8,2023.0,1162910.86,Medium,
+Cardamom,9,2023.0,1171648.26,Medium,
+Cardamom,10,2023.0,1279607.0,Medium,
+Cardamom,11,2023.0,1213246.31,Medium,
+Cardamom,12,2023.0,1282281.92,Medium,
+Cardamom,1,2024.0,1312884.93,Medium,
+Cardamom,2,2024.0,1160350.08,Medium,
+Cardamom,3,2024.0,1254117.89,Medium,
+Cardamom,4,2024.0,1254837.22,Medium,
+Cardamom,5,2024.0,1102311.97,Medium,
+Cardamom,6,2024.0,1207723.65,Medium,
+Cardamom,7,2024.0,1315529.99,Medium,
+Cardamom,8,2024.0,1297218.86,Medium,
+Cardamom,9,2024.0,1197849.94,Medium,
+Cardamom,10,2024.0,1209905.2,Medium,
+Cardamom,11,2024.0,1319030.66,Medium,
+Cardamom,12,2024.0,1300798.63,Medium,
+Cardamom,1,2025.0,1226212.13,Medium,
+Cardamom,2,2025.0,1199403.75,Medium,
+Cardamom,3,2025.0,1260731.76,Medium,
+Cardamom,4,2025.0,1249969.81,Medium,
+Cardamom,5,2025.0,1110804.66,Medium,
+Cardamom,6,2025.0,1172288.76,Medium,
+Cardamom,7,2025.0,1158246.45,Medium,
+Cardamom,8,2025.0,1266480.92,Medium,
+Cardamom,9,2025.0,1170397.37,Medium,
+Cardamom,10,2025.0,1262144.03,Medium,
+Cardamom,11,2025.0,1303446.24,Medium,
+Cardamom,12,2025.0,1178346.87,Medium,
+Cardamom,1,2026.0,1092441.71,Medium,
+Cardamom,2,2026.0,1107360.14,Medium,
+Cardamom,3,2026.0,1271403.18,Medium,
+Cardamom,4,2026.0,1113892.81,Medium,
+Cardamom,5,2026.0,1292502.94,Medium,
+Cardamom,6,2026.0,1161729.65,Medium,
+Cardamom,7,2026.0,1210768.41,Medium,
+Cardamom,8,2026.0,1169720.07,Medium,
+Cardamom,9,2026.0,1270799.22,Medium,
+Cardamom,10,2026.0,1156328.26,Medium,
+Cardamom,11,2026.0,1088530.15,Medium,
+Cardamom,12,2026.0,1289239.59,Medium,
+Coffee,1,2021.0,162235.59,Medium,
+Coffee,2,2021.0,195622.86,Medium,
+Coffee,3,2021.0,176418.7,Medium,
+Coffee,4,2021.0,174156.44,Medium,
+Coffee,5,2021.0,173744.28,Medium,
+Coffee,6,2021.0,179371.3,Medium,
+Coffee,7,2021.0,180375.7,Medium,
+Coffee,8,2021.0,171126.61,Medium,
+Coffee,9,2021.0,170659.17,Medium,
+Coffee,10,2021.0,187571.15,Medium,
+Coffee,11,2021.0,185695.47,Medium,
+Coffee,12,2021.0,172884.34,Medium,
+Coffee,1,2022.0,196400.66,Medium,
+Coffee,2,2022.0,184112.89,Medium,
+Coffee,3,2022.0,183729.96,Medium,
+Coffee,4,2022.0,183160.95,Medium,
+Coffee,5,2022.0,180588.96,Medium,
+Coffee,6,2022.0,192362.32,Medium,
+Coffee,7,2022.0,180181.92,Medium,
+Coffee,8,2022.0,192889.9,Medium,
+Coffee,9,2022.0,195947.52,Medium,
+Coffee,10,2022.0,191226.64,Medium,
+Coffee,11,2022.0,169856.19,Medium,
+Coffee,12,2022.0,184563.38,Medium,
+Coffee,1,2023.0,180394.36,Medium,
+Coffee,2,2023.0,187872.22,Medium,
+Coffee,3,2023.0,194416.91,Medium,
+Coffee,4,2023.0,174681.32,Medium,
+Coffee,5,2023.0,186361.81,Medium,
+Coffee,6,2023.0,177366.96,Medium,
+Coffee,7,2023.0,180885.74,Medium,
+Coffee,8,2023.0,169664.38,Medium,
+Coffee,9,2023.0,188940.06,Medium,
+Coffee,10,2023.0,197716.32,Medium,
+Coffee,11,2023.0,195279.8,Medium,
+Coffee,12,2023.0,174702.0,Medium,
+Coffee,1,2024.0,181148.86,Medium,
+Coffee,2,2024.0,191163.02,Medium,
+Coffee,3,2024.0,164663.65,Medium,
+Coffee,4,2024.0,171739.02,Medium,
+Coffee,5,2024.0,175065.67,Medium,
+Coffee,6,2024.0,188259.06,Medium,
+Coffee,7,2024.0,190494.67,Medium,
+Coffee,8,2024.0,163640.43,Medium,
+Coffee,9,2024.0,191587.34,Medium,
+Coffee,10,2024.0,166446.97,Medium,
+Coffee,11,2024.0,187140.08,Medium,
+Coffee,12,2024.0,165961.51,Medium,
+Coffee,1,2025.0,174566.51,Medium,
+Coffee,2,2025.0,166467.51,Medium,
+Coffee,3,2025.0,186688.13,Medium,
+Coffee,4,2025.0,178836.65,Medium,
+Coffee,5,2025.0,195744.92,Medium,
+Coffee,6,2025.0,181727.28,Medium,
+Coffee,7,2025.0,193208.14,Medium,
+Coffee,8,2025.0,190838.9,Medium,
+Coffee,9,2025.0,172416.59,Medium,
+Coffee,10,2025.0,187459.87,Medium,
+Coffee,11,2025.0,193638.06,Medium,
+Coffee,12,2025.0,191716.05,Medium,
+Coffee,1,2026.0,172931.06,Medium,
+Coffee,2,2026.0,162126.83,Medium,
+Coffee,3,2026.0,187610.27,Medium,
+Coffee,4,2026.0,190550.19,Medium,
+Coffee,5,2026.0,180250.97,Medium,
+Coffee,6,2026.0,171509.37,Medium,
+Coffee,7,2026.0,171278.24,Medium,
+Coffee,8,2026.0,169102.63,Medium,
+Coffee,9,2026.0,194004.25,Medium,
+Coffee,10,2026.0,189084.75,Medium,
+Coffee,11,2026.0,180152.65,Medium,
+Coffee,12,2026.0,180181.21,Medium,
+Tea,1,2021.0,150645.9,Medium,
+Tea,2,2021.0,132985.04,Medium,
+Tea,3,2021.0,149759.36,Medium,
+Tea,4,2021.0,130816.12,Medium,
+Tea,5,2021.0,137118.14,Medium,
+Tea,6,2021.0,151054.2,Medium,
+Tea,7,2021.0,149881.77,Medium,
+Tea,8,2021.0,127157.03,Medium,
+Tea,9,2021.0,133370.51,Medium,
+Tea,10,2021.0,136707.88,Medium,
+Tea,11,2021.0,140469.3,Medium,
+Tea,12,2021.0,131816.07,Medium,
+Tea,1,2022.0,151590.56,Medium,
+Tea,2,2022.0,134174.59,Medium,
+Tea,3,2022.0,146629.81,Medium,
+Tea,4,2022.0,136993.27,Medium,
+Tea,5,2022.0,142129.09,Medium,
+Tea,6,2022.0,146296.01,Medium,
+Tea,7,2022.0,145170.65,Medium,
+Tea,8,2022.0,148959.79,Medium,
+Tea,9,2022.0,131388.25,Medium,
+Tea,10,2022.0,132091.54,Medium,
+Tea,11,2022.0,139857.24,Medium,
+Tea,12,2022.0,134517.26,Medium,
+Tea,1,2023.0,153781.17,Medium,
+Tea,2,2023.0,143692.81,Medium,
+Tea,3,2023.0,130282.65,Medium,
+Tea,4,2023.0,146631.2,Medium,
+Tea,5,2023.0,130115.65,Medium,
+Tea,6,2023.0,129292.73,Medium,
+Tea,7,2023.0,128706.35,Medium,
+Tea,8,2023.0,135739.63,Medium,
+Tea,9,2023.0,145039.95,Medium,
+Tea,10,2023.0,128631.33,Medium,
+Tea,11,2023.0,145481.84,Medium,
+Tea,12,2023.0,142364.42,Medium,
+Tea,1,2024.0,128554.63,Medium,
+Tea,2,2024.0,129455.25,Medium,
+Tea,3,2024.0,136980.5,Medium,
+Tea,4,2024.0,144039.95,Medium,
+Tea,5,2024.0,132765.07,Medium,
+Tea,6,2024.0,152752.7,Medium,
+Tea,7,2024.0,130530.7,Medium,
+Tea,8,2024.0,138562.08,Medium,
+Tea,9,2024.0,151305.48,Medium,
+Tea,10,2024.0,136041.86,Medium,
+Tea,11,2024.0,139264.13,Medium,
+Tea,12,2024.0,148710.47,Medium,
+Tea,1,2025.0,151879.12,Medium,
+Tea,2,2025.0,136826.9,Medium,
+Tea,3,2025.0,130381.36,Medium,
+Tea,4,2025.0,143210.63,Medium,
+Tea,5,2025.0,140474.2,Medium,
+Tea,6,2025.0,126849.92,Medium,
+Tea,7,2025.0,136957.31,Medium,
+Tea,8,2025.0,145135.74,Medium,
+Tea,9,2025.0,132141.29,Medium,
+Tea,10,2025.0,133039.21,Medium,
+Tea,11,2025.0,140971.79,Medium,
+Tea,12,2025.0,127969.22,Medium,
+Tea,1,2026.0,149390.12,Medium,
+Tea,2,2026.0,134136.32,Medium,
+Tea,3,2026.0,138480.5,Medium,
+Tea,4,2026.0,134922.38,Medium,
+Tea,5,2026.0,149752.29,Medium,
+Tea,6,2026.0,145725.28,Medium,
+Tea,7,2026.0,149905.29,Medium,
+Tea,8,2026.0,143226.95,Medium,
+Tea,9,2026.0,149692.91,Medium,
+Tea,10,2026.0,151338.01,Medium,
+Tea,11,2026.0,148309.3,Medium,
+Tea,12,2026.0,128618.68,Medium,
+Cocoa,1,2021.0,200135.24,Medium,
+Cocoa,2,2021.0,230333.33,Medium,
+Cocoa,3,2021.0,238143.86,Medium,
+Cocoa,4,2021.0,207164.33,Medium,
+Cocoa,5,2021.0,234892.39,Medium,
+Cocoa,6,2021.0,229568.41,Medium,
+Cocoa,7,2021.0,211080.21,Medium,
+Cocoa,8,2021.0,218025.62,Medium,
+Cocoa,9,2021.0,218445.56,Medium,
+Cocoa,10,2021.0,228694.79,Medium,
+Cocoa,11,2021.0,226440.7,Medium,
+Cocoa,12,2021.0,228499.56,Medium,
+Cocoa,1,2022.0,214294.49,Medium,
+Cocoa,2,2022.0,225726.44,Medium,
+Cocoa,3,2022.0,224516.87,Medium,
+Cocoa,4,2022.0,221384.94,Medium,
+Cocoa,5,2022.0,239561.72,Medium,
+Cocoa,6,2022.0,238718.06,Medium,
+Cocoa,7,2022.0,235605.83,Medium,
+Cocoa,8,2022.0,198418.6,Medium,
+Cocoa,9,2022.0,218951.82,Medium,
+Cocoa,10,2022.0,201141.21,Medium,
+Cocoa,11,2022.0,198471.38,Medium,
+Cocoa,12,2022.0,229748.0,Medium,
+Cocoa,1,2023.0,232851.88,Medium,
+Cocoa,2,2023.0,225484.47,Medium,
+Cocoa,3,2023.0,240910.75,Medium,
+Cocoa,4,2023.0,215533.42,Medium,
+Cocoa,5,2023.0,215638.41,Medium,
+Cocoa,6,2023.0,206067.5,Medium,
+Cocoa,7,2023.0,222047.41,Medium,
+Cocoa,8,2023.0,231422.48,Medium,
+Cocoa,9,2023.0,199175.24,Medium,
+Cocoa,10,2023.0,235811.54,Medium,
+Cocoa,11,2023.0,203185.49,Medium,
+Cocoa,12,2023.0,227191.21,Medium,
+Cocoa,1,2024.0,240560.75,Medium,
+Cocoa,2,2024.0,225230.16,Medium,
+Cocoa,3,2024.0,210111.7,Medium,
+Cocoa,4,2024.0,239789.91,Medium,
+Cocoa,5,2024.0,237330.66,Medium,
+Cocoa,6,2024.0,211830.8,Medium,
+Cocoa,7,2024.0,239306.1,Medium,
+Cocoa,8,2024.0,238938.14,Medium,
+Cocoa,9,2024.0,239987.93,Medium,
+Cocoa,10,2024.0,213304.08,Medium,
+Cocoa,11,2024.0,201541.69,Medium,
+Cocoa,12,2024.0,223185.54,Medium,
+Cocoa,1,2025.0,208691.13,Medium,
+Cocoa,2,2025.0,203507.35,Medium,
+Cocoa,3,2025.0,225811.73,Medium,
+Cocoa,4,2025.0,229317.02,Medium,
+Cocoa,5,2025.0,201315.77,Medium,
+Cocoa,6,2025.0,239217.76,Medium,
+Cocoa,7,2025.0,199352.44,Medium,
+Cocoa,8,2025.0,222722.79,Medium,
+Cocoa,9,2025.0,205414.79,Medium,
+Cocoa,10,2025.0,198752.56,Medium,
+Cocoa,11,2025.0,208677.3,Medium,
+Cocoa,12,2025.0,198273.42,Medium,
+Cocoa,1,2026.0,231009.72,Medium,
+Cocoa,2,2026.0,213991.59,Medium,
+Cocoa,3,2026.0,222941.53,Medium,
+Cocoa,4,2026.0,229007.09,Medium,
+Cocoa,5,2026.0,217305.76,Medium,
+Cocoa,6,2026.0,209619.82,Medium,
+Cocoa,7,2026.0,200921.57,Medium,
+Cocoa,8,2026.0,225666.68,Medium,
+Cocoa,9,2026.0,237959.17,Medium,
+Cocoa,10,2026.0,213071.11,Medium,
+Cocoa,11,2026.0,236206.62,Medium,
+Cocoa,12,2026.0,231211.14,Medium,
+Arecanut,1,2021.0,454413.04,Medium,
+Arecanut,2,2021.0,486542.46,Medium,
+Arecanut,3,2021.0,421591.0,Medium,
+Arecanut,4,2021.0,430177.75,Medium,
+Arecanut,5,2021.0,417885.62,Medium,
+Arecanut,6,2021.0,418434.61,Medium,
+Arecanut,7,2021.0,434902.47,Medium,
+Arecanut,8,2021.0,432083.02,Medium,
+Arecanut,9,2021.0,483042.81,Medium,
+Arecanut,10,2021.0,443555.62,Medium,
+Arecanut,11,2021.0,429161.8,Medium,
+Arecanut,12,2021.0,485436.28,Medium,
+Arecanut,1,2022.0,423223.64,Medium,
+Arecanut,2,2022.0,455518.7,Medium,
+Arecanut,3,2022.0,443697.59,Medium,
+Arecanut,4,2022.0,420184.23,Medium,
+Arecanut,5,2022.0,417065.59,Medium,
+Arecanut,6,2022.0,412377.47,Medium,
+Arecanut,7,2022.0,473659.22,Medium,
+Arecanut,8,2022.0,475374.46,Medium,
+Arecanut,9,2022.0,453507.87,Medium,
+Arecanut,10,2022.0,482470.09,Medium,
+Arecanut,11,2022.0,449055.52,Medium,
+Arecanut,12,2022.0,487498.5,Medium,
+Arecanut,1,2023.0,470730.4,Medium,
+Arecanut,2,2023.0,437284.29,Medium,
+Arecanut,3,2023.0,409339.38,Medium,
+Arecanut,4,2023.0,489228.49,Medium,
+Arecanut,5,2023.0,422140.24,Medium,
+Arecanut,6,2023.0,443313.06,Medium,
+Arecanut,7,2023.0,476152.52,Medium,
+Arecanut,8,2023.0,440901.55,Medium,
+Arecanut,9,2023.0,420189.86,Medium,
+Arecanut,10,2023.0,484544.46,Medium,
+Arecanut,11,2023.0,433454.03,Medium,
+Arecanut,12,2023.0,436001.71,Medium,
+Arecanut,1,2024.0,458613.45,Medium,
+Arecanut,2,2024.0,452481.19,Medium,
+Arecanut,3,2024.0,485427.53,Medium,
+Arecanut,4,2024.0,436604.56,Medium,
+Arecanut,5,2024.0,434743.83,Medium,
+Arecanut,6,2024.0,468186.64,Medium,
+Arecanut,7,2024.0,473884.53,Medium,
+Arecanut,8,2024.0,457842.67,Medium,
+Arecanut,9,2024.0,465492.54,Medium,
+Arecanut,10,2024.0,418497.58,Medium,
+Arecanut,11,2024.0,413204.7,Medium,
+Arecanut,12,2024.0,473890.85,Medium,
+Arecanut,1,2025.0,483767.45,Medium,
+Arecanut,2,2025.0,456161.08,Medium,
+Arecanut,3,2025.0,463396.0,Medium,
+Arecanut,4,2025.0,493291.47,Medium,
+Arecanut,5,2025.0,478652.15,Medium,
+Arecanut,6,2025.0,487278.57,Medium,
+Arecanut,7,2025.0,480866.95,Medium,
+Arecanut,8,2025.0,429458.61,Medium,
+Arecanut,9,2025.0,408527.8,Medium,
+Arecanut,10,2025.0,423111.44,Medium,
+Arecanut,11,2025.0,476739.19,Medium,
+Arecanut,12,2025.0,460791.97,Medium,
+Arecanut,1,2026.0,412087.53,Medium,
+Arecanut,2,2026.0,418169.68,Medium,
+Arecanut,3,2026.0,423551.83,Medium,
+Arecanut,4,2026.0,421930.28,Medium,
+Arecanut,5,2026.0,462286.34,Medium,
+Arecanut,6,2026.0,416775.68,Medium,
+Arecanut,7,2026.0,447039.3,Medium,
+Arecanut,8,2026.0,471998.38,Medium,
+Arecanut,9,2026.0,474962.14,Medium,
+Arecanut,10,2026.0,490488.23,Medium,
+Arecanut,11,2026.0,463417.87,Medium,
+Arecanut,12,2026.0,463539.6,Medium,
+Banana,1,2021.0,25039.47,Medium,
+Banana,2,2021.0,23183.24,Medium,
+Banana,3,2021.0,23294.4,Medium,
+Banana,4,2021.0,23666.06,Medium,
+Banana,5,2021.0,24030.61,Medium,
+Banana,6,2021.0,24538.67,Medium,
+Banana,7,2021.0,25794.58,Medium,
+Banana,8,2021.0,37544.75,High,
+Banana,9,2021.0,24449.32,Medium,
+Banana,10,2021.0,24304.04,Medium,
+Banana,11,2021.0,26504.97,Medium,
+Banana,12,2021.0,23886.63,Medium,
+Banana,1,2022.0,22829.52,Medium,
+Banana,2,2022.0,26571.56,Medium,
+Banana,3,2022.0,24216.71,Medium,
+Banana,4,2022.0,23571.02,Medium,
+Banana,5,2022.0,26818.36,Medium,
+Banana,6,2022.0,26886.38,Medium,
+Banana,7,2022.0,24001.1,Medium,
+Banana,8,2022.0,34928.37,High,
+Banana,9,2022.0,27274.74,Medium,
+Banana,10,2022.0,22885.52,Medium,
+Banana,11,2022.0,27190.04,Medium,
+Banana,12,2022.0,27109.08,Medium,
+Banana,1,2023.0,25121.17,Medium,
+Banana,2,2023.0,26265.68,Medium,
+Banana,3,2023.0,23937.52,Medium,
+Banana,4,2023.0,22820.7,Medium,
+Banana,5,2023.0,24042.03,Medium,
+Banana,6,2023.0,22567.38,Medium,
+Banana,7,2023.0,24242.65,Medium,
+Banana,8,2023.0,32106.02,High,
+Banana,9,2023.0,22801.9,Medium,
+Banana,10,2023.0,22994.77,Medium,
+Banana,11,2023.0,24631.66,Medium,
+Banana,12,2023.0,24125.27,Medium,
+Banana,1,2024.0,24749.49,Medium,
+Banana,2,2024.0,26779.1,Medium,
+Banana,3,2024.0,26488.8,Medium,
+Banana,4,2024.0,24372.72,Medium,
+Banana,5,2024.0,25435.7,Medium,
+Banana,6,2024.0,23346.86,Medium,
+Banana,7,2024.0,23883.02,Medium,
+Banana,8,2024.0,37149.36,High,
+Banana,9,2024.0,24581.9,Medium,
+Banana,10,2024.0,26415.29,Medium,
+Banana,11,2024.0,24554.51,Medium,
+Banana,12,2024.0,23639.54,Medium,
+Banana,1,2025.0,23764.9,Medium,
+Banana,2,2025.0,26634.98,Medium,
+Banana,3,2025.0,25221.79,Medium,
+Banana,4,2025.0,24282.27,Medium,
+Banana,5,2025.0,27285.53,Medium,
+Banana,6,2025.0,25310.87,Medium,
+Banana,7,2025.0,23073.74,Medium,
+Banana,8,2025.0,32807.62,High,
+Banana,9,2025.0,26163.8,Medium,
+Banana,10,2025.0,24830.45,Medium,
+Banana,11,2025.0,24870.29,Medium,
+Banana,12,2025.0,23380.62,Medium,
+Banana,1,2026.0,25293.63,Medium,
+Banana,2,2026.0,27395.21,Medium,
+Banana,3,2026.0,26479.41,Medium,
+Banana,4,2026.0,27459.19,Medium,
+Banana,5,2026.0,25648.29,Medium,
+Banana,6,2026.0,26743.17,Medium,
+Banana,7,2026.0,25326.11,Medium,
+Banana,8,2026.0,33337.81,High,
+Banana,9,2026.0,24831.4,Medium,
+Banana,10,2026.0,25203.57,Medium,
+Banana,11,2026.0,26876.92,Medium,
+Banana,12,2026.0,27401.79,Medium,
+Mango,1,2021.0,62324.74,Medium,
+Mango,2,2021.0,64829.86,Medium,
+Mango,3,2021.0,61037.87,Medium,
+Mango,4,2021.0,39754.51,High,
+Mango,5,2021.0,45555.2,High,
+Mango,6,2021.0,59586.84,Medium,
+Mango,7,2021.0,65792.44,Medium,
+Mango,8,2021.0,62797.22,Medium,
+Mango,9,2021.0,60996.82,Medium,
+Mango,10,2021.0,63903.48,Medium,
+Mango,11,2021.0,60976.41,Medium,
+Mango,12,2021.0,61407.07,Medium,
+Mango,1,2022.0,63184.29,Medium,
+Mango,2,2022.0,63648.71,Medium,
+Mango,3,2022.0,54517.47,Medium,
+Mango,4,2022.0,46144.6,High,
+Mango,5,2022.0,44541.94,High,
+Mango,6,2022.0,61804.77,Medium,
+Mango,7,2022.0,57486.96,Medium,
+Mango,8,2022.0,64881.96,Medium,
+Mango,9,2022.0,59610.27,Medium,
+Mango,10,2022.0,55618.56,Medium,
+Mango,11,2022.0,54476.16,Medium,
+Mango,12,2022.0,57651.26,Medium,
+Mango,1,2023.0,56445.56,Medium,
+Mango,2,2023.0,56227.52,Medium,
+Mango,3,2023.0,54698.48,Medium,
+Mango,4,2023.0,39149.69,High,
+Mango,5,2023.0,43803.26,High,
+Mango,6,2023.0,61882.85,Medium,
+Mango,7,2023.0,58543.15,Medium,
+Mango,8,2023.0,59231.94,Medium,
+Mango,9,2023.0,55221.69,Medium,
+Mango,10,2023.0,56943.68,Medium,
+Mango,11,2023.0,64574.04,Medium,
+Mango,12,2023.0,55159.15,Medium,
+Mango,1,2024.0,58869.84,Medium,
+Mango,2,2024.0,61316.68,Medium,
+Mango,3,2024.0,65694.44,Medium,
+Mango,4,2024.0,44498.92,High,
+Mango,5,2024.0,46161.46,High,
+Mango,6,2024.0,61548.81,Medium,
+Mango,7,2024.0,55893.12,Medium,
+Mango,8,2024.0,63419.17,Medium,
+Mango,9,2024.0,60716.41,Medium,
+Mango,10,2024.0,65478.62,Medium,
+Mango,11,2024.0,59606.66,Medium,
+Mango,12,2024.0,62705.23,Medium,
+Mango,1,2025.0,59703.46,Medium,
+Mango,2,2025.0,57085.0,Medium,
+Mango,3,2025.0,55264.37,Medium,
+Mango,4,2025.0,42996.0,High,
+Mango,5,2025.0,40822.32,High,
+Mango,6,2025.0,62017.43,Medium,
+Mango,7,2025.0,58667.58,Medium,
+Mango,8,2025.0,61352.19,Medium,
+Mango,9,2025.0,60605.7,Medium,
+Mango,10,2025.0,59053.07,Medium,
+Mango,11,2025.0,60420.88,Medium,
+Mango,12,2025.0,64990.66,Medium,
+Mango,1,2026.0,58382.58,Medium,
+Mango,2,2026.0,58037.31,Medium,
+Mango,3,2026.0,56314.5,Medium,
+Mango,4,2026.0,39634.28,High,
+Mango,5,2026.0,43358.22,High,
+Mango,6,2026.0,65561.02,Medium,
+Mango,7,2026.0,54789.01,Medium,
+Mango,8,2026.0,62219.64,Medium,
+Mango,9,2026.0,61565.72,Medium,
+Mango,10,2026.0,59588.31,Medium,
+Mango,11,2026.0,63905.95,Medium,
+Mango,12,2026.0,59548.8,Medium,
+Papaya,1,2021.0,20417.82,Medium,
+Papaya,2,2021.0,21103.81,Medium,
+Papaya,3,2021.0,19152.02,Medium,
+Papaya,4,2021.0,18474.14,Medium,
+Papaya,5,2021.0,18008.21,Medium,
+Papaya,6,2021.0,18632.35,Medium,
+Papaya,7,2021.0,18446.74,Medium,
+Papaya,8,2021.0,19422.43,Medium,
+Papaya,9,2021.0,20208.42,Medium,
+Papaya,10,2021.0,18972.08,Medium,
+Papaya,11,2021.0,21745.88,Medium,
+Papaya,12,2021.0,20670.34,Medium,
+Papaya,1,2022.0,21375.02,Medium,
+Papaya,2,2022.0,19035.65,Medium,
+Papaya,3,2022.0,18165.44,Medium,
+Papaya,4,2022.0,19836.06,Medium,
+Papaya,5,2022.0,21720.48,Medium,
+Papaya,6,2022.0,21586.39,Medium,
+Papaya,7,2022.0,21772.93,Medium,
+Papaya,8,2022.0,20334.99,Medium,
+Papaya,9,2022.0,20192.77,Medium,
+Papaya,10,2022.0,19424.65,Medium,
+Papaya,11,2022.0,19126.55,Medium,
+Papaya,12,2022.0,18877.71,Medium,
+Papaya,1,2023.0,21437.43,Medium,
+Papaya,2,2023.0,20196.41,Medium,
+Papaya,3,2023.0,18012.06,Medium,
+Papaya,4,2023.0,18403.8,Medium,
+Papaya,5,2023.0,19659.43,Medium,
+Papaya,6,2023.0,21069.81,Medium,
+Papaya,7,2023.0,20816.99,Medium,
+Papaya,8,2023.0,21503.74,Medium,
+Papaya,9,2023.0,20755.19,Medium,
+Papaya,10,2023.0,19609.44,Medium,
+Papaya,11,2023.0,21262.92,Medium,
+Papaya,12,2023.0,18084.55,Medium,
+Papaya,1,2024.0,20141.93,Medium,
+Papaya,2,2024.0,19872.93,Medium,
+Papaya,3,2024.0,19019.9,Medium,
+Papaya,4,2024.0,18771.35,Medium,
+Papaya,5,2024.0,20988.33,Medium,
+Papaya,6,2024.0,20228.42,Medium,
+Papaya,7,2024.0,18524.67,Medium,
+Papaya,8,2024.0,19826.37,Medium,
+Papaya,9,2024.0,21100.32,Medium,
+Papaya,10,2024.0,20986.85,Medium,
+Papaya,11,2024.0,20435.69,Medium,
+Papaya,12,2024.0,19126.02,Medium,
+Papaya,1,2025.0,19246.87,Medium,
+Papaya,2,2025.0,19667.21,Medium,
+Papaya,3,2025.0,18886.54,Medium,
+Papaya,4,2025.0,18310.6,Medium,
+Papaya,5,2025.0,21006.28,Medium,
+Papaya,6,2025.0,20778.61,Medium,
+Papaya,7,2025.0,21280.69,Medium,
+Papaya,8,2025.0,19570.25,Medium,
+Papaya,9,2025.0,21340.1,Medium,
+Papaya,10,2025.0,19722.73,Medium,
+Papaya,11,2025.0,21124.01,Medium,
+Papaya,12,2025.0,18530.75,Medium,
+Papaya,1,2026.0,19905.83,Medium,
+Papaya,2,2026.0,20213.17,Medium,
+Papaya,3,2026.0,19876.06,Medium,
+Papaya,4,2026.0,21522.14,Medium,
+Papaya,5,2026.0,20493.77,Medium,
+Papaya,6,2026.0,19665.78,Medium,
+Papaya,7,2026.0,18962.61,Medium,
+Papaya,8,2026.0,19794.58,Medium,
+Papaya,9,2026.0,21836.35,Medium,
+Papaya,10,2026.0,21198.69,Medium,
+Papaya,11,2026.0,21041.21,Medium,
+Papaya,12,2026.0,18376.42,Medium,
+Pineapple,1,2021.0,30095.75,Medium,
+Pineapple,2,2021.0,29640.9,Medium,
+Pineapple,3,2021.0,32258.56,Medium,
+Pineapple,4,2021.0,29124.35,Medium,
+Pineapple,5,2021.0,31000.15,Medium,
+Pineapple,6,2021.0,32158.97,Medium,
+Pineapple,7,2021.0,31800.24,Medium,
+Pineapple,8,2021.0,32597.46,Medium,
+Pineapple,9,2021.0,27416.65,Medium,
+Pineapple,10,2021.0,31824.7,Medium,
+Pineapple,11,2021.0,32166.15,Medium,
+Pineapple,12,2021.0,29496.22,Medium,
+Pineapple,1,2022.0,30673.77,Medium,
+Pineapple,2,2022.0,31427.36,Medium,
+Pineapple,3,2022.0,27715.9,Medium,
+Pineapple,4,2022.0,32726.05,Medium,
+Pineapple,5,2022.0,32959.48,Medium,
+Pineapple,6,2022.0,29107.98,Medium,
+Pineapple,7,2022.0,29825.36,Medium,
+Pineapple,8,2022.0,31202.07,Medium,
+Pineapple,9,2022.0,27107.69,Medium,
+Pineapple,10,2022.0,32154.44,Medium,
+Pineapple,11,2022.0,27796.72,Medium,
+Pineapple,12,2022.0,29119.02,Medium,
+Pineapple,1,2023.0,29654.02,Medium,
+Pineapple,2,2023.0,30478.3,Medium,
+Pineapple,3,2023.0,27882.96,Medium,
+Pineapple,4,2023.0,32359.21,Medium,
+Pineapple,5,2023.0,28766.5,Medium,
+Pineapple,6,2023.0,28429.9,Medium,
+Pineapple,7,2023.0,31002.98,Medium,
+Pineapple,8,2023.0,29316.77,Medium,
+Pineapple,9,2023.0,31276.61,Medium,
+Pineapple,10,2023.0,29831.99,Medium,
+Pineapple,11,2023.0,27976.22,Medium,
+Pineapple,12,2023.0,32694.32,Medium,
+Pineapple,1,2024.0,27063.04,Medium,
+Pineapple,2,2024.0,32111.27,Medium,
+Pineapple,3,2024.0,30643.68,Medium,
+Pineapple,4,2024.0,32782.3,Medium,
+Pineapple,5,2024.0,32405.44,Medium,
+Pineapple,6,2024.0,29347.33,Medium,
+Pineapple,7,2024.0,31010.15,Medium,
+Pineapple,8,2024.0,31546.08,Medium,
+Pineapple,9,2024.0,27950.14,Medium,
+Pineapple,10,2024.0,29645.82,Medium,
+Pineapple,11,2024.0,32603.09,Medium,
+Pineapple,12,2024.0,32813.45,Medium,
+Pineapple,1,2025.0,29617.49,Medium,
+Pineapple,2,2025.0,28246.39,Medium,
+Pineapple,3,2025.0,29112.97,Medium,
+Pineapple,4,2025.0,32889.11,Medium,
+Pineapple,5,2025.0,28625.5,Medium,
+Pineapple,6,2025.0,28107.8,Medium,
+Pineapple,7,2025.0,28548.18,Medium,
+Pineapple,8,2025.0,28312.22,Medium,
+Pineapple,9,2025.0,27526.38,Medium,
+Pineapple,10,2025.0,30078.04,Medium,
+Pineapple,11,2025.0,32966.83,Medium,
+Pineapple,12,2025.0,31923.65,Medium,
+Pineapple,1,2026.0,30469.24,Medium,
+Pineapple,2,2026.0,29506.64,Medium,
+Pineapple,3,2026.0,28205.13,Medium,
+Pineapple,4,2026.0,30337.89,Medium,
+Pineapple,5,2026.0,31818.95,Medium,
+Pineapple,6,2026.0,32586.52,Medium,
+Pineapple,7,2026.0,27399.32,Medium,
+Pineapple,8,2026.0,31370.31,Medium,
+Pineapple,9,2026.0,30544.8,Medium,
+Pineapple,10,2026.0,28646.4,Medium,
+Pineapple,11,2026.0,27062.61,Medium,
+Pineapple,12,2026.0,28372.18,Medium,
+Jackfruit,1,2021.0,14560.11,Medium,
+Jackfruit,2,2021.0,14253.69,Medium,
+Jackfruit,3,2021.0,14270.65,Medium,
+Jackfruit,4,2021.0,14021.48,Medium,
+Jackfruit,5,2021.0,16387.17,Medium,
+Jackfruit,6,2021.0,13700.92,Medium,
+Jackfruit,7,2021.0,14084.08,Medium,
+Jackfruit,8,2021.0,14817.58,Medium,
+Jackfruit,9,2021.0,16406.14,Medium,
+Jackfruit,10,2021.0,15812.36,Medium,
+Jackfruit,11,2021.0,14630.13,Medium,
+Jackfruit,12,2021.0,14063.12,Medium,
+Jackfruit,1,2022.0,13578.3,Medium,
+Jackfruit,2,2022.0,13889.39,Medium,
+Jackfruit,3,2022.0,14078.29,Medium,
+Jackfruit,4,2022.0,13817.67,Medium,
+Jackfruit,5,2022.0,15913.5,Medium,
+Jackfruit,6,2022.0,15899.45,Medium,
+Jackfruit,7,2022.0,15750.28,Medium,
+Jackfruit,8,2022.0,14556.85,Medium,
+Jackfruit,9,2022.0,15330.93,Medium,
+Jackfruit,10,2022.0,15146.27,Medium,
+Jackfruit,11,2022.0,16157.48,Medium,
+Jackfruit,12,2022.0,14845.26,Medium,
+Jackfruit,1,2023.0,14119.18,Medium,
+Jackfruit,2,2023.0,15923.33,Medium,
+Jackfruit,3,2023.0,14259.46,Medium,
+Jackfruit,4,2023.0,16397.43,Medium,
+Jackfruit,5,2023.0,14004.21,Medium,
+Jackfruit,6,2023.0,14888.5,Medium,
+Jackfruit,7,2023.0,13879.15,Medium,
+Jackfruit,8,2023.0,16283.81,Medium,
+Jackfruit,9,2023.0,13555.95,Medium,
+Jackfruit,10,2023.0,15386.84,Medium,
+Jackfruit,11,2023.0,14115.54,Medium,
+Jackfruit,12,2023.0,16216.06,Medium,
+Jackfruit,1,2024.0,15129.33,Medium,
+Jackfruit,2,2024.0,13952.31,Medium,
+Jackfruit,3,2024.0,14110.07,Medium,
+Jackfruit,4,2024.0,14155.33,Medium,
+Jackfruit,5,2024.0,14003.06,Medium,
+Jackfruit,6,2024.0,15524.07,Medium,
+Jackfruit,7,2024.0,16070.18,Medium,
+Jackfruit,8,2024.0,13921.13,Medium,
+Jackfruit,9,2024.0,14033.79,Medium,
+Jackfruit,10,2024.0,15910.29,Medium,
+Jackfruit,11,2024.0,13659.39,Medium,
+Jackfruit,12,2024.0,14140.27,Medium,
+Jackfruit,1,2025.0,14832.37,Medium,
+Jackfruit,2,2025.0,15328.61,Medium,
+Jackfruit,3,2025.0,14085.9,Medium,
+Jackfruit,4,2025.0,15384.31,Medium,
+Jackfruit,5,2025.0,15782.19,Medium,
+Jackfruit,6,2025.0,14227.29,Medium,
+Jackfruit,7,2025.0,16399.15,Medium,
+Jackfruit,8,2025.0,15118.42,Medium,
+Jackfruit,9,2025.0,14652.57,Medium,
+Jackfruit,10,2025.0,16419.19,Medium,
+Jackfruit,11,2025.0,13759.41,Medium,
+Jackfruit,12,2025.0,15118.0,Medium,
+Jackfruit,1,2026.0,16338.48,Medium,
+Jackfruit,2,2026.0,15568.71,Medium,
+Jackfruit,3,2026.0,14791.7,Medium,
+Jackfruit,4,2026.0,13579.16,Medium,
+Jackfruit,5,2026.0,16316.31,Medium,
+Jackfruit,6,2026.0,14520.72,Medium,
+Jackfruit,7,2026.0,15379.76,Medium,
+Jackfruit,8,2026.0,15304.65,Medium,
+Jackfruit,9,2026.0,14474.04,Medium,
+Jackfruit,10,2026.0,15220.61,Medium,
+Jackfruit,11,2026.0,14990.33,Medium,
+Jackfruit,12,2026.0,16287.36,Medium,
+Guava,1,2021.0,41069.13,Medium,
+Guava,2,2021.0,37773.61,Medium,
+Guava,3,2021.0,42791.99,Medium,
+Guava,4,2021.0,40339.56,Medium,
+Guava,5,2021.0,42293.66,Medium,
+Guava,6,2021.0,39167.49,Medium,
+Guava,7,2021.0,36541.62,Medium,
+Guava,8,2021.0,37627.07,Medium,
+Guava,9,2021.0,42216.51,Medium,
+Guava,10,2021.0,42649.87,Medium,
+Guava,11,2021.0,39045.44,Medium,
+Guava,12,2021.0,42704.02,Medium,
+Guava,1,2022.0,39165.75,Medium,
+Guava,2,2022.0,36787.66,Medium,
+Guava,3,2022.0,40220.39,Medium,
+Guava,4,2022.0,42747.42,Medium,
+Guava,5,2022.0,41595.87,Medium,
+Guava,6,2022.0,43385.19,Medium,
+Guava,7,2022.0,41033.42,Medium,
+Guava,8,2022.0,39764.15,Medium,
+Guava,9,2022.0,39776.29,Medium,
+Guava,10,2022.0,40635.64,Medium,
+Guava,11,2022.0,41421.92,Medium,
+Guava,12,2022.0,40399.93,Medium,
+Guava,1,2023.0,40211.67,Medium,
+Guava,2,2023.0,40282.4,Medium,
+Guava,3,2023.0,36527.12,Medium,
+Guava,4,2023.0,37828.23,Medium,
+Guava,5,2023.0,37051.58,Medium,
+Guava,6,2023.0,38426.66,Medium,
+Guava,7,2023.0,39045.33,Medium,
+Guava,8,2023.0,38460.24,Medium,
+Guava,9,2023.0,43393.88,Medium,
+Guava,10,2023.0,41430.82,Medium,
+Guava,11,2023.0,43890.79,Medium,
+Guava,12,2023.0,37184.93,Medium,
+Guava,1,2024.0,38487.35,Medium,
+Guava,2,2024.0,41241.22,Medium,
+Guava,3,2024.0,38564.4,Medium,
+Guava,4,2024.0,36063.05,Medium,
+Guava,5,2024.0,38391.65,Medium,
+Guava,6,2024.0,37970.92,Medium,
+Guava,7,2024.0,37358.09,Medium,
+Guava,8,2024.0,43208.91,Medium,
+Guava,9,2024.0,43242.59,Medium,
+Guava,10,2024.0,41225.82,Medium,
+Guava,11,2024.0,41475.3,Medium,
+Guava,12,2024.0,38882.88,Medium,
+Guava,1,2025.0,36005.61,Medium,
+Guava,2,2025.0,38239.08,Medium,
+Guava,3,2025.0,40416.64,Medium,
+Guava,4,2025.0,41640.68,Medium,
+Guava,5,2025.0,40318.14,Medium,
+Guava,6,2025.0,41879.54,Medium,
+Guava,7,2025.0,38345.85,Medium,
+Guava,8,2025.0,40736.05,Medium,
+Guava,9,2025.0,42878.9,Medium,
+Guava,10,2025.0,38182.57,Medium,
+Guava,11,2025.0,36478.45,Medium,
+Guava,12,2025.0,42197.05,Medium,
+Guava,1,2026.0,39381.14,Medium,
+Guava,2,2026.0,36363.63,Medium,
+Guava,3,2026.0,37237.36,Medium,
+Guava,4,2026.0,39994.67,Medium,
+Guava,5,2026.0,39975.38,Medium,
+Guava,6,2026.0,39622.21,Medium,
+Guava,7,2026.0,43010.78,Medium,
+Guava,8,2026.0,43297.53,Medium,
+Guava,9,2026.0,38439.52,Medium,
+Guava,10,2026.0,42422.22,Medium,
+Guava,11,2026.0,36919.32,Medium,
+Guava,12,2026.0,43345.45,Medium,
+Sapota,1,2021.0,37945.72,Medium,
+Sapota,2,2021.0,36098.83,Medium,
+Sapota,3,2021.0,36503.46,Medium,
+Sapota,4,2021.0,37261.31,Medium,
+Sapota,5,2021.0,35974.35,Medium,
+Sapota,6,2021.0,32630.79,Medium,
+Sapota,7,2021.0,32999.03,Medium,
+Sapota,8,2021.0,35820.46,Medium,
+Sapota,9,2021.0,36264.05,Medium,
+Sapota,10,2021.0,34305.61,Medium,
+Sapota,11,2021.0,34417.52,Medium,
+Sapota,12,2021.0,36766.52,Medium,
+Sapota,1,2022.0,32777.47,Medium,
+Sapota,2,2022.0,35850.55,Medium,
+Sapota,3,2022.0,32599.89,Medium,
+Sapota,4,2022.0,35618.82,Medium,
+Sapota,5,2022.0,37949.74,Medium,
+Sapota,6,2022.0,35588.42,Medium,
+Sapota,7,2022.0,31794.54,Medium,
+Sapota,8,2022.0,32204.28,Medium,
+Sapota,9,2022.0,34597.62,Medium,
+Sapota,10,2022.0,36529.54,Medium,
+Sapota,11,2022.0,35159.73,Medium,
+Sapota,12,2022.0,36187.03,Medium,
+Sapota,1,2023.0,36750.7,Medium,
+Sapota,2,2023.0,33312.03,Medium,
+Sapota,3,2023.0,38352.01,Medium,
+Sapota,4,2023.0,32682.7,Medium,
+Sapota,5,2023.0,33784.41,Medium,
+Sapota,6,2023.0,33889.6,Medium,
+Sapota,7,2023.0,38408.96,Medium,
+Sapota,8,2023.0,35654.08,Medium,
+Sapota,9,2023.0,34494.89,Medium,
+Sapota,10,2023.0,37544.28,Medium,
+Sapota,11,2023.0,36909.25,Medium,
+Sapota,12,2023.0,35573.5,Medium,
+Sapota,1,2024.0,35007.9,Medium,
+Sapota,2,2024.0,35514.82,Medium,
+Sapota,3,2024.0,37944.9,Medium,
+Sapota,4,2024.0,38038.51,Medium,
+Sapota,5,2024.0,35175.46,Medium,
+Sapota,6,2024.0,37961.03,Medium,
+Sapota,7,2024.0,35827.5,Medium,
+Sapota,8,2024.0,31577.99,Medium,
+Sapota,9,2024.0,31683.84,Medium,
+Sapota,10,2024.0,37283.0,Medium,
+Sapota,11,2024.0,34501.26,Medium,
+Sapota,12,2024.0,34236.17,Medium,
+Sapota,1,2025.0,37388.35,Medium,
+Sapota,2,2025.0,34165.54,Medium,
+Sapota,3,2025.0,32987.42,Medium,
+Sapota,4,2025.0,32637.97,Medium,
+Sapota,5,2025.0,33417.38,Medium,
+Sapota,6,2025.0,32047.24,Medium,
+Sapota,7,2025.0,35178.83,Medium,
+Sapota,8,2025.0,32213.2,Medium,
+Sapota,9,2025.0,32467.11,Medium,
+Sapota,10,2025.0,37387.81,Medium,
+Sapota,11,2025.0,32017.22,Medium,
+Sapota,12,2025.0,34013.33,Medium,
+Sapota,1,2026.0,32802.59,Medium,
+Sapota,2,2026.0,34704.36,Medium,
+Sapota,3,2026.0,35067.34,Medium,
+Sapota,4,2026.0,32494.93,Medium,
+Sapota,5,2026.0,37008.51,Medium,
+Sapota,6,2026.0,33037.17,Medium,
+Sapota,7,2026.0,36275.89,Medium,
+Sapota,8,2026.0,31840.82,Medium,
+Sapota,9,2026.0,34799.75,Medium,
+Sapota,10,2026.0,34988.28,Medium,
+Sapota,11,2026.0,32756.14,Medium,
+Sapota,12,2026.0,34150.15,Medium,
+Custard Apple,1,2021.0,49497.51,Medium,
+Custard Apple,2,2021.0,53654.49,Medium,
+Custard Apple,3,2021.0,46819.51,Medium,
+Custard Apple,4,2021.0,51035.41,Medium,
+Custard Apple,5,2021.0,51772.49,Medium,
+Custard Apple,6,2021.0,54823.74,Medium,
+Custard Apple,7,2021.0,50118.9,Medium,
+Custard Apple,8,2021.0,49013.57,Medium,
+Custard Apple,9,2021.0,50056.4,Medium,
+Custard Apple,10,2021.0,52666.03,Medium,
+Custard Apple,11,2021.0,53210.01,Medium,
+Custard Apple,12,2021.0,50037.68,Medium,
+Custard Apple,1,2022.0,48881.68,Medium,
+Custard Apple,2,2022.0,47163.74,Medium,
+Custard Apple,3,2022.0,47941.88,Medium,
+Custard Apple,4,2022.0,46161.44,Medium,
+Custard Apple,5,2022.0,48975.29,Medium,
+Custard Apple,6,2022.0,46711.91,Medium,
+Custard Apple,7,2022.0,51100.82,Medium,
+Custard Apple,8,2022.0,52666.43,Medium,
+Custard Apple,9,2022.0,54210.34,Medium,
+Custard Apple,10,2022.0,53903.28,Medium,
+Custard Apple,11,2022.0,45549.38,Medium,
+Custard Apple,12,2022.0,52137.21,Medium,
+Custard Apple,1,2023.0,51238.51,Medium,
+Custard Apple,2,2023.0,47337.53,Medium,
+Custard Apple,3,2023.0,49961.71,Medium,
+Custard Apple,4,2023.0,51940.42,Medium,
+Custard Apple,5,2023.0,51752.13,Medium,
+Custard Apple,6,2023.0,53064.93,Medium,
+Custard Apple,7,2023.0,54850.81,Medium,
+Custard Apple,8,2023.0,49204.99,Medium,
+Custard Apple,9,2023.0,47692.02,Medium,
+Custard Apple,10,2023.0,48172.1,Medium,
+Custard Apple,11,2023.0,52401.47,Medium,
+Custard Apple,12,2023.0,46370.14,Medium,
+Custard Apple,1,2024.0,51206.93,Medium,
+Custard Apple,2,2024.0,51838.81,Medium,
+Custard Apple,3,2024.0,54736.27,Medium,
+Custard Apple,4,2024.0,54665.31,Medium,
+Custard Apple,5,2024.0,45077.93,Medium,
+Custard Apple,6,2024.0,50484.62,Medium,
+Custard Apple,7,2024.0,48203.65,Medium,
+Custard Apple,8,2024.0,45474.65,Medium,
+Custard Apple,9,2024.0,46576.49,Medium,
+Custard Apple,10,2024.0,47352.96,Medium,
+Custard Apple,11,2024.0,53108.97,Medium,
+Custard Apple,12,2024.0,49578.44,Medium,
+Custard Apple,1,2025.0,51295.39,Medium,
+Custard Apple,2,2025.0,46070.79,Medium,
+Custard Apple,3,2025.0,51150.84,Medium,
+Custard Apple,4,2025.0,49697.02,Medium,
+Custard Apple,5,2025.0,53147.31,Medium,
+Custard Apple,6,2025.0,54384.94,Medium,
+Custard Apple,7,2025.0,51794.63,Medium,
+Custard Apple,8,2025.0,48570.41,Medium,
+Custard Apple,9,2025.0,54921.12,Medium,
+Custard Apple,10,2025.0,47239.23,Medium,
+Custard Apple,11,2025.0,50509.56,Medium,
+Custard Apple,12,2025.0,47598.97,Medium,
+Custard Apple,1,2026.0,45552.66,Medium,
+Custard Apple,2,2026.0,53803.88,Medium,
+Custard Apple,3,2026.0,48487.39,Medium,
+Custard Apple,4,2026.0,51558.45,Medium,
+Custard Apple,5,2026.0,54908.85,Medium,
+Custard Apple,6,2026.0,50636.29,Medium,
+Custard Apple,7,2026.0,46304.98,Medium,
+Custard Apple,8,2026.0,49011.24,Medium,
+Custard Apple,9,2026.0,50249.57,Medium,
+Custard Apple,10,2026.0,51902.77,Medium,
+Custard Apple,11,2026.0,49056.17,Medium,
+Custard Apple,12,2026.0,53528.95,Medium,
+Rice,1,2021.0,32288.19,Medium,
+Rice,2,2021.0,27923.99,Medium,
+Rice,3,2021.0,32360.29,Medium,
+Rice,4,2021.0,29383.1,Medium,
+Rice,5,2021.0,30628.98,Medium,
+Rice,6,2021.0,28538.17,Medium,
+Rice,7,2021.0,31754.93,Medium,
+Rice,8,2021.0,30381.31,Medium,
+Rice,9,2021.0,30374.18,Medium,
+Rice,10,2021.0,30715.99,Medium,
+Rice,11,2021.0,27687.58,Medium,
+Rice,12,2021.0,27937.97,Medium,
+Rice,1,2022.0,30102.32,Medium,
+Rice,2,2022.0,31342.95,Medium,
+Rice,3,2022.0,30833.44,Medium,
+Rice,4,2022.0,32232.48,Medium,
+Rice,5,2022.0,27146.65,Medium,
+Rice,6,2022.0,31226.86,Medium,
+Rice,7,2022.0,27916.38,Medium,
+Rice,8,2022.0,27311.42,Medium,
+Rice,9,2022.0,31474.02,Medium,
+Rice,10,2022.0,30180.94,Medium,
+Rice,11,2022.0,28236.36,Medium,
+Rice,12,2022.0,29827.71,Medium,
+Rice,1,2023.0,31990.48,Medium,
+Rice,2,2023.0,29661.94,Medium,
+Rice,3,2023.0,32232.57,Medium,
+Rice,4,2023.0,32837.39,Medium,
+Rice,5,2023.0,27860.89,Medium,
+Rice,6,2023.0,27246.15,Medium,
+Rice,7,2023.0,27260.09,Medium,
+Rice,8,2023.0,31112.76,Medium,
+Rice,9,2023.0,32480.59,Medium,
+Rice,10,2023.0,30229.01,Medium,
+Rice,11,2023.0,32325.93,Medium,
+Rice,12,2023.0,28656.17,Medium,
+Rice,1,2024.0,30176.66,Medium,
+Rice,2,2024.0,32185.41,Medium,
+Rice,3,2024.0,29149.25,Medium,
+Rice,4,2024.0,27878.33,Medium,
+Rice,5,2024.0,30867.87,Medium,
+Rice,6,2024.0,32932.13,Medium,
+Rice,7,2024.0,31869.67,Medium,
+Rice,8,2024.0,31859.44,Medium,
+Rice,9,2024.0,31529.39,Medium,
+Rice,10,2024.0,30342.1,Medium,
+Rice,11,2024.0,32226.82,Medium,
+Rice,12,2024.0,31862.24,Medium,
+Rice,1,2025.0,30009.78,Medium,
+Rice,2,2025.0,27417.85,Medium,
+Rice,3,2025.0,31100.05,Medium,
+Rice,4,2025.0,32635.33,Medium,
+Rice,5,2025.0,32212.64,Medium,
+Rice,6,2025.0,27116.67,Medium,
+Rice,7,2025.0,30987.08,Medium,
+Rice,8,2025.0,29977.22,Medium,
+Rice,9,2025.0,31889.02,Medium,
+Rice,10,2025.0,29716.2,Medium,
+Rice,11,2025.0,32124.06,Medium,
+Rice,12,2025.0,27405.29,Medium,
+Rice,1,2026.0,30318.11,Medium,
+Rice,2,2026.0,31695.91,Medium,
+Rice,3,2026.0,32880.34,Medium,
+Rice,4,2026.0,31279.25,Medium,
+Rice,5,2026.0,31183.73,Medium,
+Rice,6,2026.0,30437.92,Medium,
+Rice,7,2026.0,32883.98,Medium,
+Rice,8,2026.0,31858.47,Medium,
+Rice,9,2026.0,28167.93,Medium,
+Rice,10,2026.0,29777.7,Medium,
+Rice,11,2026.0,30337.16,Medium,
+Rice,12,2026.0,29494.95,Medium,
+Tapioca,1,2021.0,11861.14,Medium,
+Tapioca,2,2021.0,10851.0,Medium,
+Tapioca,3,2021.0,11043.56,Medium,
+Tapioca,4,2021.0,12738.97,Medium,
+Tapioca,5,2021.0,11774.02,Medium,
+Tapioca,6,2021.0,11662.74,Medium,
+Tapioca,7,2021.0,11964.01,Medium,
+Tapioca,8,2021.0,12487.67,Medium,
+Tapioca,9,2021.0,12873.42,Medium,
+Tapioca,10,2021.0,11202.9,Medium,
+Tapioca,11,2021.0,11707.0,Medium,
+Tapioca,12,2021.0,11504.72,Medium,
+Tapioca,1,2022.0,12470.98,Medium,
+Tapioca,2,2022.0,11459.61,Medium,
+Tapioca,3,2022.0,13045.76,Medium,
+Tapioca,4,2022.0,12631.66,Medium,
+Tapioca,5,2022.0,12901.81,Medium,
+Tapioca,6,2022.0,12893.41,Medium,
+Tapioca,7,2022.0,11178.75,Medium,
+Tapioca,8,2022.0,11310.56,Medium,
+Tapioca,9,2022.0,12756.76,Medium,
+Tapioca,10,2022.0,13186.13,Medium,
+Tapioca,11,2022.0,11749.48,Medium,
+Tapioca,12,2022.0,12744.73,Medium,
+Tapioca,1,2023.0,11643.55,Medium,
+Tapioca,2,2023.0,12073.97,Medium,
+Tapioca,3,2023.0,11187.36,Medium,
+Tapioca,4,2023.0,12514.48,Medium,
+Tapioca,5,2023.0,13116.1,Medium,
+Tapioca,6,2023.0,12373.63,Medium,
+Tapioca,7,2023.0,11210.06,Medium,
+Tapioca,8,2023.0,11212.6,Medium,
+Tapioca,9,2023.0,12646.66,Medium,
+Tapioca,10,2023.0,13161.04,Medium,
+Tapioca,11,2023.0,12056.55,Medium,
+Tapioca,12,2023.0,12049.22,Medium,
+Tapioca,1,2024.0,11193.95,Medium,
+Tapioca,2,2024.0,11334.22,Medium,
+Tapioca,3,2024.0,11201.76,Medium,
+Tapioca,4,2024.0,12327.6,Medium,
+Tapioca,5,2024.0,11907.78,Medium,
+Tapioca,6,2024.0,12318.71,Medium,
+Tapioca,7,2024.0,12795.86,Medium,
+Tapioca,8,2024.0,12354.13,Medium,
+Tapioca,9,2024.0,13164.03,Medium,
+Tapioca,10,2024.0,11033.98,Medium,
+Tapioca,11,2024.0,11956.31,Medium,
+Tapioca,12,2024.0,11688.58,Medium,
+Tapioca,1,2025.0,10818.93,Medium,
+Tapioca,2,2025.0,12589.22,Medium,
+Tapioca,3,2025.0,11809.19,Medium,
+Tapioca,4,2025.0,11500.17,Medium,
+Tapioca,5,2025.0,12043.75,Medium,
+Tapioca,6,2025.0,11668.03,Medium,
+Tapioca,7,2025.0,11788.62,Medium,
+Tapioca,8,2025.0,12267.53,Medium,
+Tapioca,9,2025.0,12415.07,Medium,
+Tapioca,10,2025.0,13117.86,Medium,
+Tapioca,11,2025.0,11362.72,Medium,
+Tapioca,12,2025.0,11209.46,Medium,
+Tapioca,1,2026.0,12575.77,Medium,
+Tapioca,2,2026.0,12964.77,Medium,
+Tapioca,3,2026.0,11554.26,Medium,
+Tapioca,4,2026.0,12834.45,Medium,
+Tapioca,5,2026.0,11560.34,Medium,
+Tapioca,6,2026.0,10956.1,Medium,
+Tapioca,7,2026.0,11993.24,Medium,
+Tapioca,8,2026.0,11999.62,Medium,
+Tapioca,9,2026.0,12652.81,Medium,
+Tapioca,10,2026.0,13107.98,Medium,
+Tapioca,11,2026.0,11324.95,Medium,
+Tapioca,12,2026.0,12029.64,Medium,
+Maize,1,2021.0,21677.13,Medium,
+Maize,2,2021.0,19910.83,Medium,
+Maize,3,2021.0,19821.91,Medium,
+Maize,4,2021.0,18422.77,Medium,
+Maize,5,2021.0,21986.71,Medium,
+Maize,6,2021.0,18960.03,Medium,
+Maize,7,2021.0,20156.94,Medium,
+Maize,8,2021.0,19796.39,Medium,
+Maize,9,2021.0,18806.0,Medium,
+Maize,10,2021.0,18003.76,Medium,
+Maize,11,2021.0,18213.96,Medium,
+Maize,12,2021.0,18672.37,Medium,
+Maize,1,2022.0,18490.44,Medium,
+Maize,2,2022.0,19792.57,Medium,
+Maize,3,2022.0,20162.9,Medium,
+Maize,4,2022.0,21112.07,Medium,
+Maize,5,2022.0,18549.96,Medium,
+Maize,6,2022.0,20684.04,Medium,
+Maize,7,2022.0,19081.9,Medium,
+Maize,8,2022.0,21874.03,Medium,
+Maize,9,2022.0,20044.8,Medium,
+Maize,10,2022.0,19674.64,Medium,
+Maize,11,2022.0,19832.89,Medium,
+Maize,12,2022.0,20013.8,Medium,
+Maize,1,2023.0,20023.47,Medium,
+Maize,2,2023.0,19937.56,Medium,
+Maize,3,2023.0,21028.26,Medium,
+Maize,4,2023.0,19690.95,Medium,
+Maize,5,2023.0,19973.51,Medium,
+Maize,6,2023.0,19039.65,Medium,
+Maize,7,2023.0,18384.16,Medium,
+Maize,8,2023.0,20164.61,Medium,
+Maize,9,2023.0,20114.37,Medium,
+Maize,10,2023.0,18340.78,Medium,
+Maize,11,2023.0,20808.89,Medium,
+Maize,12,2023.0,20432.74,Medium,
+Maize,1,2024.0,21380.4,Medium,
+Maize,2,2024.0,19373.67,Medium,
+Maize,3,2024.0,20734.42,Medium,
+Maize,4,2024.0,20286.81,Medium,
+Maize,5,2024.0,18719.46,Medium,
+Maize,6,2024.0,20280.7,Medium,
+Maize,7,2024.0,19676.79,Medium,
+Maize,8,2024.0,20199.64,Medium,
+Maize,9,2024.0,20522.23,Medium,
+Maize,10,2024.0,18126.14,Medium,
+Maize,11,2024.0,20278.26,Medium,
+Maize,12,2024.0,21120.73,Medium,
+Maize,1,2025.0,19005.91,Medium,
+Maize,2,2025.0,20454.29,Medium,
+Maize,3,2025.0,18069.3,Medium,
+Maize,4,2025.0,20106.57,Medium,
+Maize,5,2025.0,19973.93,Medium,
+Maize,6,2025.0,19878.66,Medium,
+Maize,7,2025.0,18699.74,Medium,
+Maize,8,2025.0,19489.35,Medium,
+Maize,9,2025.0,19254.98,Medium,
+Maize,10,2025.0,21247.01,Medium,
+Maize,11,2025.0,18502.74,Medium,
+Maize,12,2025.0,21824.61,Medium,
+Maize,1,2026.0,18918.67,Medium,
+Maize,2,2026.0,20824.6,Medium,
+Maize,3,2026.0,18325.21,Medium,
+Maize,4,2026.0,19022.03,Medium,
+Maize,5,2026.0,20604.66,Medium,
+Maize,6,2026.0,18503.16,Medium,
+Maize,7,2026.0,20553.84,Medium,
+Maize,8,2026.0,20622.04,Medium,
+Maize,9,2026.0,18062.68,Medium,
+Maize,10,2026.0,18731.34,Medium,
+Maize,11,2026.0,19583.93,Medium,
+Maize,12,2026.0,21920.04,Medium,
+Cowpea,1,2021.0,48774.18,Medium,
+Cowpea,2,2021.0,43437.86,Medium,
+Cowpea,3,2021.0,46913.1,Medium,
+Cowpea,4,2021.0,45855.72,Medium,
+Cowpea,5,2021.0,45225.03,Medium,
+Cowpea,6,2021.0,48727.43,Medium,
+Cowpea,7,2021.0,41718.64,Medium,
+Cowpea,8,2021.0,41715.5,Medium,
+Cowpea,9,2021.0,46651.4,Medium,
+Cowpea,10,2021.0,42419.71,Medium,
+Cowpea,11,2021.0,42228.38,Medium,
+Cowpea,12,2021.0,48574.25,Medium,
+Cowpea,1,2022.0,46813.68,Medium,
+Cowpea,2,2022.0,45147.96,Medium,
+Cowpea,3,2022.0,42813.89,Medium,
+Cowpea,4,2022.0,44488.95,Medium,
+Cowpea,5,2022.0,46434.96,Medium,
+Cowpea,6,2022.0,48064.18,Medium,
+Cowpea,7,2022.0,46507.35,Medium,
+Cowpea,8,2022.0,47644.78,Medium,
+Cowpea,9,2022.0,44087.7,Medium,
+Cowpea,10,2022.0,44325.88,Medium,
+Cowpea,11,2022.0,43775.47,Medium,
+Cowpea,12,2022.0,46428.96,Medium,
+Cowpea,1,2023.0,42364.38,Medium,
+Cowpea,2,2023.0,48044.73,Medium,
+Cowpea,3,2023.0,47115.21,Medium,
+Cowpea,4,2023.0,46414.88,Medium,
+Cowpea,5,2023.0,46366.76,Medium,
+Cowpea,6,2023.0,44142.96,Medium,
+Cowpea,7,2023.0,40880.4,Medium,
+Cowpea,8,2023.0,43046.14,Medium,
+Cowpea,9,2023.0,41979.66,Medium,
+Cowpea,10,2023.0,45250.73,Medium,
+Cowpea,11,2023.0,47728.9,Medium,
+Cowpea,12,2023.0,46117.36,Medium,
+Cowpea,1,2024.0,46779.37,Medium,
+Cowpea,2,2024.0,42472.97,Medium,
+Cowpea,3,2024.0,46599.45,Medium,
+Cowpea,4,2024.0,42348.03,Medium,
+Cowpea,5,2024.0,48032.25,Medium,
+Cowpea,6,2024.0,41024.7,Medium,
+Cowpea,7,2024.0,47630.09,Medium,
+Cowpea,8,2024.0,48201.01,Medium,
+Cowpea,9,2024.0,47261.32,Medium,
+Cowpea,10,2024.0,43085.86,Medium,
+Cowpea,11,2024.0,45221.71,Medium,
+Cowpea,12,2024.0,46109.65,Medium,
+Cowpea,1,2025.0,41037.86,Medium,
+Cowpea,2,2025.0,46565.78,Medium,
+Cowpea,3,2025.0,48243.92,Medium,
+Cowpea,4,2025.0,44542.54,Medium,
+Cowpea,5,2025.0,47759.33,Medium,
+Cowpea,6,2025.0,48040.65,Medium,
+Cowpea,7,2025.0,47274.59,Medium,
+Cowpea,8,2025.0,40733.21,Medium,
+Cowpea,9,2025.0,48526.1,Medium,
+Cowpea,10,2025.0,41473.28,Medium,
+Cowpea,11,2025.0,41537.42,Medium,
+Cowpea,12,2025.0,47244.79,Medium,
+Cowpea,1,2026.0,41722.94,Medium,
+Cowpea,2,2026.0,45795.22,Medium,
+Cowpea,3,2026.0,45597.68,Medium,
+Cowpea,4,2026.0,43322.06,Medium,
+Cowpea,5,2026.0,41959.19,Medium,
+Cowpea,6,2026.0,48291.9,Medium,
+Cowpea,7,2026.0,46258.66,Medium,
+Cowpea,8,2026.0,48056.61,Medium,
+Cowpea,9,2026.0,47543.14,Medium,
+Cowpea,10,2026.0,42390.63,Medium,
+Cowpea,11,2026.0,43472.85,Medium,
+Cowpea,12,2026.0,42981.96,Medium,
+Green gram,1,2021.0,73207.29,Medium,
+Green gram,2,2021.0,71502.12,Medium,
+Green gram,3,2021.0,75539.97,Medium,
+Green gram,4,2021.0,68767.83,Medium,
+Green gram,5,2021.0,80200.95,Medium,
+Green gram,6,2021.0,69646.44,Medium,
+Green gram,7,2021.0,82124.4,Medium,
+Green gram,8,2021.0,81276.64,Medium,
+Green gram,9,2021.0,82261.37,Medium,
+Green gram,10,2021.0,74100.25,Medium,
+Green gram,11,2021.0,81506.19,Medium,
+Green gram,12,2021.0,74412.95,Medium,
+Green gram,1,2022.0,77703.5,Medium,
+Green gram,2,2022.0,71500.51,Medium,
+Green gram,3,2022.0,79018.94,Medium,
+Green gram,4,2022.0,68808.82,Medium,
+Green gram,5,2022.0,78225.07,Medium,
+Green gram,6,2022.0,76371.6,Medium,
+Green gram,7,2022.0,79814.34,Medium,
+Green gram,8,2022.0,67787.12,Medium,
+Green gram,9,2022.0,76818.97,Medium,
+Green gram,10,2022.0,81317.98,Medium,
+Green gram,11,2022.0,70970.93,Medium,
+Green gram,12,2022.0,69781.35,Medium,
+Green gram,1,2023.0,75480.06,Medium,
+Green gram,2,2023.0,71003.07,Medium,
+Green gram,3,2023.0,71846.47,Medium,
+Green gram,4,2023.0,74006.95,Medium,
+Green gram,5,2023.0,80409.52,Medium,
+Green gram,6,2023.0,78251.25,Medium,
+Green gram,7,2023.0,69648.7,Medium,
+Green gram,8,2023.0,79280.77,Medium,
+Green gram,9,2023.0,72965.48,Medium,
+Green gram,10,2023.0,72427.82,Medium,
+Green gram,11,2023.0,80211.66,Medium,
+Green gram,12,2023.0,82004.78,Medium,
+Green gram,1,2024.0,77290.49,Medium,
+Green gram,2,2024.0,71133.52,Medium,
+Green gram,3,2024.0,72352.1,Medium,
+Green gram,4,2024.0,73707.91,Medium,
+Green gram,5,2024.0,75563.85,Medium,
+Green gram,6,2024.0,78862.14,Medium,
+Green gram,7,2024.0,73426.63,Medium,
+Green gram,8,2024.0,70071.37,Medium,
+Green gram,9,2024.0,69877.16,Medium,
+Green gram,10,2024.0,71789.6,Medium,
+Green gram,11,2024.0,75551.32,Medium,
+Green gram,12,2024.0,77920.9,Medium,
+Green gram,1,2025.0,79922.94,Medium,
+Green gram,2,2025.0,77574.98,Medium,
+Green gram,3,2025.0,69966.01,Medium,
+Green gram,4,2025.0,80943.9,Medium,
+Green gram,5,2025.0,68501.07,Medium,
+Green gram,6,2025.0,74678.02,Medium,
+Green gram,7,2025.0,67894.22,Medium,
+Green gram,8,2025.0,78832.65,Medium,
+Green gram,9,2025.0,78535.58,Medium,
+Green gram,10,2025.0,76633.49,Medium,
+Green gram,11,2025.0,71066.43,Medium,
+Green gram,12,2025.0,70201.0,Medium,
+Green gram,1,2026.0,77558.96,Medium,
+Green gram,2,2026.0,72357.9,Medium,
+Green gram,3,2026.0,78544.99,Medium,
+Green gram,4,2026.0,81480.26,Medium,
+Green gram,5,2026.0,70165.23,Medium,
+Green gram,6,2026.0,81624.32,Medium,
+Green gram,7,2026.0,69150.64,Medium,
+Green gram,8,2026.0,78241.37,Medium,
+Green gram,9,2026.0,67843.82,Medium,
+Green gram,10,2026.0,69561.46,Medium,
+Green gram,11,2026.0,69169.28,Medium,
+Green gram,12,2026.0,69217.97,Medium,
+Black gram,1,2021.0,73157.44,Medium,
+Black gram,2,2021.0,66974.62,Medium,
+Black gram,3,2021.0,74528.67,Medium,
+Black gram,4,2021.0,68648.69,Medium,
+Black gram,5,2021.0,68820.14,Medium,
+Black gram,6,2021.0,63184.73,Medium,
+Black gram,7,2021.0,66765.99,Medium,
+Black gram,8,2021.0,73348.63,Medium,
+Black gram,9,2021.0,74205.58,Medium,
+Black gram,10,2021.0,69786.12,Medium,
+Black gram,11,2021.0,67077.36,Medium,
+Black gram,12,2021.0,70904.28,Medium,
+Black gram,1,2022.0,66361.49,Medium,
+Black gram,2,2022.0,74873.91,Medium,
+Black gram,3,2022.0,64494.91,Medium,
+Black gram,4,2022.0,70946.49,Medium,
+Black gram,5,2022.0,68751.74,Medium,
+Black gram,6,2022.0,76667.37,Medium,
+Black gram,7,2022.0,65357.57,Medium,
+Black gram,8,2022.0,76594.57,Medium,
+Black gram,9,2022.0,67593.47,Medium,
+Black gram,10,2022.0,69337.61,Medium,
+Black gram,11,2022.0,69371.26,Medium,
+Black gram,12,2022.0,73306.65,Medium,
+Black gram,1,2023.0,68302.37,Medium,
+Black gram,2,2023.0,67276.31,Medium,
+Black gram,3,2023.0,73147.5,Medium,
+Black gram,4,2023.0,69164.22,Medium,
+Black gram,5,2023.0,74360.77,Medium,
+Black gram,6,2023.0,69482.16,Medium,
+Black gram,7,2023.0,65964.59,Medium,
+Black gram,8,2023.0,74292.79,Medium,
+Black gram,9,2023.0,76595.88,Medium,
+Black gram,10,2023.0,71192.29,Medium,
+Black gram,11,2023.0,63091.76,Medium,
+Black gram,12,2023.0,63085.58,Medium,
+Black gram,1,2024.0,71135.46,Medium,
+Black gram,2,2024.0,73228.3,Medium,
+Black gram,3,2024.0,71489.68,Medium,
+Black gram,4,2024.0,66706.11,Medium,
+Black gram,5,2024.0,72858.84,Medium,
+Black gram,6,2024.0,76666.9,Medium,
+Black gram,7,2024.0,70683.73,Medium,
+Black gram,8,2024.0,65138.89,Medium,
+Black gram,9,2024.0,67644.33,Medium,
+Black gram,10,2024.0,67951.58,Medium,
+Black gram,11,2024.0,65083.42,Medium,
+Black gram,12,2024.0,65002.07,Medium,
+Black gram,1,2025.0,76470.79,Medium,
+Black gram,2,2025.0,74136.66,Medium,
+Black gram,3,2025.0,66446.78,Medium,
+Black gram,4,2025.0,71172.53,Medium,
+Black gram,5,2025.0,63232.68,Medium,
+Black gram,6,2025.0,68547.19,Medium,
+Black gram,7,2025.0,63448.16,Medium,
+Black gram,8,2025.0,76589.66,Medium,
+Black gram,9,2025.0,70043.21,Medium,
+Black gram,10,2025.0,64449.34,Medium,
+Black gram,11,2025.0,70548.38,Medium,
+Black gram,12,2025.0,65284.52,Medium,
+Black gram,1,2026.0,68824.19,Medium,
+Black gram,2,2026.0,63391.07,Medium,
+Black gram,3,2026.0,73667.8,Medium,
+Black gram,4,2026.0,69579.41,Medium,
+Black gram,5,2026.0,68687.07,Medium,
+Black gram,6,2026.0,73686.84,Medium,
+Black gram,7,2026.0,74815.61,Medium,
+Black gram,8,2026.0,69117.38,Medium,
+Black gram,9,2026.0,71314.25,Medium,
+Black gram,10,2026.0,74429.29,Medium,
+Black gram,11,2026.0,64380.07,Medium,
+Black gram,12,2026.0,71118.57,Medium,
+Ginger,1,2021.0,93600.19,High,
+Ginger,2,2021.0,87609.86,Medium,
+Ginger,3,2021.0,81452.24,Medium,
+Ginger,4,2021.0,87112.32,Medium,
+Ginger,5,2021.0,82277.44,Medium,
+Ginger,6,2021.0,73507.42,Medium,
+Ginger,7,2021.0,82197.83,Medium,
+Ginger,8,2021.0,73789.25,Medium,
+Ginger,9,2021.0,74927.74,Medium,
+Ginger,10,2021.0,80440.84,Medium,
+Ginger,11,2021.0,74872.0,Medium,
+Ginger,12,2021.0,90840.15,High,
+Ginger,1,2022.0,86778.54,High,
+Ginger,2,2022.0,85726.13,Medium,
+Ginger,3,2022.0,77575.11,Medium,
+Ginger,4,2022.0,85702.85,Medium,
+Ginger,5,2022.0,81582.49,Medium,
+Ginger,6,2022.0,82562.72,Medium,
+Ginger,7,2022.0,76558.81,Medium,
+Ginger,8,2022.0,75593.89,Medium,
+Ginger,9,2022.0,77290.36,Medium,
+Ginger,10,2022.0,82059.5,Medium,
+Ginger,11,2022.0,85843.66,Medium,
+Ginger,12,2022.0,98263.18,High,
+Ginger,1,2023.0,104622.82,High,
+Ginger,2,2023.0,76374.69,Medium,
+Ginger,3,2023.0,79329.02,Medium,
+Ginger,4,2023.0,76772.44,Medium,
+Ginger,5,2023.0,77272.22,Medium,
+Ginger,6,2023.0,73644.24,Medium,
+Ginger,7,2023.0,78323.96,Medium,
+Ginger,8,2023.0,84670.54,Medium,
+Ginger,9,2023.0,79265.88,Medium,
+Ginger,10,2023.0,77264.17,Medium,
+Ginger,11,2023.0,81335.09,Medium,
+Ginger,12,2023.0,100654.58,High,
+Ginger,1,2024.0,94747.81,High,
+Ginger,2,2024.0,87462.52,Medium,
+Ginger,3,2024.0,86481.82,Medium,
+Ginger,4,2024.0,79021.0,Medium,
+Ginger,5,2024.0,81353.83,Medium,
+Ginger,6,2024.0,82045.4,Medium,
+Ginger,7,2024.0,80097.61,Medium,
+Ginger,8,2024.0,83104.52,Medium,
+Ginger,9,2024.0,80654.35,Medium,
+Ginger,10,2024.0,87018.98,Medium,
+Ginger,11,2024.0,83323.03,Medium,
+Ginger,12,2024.0,99212.92,High,
+Ginger,1,2025.0,92882.94,High,
+Ginger,2,2025.0,82496.74,Medium,
+Ginger,3,2025.0,75759.57,Medium,
+Ginger,4,2025.0,80199.34,Medium,
+Ginger,5,2025.0,78513.68,Medium,
+Ginger,6,2025.0,75905.8,Medium,
+Ginger,7,2025.0,72908.91,Medium,
+Ginger,8,2025.0,86615.35,Medium,
+Ginger,9,2025.0,74329.78,Medium,
+Ginger,10,2025.0,75877.91,Medium,
+Ginger,11,2025.0,72290.16,Medium,
+Ginger,12,2025.0,101631.52,High,
+Ginger,1,2026.0,98270.85,High,
+Ginger,2,2026.0,74722.67,Medium,
+Ginger,3,2026.0,83467.96,Medium,
+Ginger,4,2026.0,86075.59,Medium,
+Ginger,5,2026.0,80410.26,Medium,
+Ginger,6,2026.0,81711.6,Medium,
+Ginger,7,2026.0,73165.11,Medium,
+Ginger,8,2026.0,85013.96,Medium,
+Ginger,9,2026.0,77850.65,Medium,
+Ginger,10,2026.0,74954.69,Medium,
+Ginger,11,2026.0,83425.8,Medium,
+Ginger,12,2026.0,88431.98,High,
+Turmeric,1,2021.0,86391.59,Medium,
+Turmeric,2,2021.0,91813.49,Medium,
+Turmeric,3,2021.0,93981.79,Medium,
+Turmeric,4,2021.0,95831.71,Medium,
+Turmeric,5,2021.0,85989.03,Medium,
+Turmeric,6,2021.0,91616.5,Medium,
+Turmeric,7,2021.0,86058.74,Medium,
+Turmeric,8,2021.0,89561.88,Medium,
+Turmeric,9,2021.0,84536.68,Medium,
+Turmeric,10,2021.0,81056.13,Medium,
+Turmeric,11,2021.0,89492.64,Medium,
+Turmeric,12,2021.0,97938.04,Medium,
+Turmeric,1,2022.0,93747.46,Medium,
+Turmeric,2,2022.0,82316.25,Medium,
+Turmeric,3,2022.0,94691.52,Medium,
+Turmeric,4,2022.0,90347.3,Medium,
+Turmeric,5,2022.0,89189.35,Medium,
+Turmeric,6,2022.0,83942.65,Medium,
+Turmeric,7,2022.0,88913.02,Medium,
+Turmeric,8,2022.0,88394.77,Medium,
+Turmeric,9,2022.0,81114.79,Medium,
+Turmeric,10,2022.0,85490.79,Medium,
+Turmeric,11,2022.0,87859.07,Medium,
+Turmeric,12,2022.0,84271.45,Medium,
+Turmeric,1,2023.0,83697.93,Medium,
+Turmeric,2,2023.0,94425.7,Medium,
+Turmeric,3,2023.0,98621.29,Medium,
+Turmeric,4,2023.0,92779.03,Medium,
+Turmeric,5,2023.0,87475.06,Medium,
+Turmeric,6,2023.0,92584.36,Medium,
+Turmeric,7,2023.0,94348.13,Medium,
+Turmeric,8,2023.0,97128.53,Medium,
+Turmeric,9,2023.0,84294.42,Medium,
+Turmeric,10,2023.0,90184.79,Medium,
+Turmeric,11,2023.0,96589.64,Medium,
+Turmeric,12,2023.0,87992.25,Medium,
+Turmeric,1,2024.0,98603.67,Medium,
+Turmeric,2,2024.0,89956.95,Medium,
+Turmeric,3,2024.0,81301.43,Medium,
+Turmeric,4,2024.0,96431.81,Medium,
+Turmeric,5,2024.0,89332.31,Medium,
+Turmeric,6,2024.0,89304.46,Medium,
+Turmeric,7,2024.0,86015.73,Medium,
+Turmeric,8,2024.0,90762.28,Medium,
+Turmeric,9,2024.0,87980.56,Medium,
+Turmeric,10,2024.0,86814.76,Medium,
+Turmeric,11,2024.0,97988.85,Medium,
+Turmeric,12,2024.0,96641.92,Medium,
+Turmeric,1,2025.0,97541.81,Medium,
+Turmeric,2,2025.0,81420.68,Medium,
+Turmeric,3,2025.0,94271.35,Medium,
+Turmeric,4,2025.0,93838.64,Medium,
+Turmeric,5,2025.0,93743.81,Medium,
+Turmeric,6,2025.0,98052.6,Medium,
+Turmeric,7,2025.0,90353.25,Medium,
+Turmeric,8,2025.0,96483.0,Medium,
+Turmeric,9,2025.0,91044.17,Medium,
+Turmeric,10,2025.0,81651.47,Medium,
+Turmeric,11,2025.0,88825.25,Medium,
+Turmeric,12,2025.0,98597.31,Medium,
+Turmeric,1,2026.0,82184.66,Medium,
+Turmeric,2,2026.0,81937.15,Medium,
+Turmeric,3,2026.0,85097.44,Medium,
+Turmeric,4,2026.0,90548.34,Medium,
+Turmeric,5,2026.0,92115.6,Medium,
+Turmeric,6,2026.0,86739.1,Medium,
+Turmeric,7,2026.0,98104.54,Medium,
+Turmeric,8,2026.0,92824.17,Medium,
+Turmeric,9,2026.0,95802.63,Medium,
+Turmeric,10,2026.0,81459.7,Medium,
+Turmeric,11,2026.0,91606.19,Medium,
+Turmeric,12,2026.0,98836.16,Medium,
+Clove,1,2021.0,848067.26,Medium,
+Clove,2,2021.0,802908.47,Medium,
+Clove,3,2021.0,748846.4,Medium,
+Clove,4,2021.0,819486.81,Medium,
+Clove,5,2021.0,767473.7,Medium,
+Clove,6,2021.0,831739.38,Medium,
+Clove,7,2021.0,837492.64,Medium,
+Clove,8,2021.0,781399.94,Medium,
+Clove,9,2021.0,862758.15,Medium,
+Clove,10,2021.0,879875.49,Medium,
+Clove,11,2021.0,861232.59,Medium,
+Clove,12,2021.0,833156.39,Medium,
+Clove,1,2022.0,746480.51,Medium,
+Clove,2,2022.0,781218.29,Medium,
+Clove,3,2022.0,736665.97,Medium,
+Clove,4,2022.0,870613.84,Medium,
+Clove,5,2022.0,877417.59,Medium,
+Clove,6,2022.0,820899.37,Medium,
+Clove,7,2022.0,759283.89,Medium,
+Clove,8,2022.0,769433.48,Medium,
+Clove,9,2022.0,847924.77,Medium,
+Clove,10,2022.0,776440.04,Medium,
+Clove,11,2022.0,855420.22,Medium,
+Clove,12,2022.0,764029.81,Medium,
+Clove,1,2023.0,846317.81,Medium,
+Clove,2,2023.0,786620.72,Medium,
+Clove,3,2023.0,760368.66,Medium,
+Clove,4,2023.0,875490.12,Medium,
+Clove,5,2023.0,848119.43,Medium,
+Clove,6,2023.0,870597.84,Medium,
+Clove,7,2023.0,823521.12,Medium,
+Clove,8,2023.0,840733.16,Medium,
+Clove,9,2023.0,820756.76,Medium,
+Clove,10,2023.0,817578.12,Medium,
+Clove,11,2023.0,806295.21,Medium,
+Clove,12,2023.0,865037.0,Medium,
+Clove,1,2024.0,766888.69,Medium,
+Clove,2,2024.0,767295.91,Medium,
+Clove,3,2024.0,726087.29,Medium,
+Clove,4,2024.0,855866.97,Medium,
+Clove,5,2024.0,854238.82,Medium,
+Clove,6,2024.0,803932.6,Medium,
+Clove,7,2024.0,859872.32,Medium,
+Clove,8,2024.0,722982.27,Medium,
+Clove,9,2024.0,760371.26,Medium,
+Clove,10,2024.0,761399.48,Medium,
+Clove,11,2024.0,734042.82,Medium,
+Clove,12,2024.0,860980.19,Medium,
+Clove,1,2025.0,775597.71,Medium,
+Clove,2,2025.0,872180.35,Medium,
+Clove,3,2025.0,757610.89,Medium,
+Clove,4,2025.0,799260.47,Medium,
+Clove,5,2025.0,827734.43,Medium,
+Clove,6,2025.0,734132.24,Medium,
+Clove,7,2025.0,818318.8,Medium,
+Clove,8,2025.0,722455.0,Medium,
+Clove,9,2025.0,764908.26,Medium,
+Clove,10,2025.0,766490.54,Medium,
+Clove,11,2025.0,800312.58,Medium,
+Clove,12,2025.0,741775.41,Medium,
+Clove,1,2026.0,856874.09,Medium,
+Clove,2,2026.0,749449.42,Medium,
+Clove,3,2026.0,746095.61,Medium,
+Clove,4,2026.0,830341.14,Medium,
+Clove,5,2026.0,829162.44,Medium,
+Clove,6,2026.0,768065.1,Medium,
+Clove,7,2026.0,822734.61,Medium,
+Clove,8,2026.0,875113.0,Medium,
+Clove,9,2026.0,754135.18,Medium,
+Clove,10,2026.0,798108.96,Medium,
+Clove,11,2026.0,812597.93,Medium,
+Clove,12,2026.0,858170.41,Medium,
+Nutmeg,1,2021.0,523731.4,Medium,
+Nutmeg,2,2021.0,538696.67,Medium,
+Nutmeg,3,2021.0,451036.21,Medium,
+Nutmeg,4,2021.0,494403.28,Medium,
+Nutmeg,5,2021.0,538435.89,Medium,
+Nutmeg,6,2021.0,496215.9,Medium,
+Nutmeg,7,2021.0,493282.79,Medium,
+Nutmeg,8,2021.0,486259.81,Medium,
+Nutmeg,9,2021.0,452962.29,Medium,
+Nutmeg,10,2021.0,482368.47,Medium,
+Nutmeg,11,2021.0,453720.07,Medium,
+Nutmeg,12,2021.0,462199.21,Medium,
+Nutmeg,1,2022.0,508284.88,Medium,
+Nutmeg,2,2022.0,492539.27,Medium,
+Nutmeg,3,2022.0,519372.14,Medium,
+Nutmeg,4,2022.0,533156.87,Medium,
+Nutmeg,5,2022.0,507126.55,Medium,
+Nutmeg,6,2022.0,485986.03,Medium,
+Nutmeg,7,2022.0,547516.5,Medium,
+Nutmeg,8,2022.0,499413.54,Medium,
+Nutmeg,9,2022.0,524107.48,Medium,
+Nutmeg,10,2022.0,528200.5,Medium,
+Nutmeg,11,2022.0,462447.42,Medium,
+Nutmeg,12,2022.0,483217.6,Medium,
+Nutmeg,1,2023.0,519292.43,Medium,
+Nutmeg,2,2023.0,545537.51,Medium,
+Nutmeg,3,2023.0,451366.85,Medium,
+Nutmeg,4,2023.0,535338.6,Medium,
+Nutmeg,5,2023.0,516616.37,Medium,
+Nutmeg,6,2023.0,533931.17,Medium,
+Nutmeg,7,2023.0,480802.31,Medium,
+Nutmeg,8,2023.0,485976.49,Medium,
+Nutmeg,9,2023.0,491398.76,Medium,
+Nutmeg,10,2023.0,462990.09,Medium,
+Nutmeg,11,2023.0,492095.4,Medium,
+Nutmeg,12,2023.0,522142.27,Medium,
+Nutmeg,1,2024.0,484117.68,Medium,
+Nutmeg,2,2024.0,525130.3,Medium,
+Nutmeg,3,2024.0,517385.85,Medium,
+Nutmeg,4,2024.0,474605.97,Medium,
+Nutmeg,5,2024.0,511582.54,Medium,
+Nutmeg,6,2024.0,484835.58,Medium,
+Nutmeg,7,2024.0,514411.17,Medium,
+Nutmeg,8,2024.0,483103.48,Medium,
+Nutmeg,9,2024.0,497993.79,Medium,
+Nutmeg,10,2024.0,503136.66,Medium,
+Nutmeg,11,2024.0,501286.78,Medium,
+Nutmeg,12,2024.0,513876.66,Medium,
+Nutmeg,1,2025.0,525498.29,Medium,
+Nutmeg,2,2025.0,476506.95,Medium,
+Nutmeg,3,2025.0,506830.01,Medium,
+Nutmeg,4,2025.0,540218.75,Medium,
+Nutmeg,5,2025.0,459383.12,Medium,
+Nutmeg,6,2025.0,489596.45,Medium,
+Nutmeg,7,2025.0,456064.62,Medium,
+Nutmeg,8,2025.0,533031.07,Medium,
+Nutmeg,9,2025.0,461050.36,Medium,
+Nutmeg,10,2025.0,482549.37,Medium,
+Nutmeg,11,2025.0,472441.47,Medium,
+Nutmeg,12,2025.0,510002.01,Medium,
+Nutmeg,1,2026.0,512110.63,Medium,
+Nutmeg,2,2026.0,450167.32,Medium,
+Nutmeg,3,2026.0,455373.59,Medium,
+Nutmeg,4,2026.0,540266.48,Medium,
+Nutmeg,5,2026.0,458421.98,Medium,
+Nutmeg,6,2026.0,465962.59,Medium,
+Nutmeg,7,2026.0,503907.4,Medium,
+Nutmeg,8,2026.0,541502.62,Medium,
+Nutmeg,9,2026.0,498713.53,Medium,
+Nutmeg,10,2026.0,450678.62,Medium,
+Nutmeg,11,2026.0,489798.98,Medium,
+Nutmeg,12,2026.0,489243.05,Medium,
+Cinnamon,1,2021.0,364796.31,Medium,
+Cinnamon,2,2021.0,407363.24,Medium,
+Cinnamon,3,2021.0,417272.92,Medium,
+Cinnamon,4,2021.0,422796.2,Medium,
+Cinnamon,5,2021.0,387756.57,Medium,
+Cinnamon,6,2021.0,437940.65,Medium,
+Cinnamon,7,2021.0,373785.01,Medium,
+Cinnamon,8,2021.0,426492.22,Medium,
+Cinnamon,9,2021.0,389786.0,Medium,
+Cinnamon,10,2021.0,427022.8,Medium,
+Cinnamon,11,2021.0,435629.17,Medium,
+Cinnamon,12,2021.0,377538.76,Medium,
+Cinnamon,1,2022.0,386502.24,Medium,
+Cinnamon,2,2022.0,376727.36,Medium,
+Cinnamon,3,2022.0,407478.54,Medium,
+Cinnamon,4,2022.0,390166.4,Medium,
+Cinnamon,5,2022.0,408271.04,Medium,
+Cinnamon,6,2022.0,437209.14,Medium,
+Cinnamon,7,2022.0,360212.14,Medium,
+Cinnamon,8,2022.0,439493.93,Medium,
+Cinnamon,9,2022.0,428972.04,Medium,
+Cinnamon,10,2022.0,403507.42,Medium,
+Cinnamon,11,2022.0,365551.93,Medium,
+Cinnamon,12,2022.0,392599.28,Medium,
+Cinnamon,1,2023.0,391221.9,Medium,
+Cinnamon,2,2023.0,376962.28,Medium,
+Cinnamon,3,2023.0,391626.42,Medium,
+Cinnamon,4,2023.0,426900.14,Medium,
+Cinnamon,5,2023.0,434164.51,Medium,
+Cinnamon,6,2023.0,423441.41,Medium,
+Cinnamon,7,2023.0,383402.55,Medium,
+Cinnamon,8,2023.0,427137.58,Medium,
+Cinnamon,9,2023.0,363401.48,Medium,
+Cinnamon,10,2023.0,431780.49,Medium,
+Cinnamon,11,2023.0,386300.65,Medium,
+Cinnamon,12,2023.0,380945.22,Medium,
+Cinnamon,1,2024.0,432971.26,Medium,
+Cinnamon,2,2024.0,411305.15,Medium,
+Cinnamon,3,2024.0,372693.68,Medium,
+Cinnamon,4,2024.0,364746.3,Medium,
+Cinnamon,5,2024.0,397230.56,Medium,
+Cinnamon,6,2024.0,367935.07,Medium,
+Cinnamon,7,2024.0,435807.53,Medium,
+Cinnamon,8,2024.0,389330.82,Medium,
+Cinnamon,9,2024.0,400527.66,Medium,
+Cinnamon,10,2024.0,400102.31,Medium,
+Cinnamon,11,2024.0,371860.48,Medium,
+Cinnamon,12,2024.0,407866.97,Medium,
+Cinnamon,1,2025.0,376923.99,Medium,
+Cinnamon,2,2025.0,376093.0,Medium,
+Cinnamon,3,2025.0,431484.98,Medium,
+Cinnamon,4,2025.0,365347.62,Medium,
+Cinnamon,5,2025.0,387360.89,Medium,
+Cinnamon,6,2025.0,400618.3,Medium,
+Cinnamon,7,2025.0,369426.4,Medium,
+Cinnamon,8,2025.0,397101.78,Medium,
+Cinnamon,9,2025.0,390348.87,Medium,
+Cinnamon,10,2025.0,428213.35,Medium,
+Cinnamon,11,2025.0,414577.63,Medium,
+Cinnamon,12,2025.0,400970.76,Medium,
+Cinnamon,1,2026.0,386685.89,Medium,
+Cinnamon,2,2026.0,417912.26,Medium,
+Cinnamon,3,2026.0,431788.44,Medium,
+Cinnamon,4,2026.0,390390.69,Medium,
+Cinnamon,5,2026.0,366082.82,Medium,
+Cinnamon,6,2026.0,407439.37,Medium,
+Cinnamon,7,2026.0,415659.48,Medium,
+Cinnamon,8,2026.0,430126.39,Medium,
+Cinnamon,9,2026.0,389864.09,Medium,
+Cinnamon,10,2026.0,407384.93,Medium,
+Cinnamon,11,2026.0,435077.83,Medium,
+Cinnamon,12,2026.0,376396.42,Medium,
+Vanilla,1,2021.0,16453587.29,Medium,
+Vanilla,2,2021.0,15489448.72,Medium,
+Vanilla,3,2021.0,16213705.39,Medium,
+Vanilla,4,2021.0,15388960.56,Medium,
+Vanilla,5,2021.0,16174550.65,Medium,
+Vanilla,6,2021.0,16140124.56,Medium,
+Vanilla,7,2021.0,14715265.23,Medium,
+Vanilla,8,2021.0,13533759.94,Medium,
+Vanilla,9,2021.0,13775637.06,Medium,
+Vanilla,10,2021.0,16099905.96,Medium,
+Vanilla,11,2021.0,13890987.98,Medium,
+Vanilla,12,2021.0,13741493.25,Medium,
+Vanilla,1,2022.0,14650003.84,Medium,
+Vanilla,2,2022.0,14839169.55,Medium,
+Vanilla,3,2022.0,15605807.32,Medium,
+Vanilla,4,2022.0,16004728.49,Medium,
+Vanilla,5,2022.0,15860778.42,Medium,
+Vanilla,6,2022.0,15223825.97,Medium,
+Vanilla,7,2022.0,16394231.8,Medium,
+Vanilla,8,2022.0,14212007.19,Medium,
+Vanilla,9,2022.0,15459945.23,Medium,
+Vanilla,10,2022.0,13531861.52,Medium,
+Vanilla,11,2022.0,15184433.75,Medium,
+Vanilla,12,2022.0,16420733.53,Medium,
+Vanilla,1,2023.0,14754627.96,Medium,
+Vanilla,2,2023.0,14302431.54,Medium,
+Vanilla,3,2023.0,13928482.85,Medium,
+Vanilla,4,2023.0,14658473.7,Medium,
+Vanilla,5,2023.0,14126994.19,Medium,
+Vanilla,6,2023.0,13631889.41,Medium,
+Vanilla,7,2023.0,15230048.7,Medium,
+Vanilla,8,2023.0,16099024.11,Medium,
+Vanilla,9,2023.0,15956338.23,Medium,
+Vanilla,10,2023.0,15800444.09,Medium,
+Vanilla,11,2023.0,15249134.61,Medium,
+Vanilla,12,2023.0,14382364.04,Medium,
+Vanilla,1,2024.0,14924208.92,Medium,
+Vanilla,2,2024.0,14309720.34,Medium,
+Vanilla,3,2024.0,14325751.37,Medium,
+Vanilla,4,2024.0,14805445.88,Medium,
+Vanilla,5,2024.0,15966012.15,Medium,
+Vanilla,6,2024.0,15363590.76,Medium,
+Vanilla,7,2024.0,14958117.49,Medium,
+Vanilla,8,2024.0,13869803.13,Medium,
+Vanilla,9,2024.0,15044972.5,Medium,
+Vanilla,10,2024.0,15334447.86,Medium,
+Vanilla,11,2024.0,15156434.11,Medium,
+Vanilla,12,2024.0,16336627.29,Medium,
+Vanilla,1,2025.0,14282002.62,Medium,
+Vanilla,2,2025.0,13719722.87,Medium,
+Vanilla,3,2025.0,15880660.22,Medium,
+Vanilla,4,2025.0,15067648.56,Medium,
+Vanilla,5,2025.0,14014318.7,Medium,
+Vanilla,6,2025.0,16294397.24,Medium,
+Vanilla,7,2025.0,16254150.52,Medium,
+Vanilla,8,2025.0,16238821.68,Medium,
+Vanilla,9,2025.0,14445191.76,Medium,
+Vanilla,10,2025.0,15973020.07,Medium,
+Vanilla,11,2025.0,16390503.56,Medium,
+Vanilla,12,2025.0,15584465.72,Medium,
+Vanilla,1,2026.0,14934492.18,Medium,
+Vanilla,2,2026.0,15710955.25,Medium,
+Vanilla,3,2026.0,14652748.3,Medium,
+Vanilla,4,2026.0,15165083.25,Medium,
+Vanilla,5,2026.0,13802466.51,Medium,
+Vanilla,6,2026.0,15676265.3,Medium,
+Vanilla,7,2026.0,15061558.48,Medium,
+Vanilla,8,2026.0,14330990.93,Medium,
+Vanilla,9,2026.0,14179184.46,Medium,
+Vanilla,10,2026.0,16102824.51,Medium,
+Vanilla,11,2026.0,15641636.03,Medium,
+Vanilla,12,2026.0,15592844.7,Medium,
+Bitter gourd,1,2021.0,34286.9,Medium,
+Bitter gourd,2,2021.0,36629.03,Medium,
+Bitter gourd,3,2021.0,34914.81,Medium,
+Bitter gourd,4,2021.0,33498.59,Medium,
+Bitter gourd,5,2021.0,37800.45,Medium,
+Bitter gourd,6,2021.0,32098.19,Medium,
+Bitter gourd,7,2021.0,35512.06,Medium,
+Bitter gourd,8,2021.0,32634.73,Medium,
+Bitter gourd,9,2021.0,34323.28,Medium,
+Bitter gourd,10,2021.0,35658.66,Medium,
+Bitter gourd,11,2021.0,32265.38,Medium,
+Bitter gourd,12,2021.0,36001.76,Medium,
+Bitter gourd,1,2022.0,32692.35,Medium,
+Bitter gourd,2,2022.0,35742.08,Medium,
+Bitter gourd,3,2022.0,34223.8,Medium,
+Bitter gourd,4,2022.0,37332.31,Medium,
+Bitter gourd,5,2022.0,34088.3,Medium,
+Bitter gourd,6,2022.0,34263.9,Medium,
+Bitter gourd,7,2022.0,37613.37,Medium,
+Bitter gourd,8,2022.0,38184.23,Medium,
+Bitter gourd,9,2022.0,33633.63,Medium,
+Bitter gourd,10,2022.0,34175.12,Medium,
+Bitter gourd,11,2022.0,34008.69,Medium,
+Bitter gourd,12,2022.0,34424.02,Medium,
+Bitter gourd,1,2023.0,37931.9,Medium,
+Bitter gourd,2,2023.0,36579.52,Medium,
+Bitter gourd,3,2023.0,32039.74,Medium,
+Bitter gourd,4,2023.0,33860.63,Medium,
+Bitter gourd,5,2023.0,32241.03,Medium,
+Bitter gourd,6,2023.0,37445.25,Medium,
+Bitter gourd,7,2023.0,35143.81,Medium,
+Bitter gourd,8,2023.0,31515.83,Medium,
+Bitter gourd,9,2023.0,37535.3,Medium,
+Bitter gourd,10,2023.0,34533.96,Medium,
+Bitter gourd,11,2023.0,35546.54,Medium,
+Bitter gourd,12,2023.0,37399.12,Medium,
+Bitter gourd,1,2024.0,33450.88,Medium,
+Bitter gourd,2,2024.0,31726.82,Medium,
+Bitter gourd,3,2024.0,36881.19,Medium,
+Bitter gourd,4,2024.0,36122.96,Medium,
+Bitter gourd,5,2024.0,38053.62,Medium,
+Bitter gourd,6,2024.0,34677.35,Medium,
+Bitter gourd,7,2024.0,38026.99,Medium,
+Bitter gourd,8,2024.0,32349.81,Medium,
+Bitter gourd,9,2024.0,32421.26,Medium,
+Bitter gourd,10,2024.0,36066.19,Medium,
+Bitter gourd,11,2024.0,34640.53,Medium,
+Bitter gourd,12,2024.0,37779.18,Medium,
+Bitter gourd,1,2025.0,36679.21,Medium,
+Bitter gourd,2,2025.0,37413.61,Medium,
+Bitter gourd,3,2025.0,33084.4,Medium,
+Bitter gourd,4,2025.0,33630.97,Medium,
+Bitter gourd,5,2025.0,33325.5,Medium,
+Bitter gourd,6,2025.0,31585.27,Medium,
+Bitter gourd,7,2025.0,32694.97,Medium,
+Bitter gourd,8,2025.0,32152.03,Medium,
+Bitter gourd,9,2025.0,37083.34,Medium,
+Bitter gourd,10,2025.0,33247.79,Medium,
+Bitter gourd,11,2025.0,36855.62,Medium,
+Bitter gourd,12,2025.0,37221.12,Medium,
+Bitter gourd,1,2026.0,35369.75,Medium,
+Bitter gourd,2,2026.0,36934.42,Medium,
+Bitter gourd,3,2026.0,33982.88,Medium,
+Bitter gourd,4,2026.0,36794.63,Medium,
+Bitter gourd,5,2026.0,32860.01,Medium,
+Bitter gourd,6,2026.0,36800.08,Medium,
+Bitter gourd,7,2026.0,38481.54,Medium,
+Bitter gourd,8,2026.0,34305.08,Medium,
+Bitter gourd,9,2026.0,33170.01,Medium,
+Bitter gourd,10,2026.0,38153.42,Medium,
+Bitter gourd,11,2026.0,32707.03,Medium,
+Bitter gourd,12,2026.0,35054.35,Medium,
+Snake gourd,1,2021.0,24799.59,Medium,
+Snake gourd,2,2021.0,22594.33,Medium,
+Snake gourd,3,2021.0,26878.63,Medium,
+Snake gourd,4,2021.0,24279.47,Medium,
+Snake gourd,5,2021.0,26593.3,Medium,
+Snake gourd,6,2021.0,26556.53,Medium,
+Snake gourd,7,2021.0,23961.78,Medium,
+Snake gourd,8,2021.0,23011.49,Medium,
+Snake gourd,9,2021.0,23534.66,Medium,
+Snake gourd,10,2021.0,26875.0,Medium,
+Snake gourd,11,2021.0,26377.94,Medium,
+Snake gourd,12,2021.0,26034.21,Medium,
+Snake gourd,1,2022.0,22524.15,Medium,
+Snake gourd,2,2022.0,26369.87,Medium,
+Snake gourd,3,2022.0,24689.86,Medium,
+Snake gourd,4,2022.0,25499.99,Medium,
+Snake gourd,5,2022.0,24248.17,Medium,
+Snake gourd,6,2022.0,22882.2,Medium,
+Snake gourd,7,2022.0,24835.83,Medium,
+Snake gourd,8,2022.0,25561.92,Medium,
+Snake gourd,9,2022.0,25636.19,Medium,
+Snake gourd,10,2022.0,24112.28,Medium,
+Snake gourd,11,2022.0,24334.44,Medium,
+Snake gourd,12,2022.0,26488.45,Medium,
+Snake gourd,1,2023.0,24018.65,Medium,
+Snake gourd,2,2023.0,27208.42,Medium,
+Snake gourd,3,2023.0,23903.05,Medium,
+Snake gourd,4,2023.0,24665.5,Medium,
+Snake gourd,5,2023.0,24220.24,Medium,
+Snake gourd,6,2023.0,23271.52,Medium,
+Snake gourd,7,2023.0,25055.85,Medium,
+Snake gourd,8,2023.0,22737.93,Medium,
+Snake gourd,9,2023.0,25461.61,Medium,
+Snake gourd,10,2023.0,24571.33,Medium,
+Snake gourd,11,2023.0,26453.76,Medium,
+Snake gourd,12,2023.0,23123.75,Medium,
+Snake gourd,1,2024.0,23727.91,Medium,
+Snake gourd,2,2024.0,22935.09,Medium,
+Snake gourd,3,2024.0,24267.29,Medium,
+Snake gourd,4,2024.0,25288.31,Medium,
+Snake gourd,5,2024.0,23523.15,Medium,
+Snake gourd,6,2024.0,25462.73,Medium,
+Snake gourd,7,2024.0,25013.22,Medium,
+Snake gourd,8,2024.0,25322.02,Medium,
+Snake gourd,9,2024.0,25381.29,Medium,
+Snake gourd,10,2024.0,22622.7,Medium,
+Snake gourd,11,2024.0,22864.0,Medium,
+Snake gourd,12,2024.0,27496.91,Medium,
+Snake gourd,1,2025.0,23327.39,Medium,
+Snake gourd,2,2025.0,23520.54,Medium,
+Snake gourd,3,2025.0,23300.8,Medium,
+Snake gourd,4,2025.0,23856.42,Medium,
+Snake gourd,5,2025.0,24306.82,Medium,
+Snake gourd,6,2025.0,25412.49,Medium,
+Snake gourd,7,2025.0,23372.56,Medium,
+Snake gourd,8,2025.0,26245.34,Medium,
+Snake gourd,9,2025.0,23867.84,Medium,
+Snake gourd,10,2025.0,22986.9,Medium,
+Snake gourd,11,2025.0,23071.48,Medium,
+Snake gourd,12,2025.0,23044.61,Medium,
+Snake gourd,1,2026.0,24757.27,Medium,
+Snake gourd,2,2026.0,25194.38,Medium,
+Snake gourd,3,2026.0,24263.49,Medium,
+Snake gourd,4,2026.0,22584.93,Medium,
+Snake gourd,5,2026.0,23024.53,Medium,
+Snake gourd,6,2026.0,22709.18,Medium,
+Snake gourd,7,2026.0,23592.24,Medium,
+Snake gourd,8,2026.0,27233.11,Medium,
+Snake gourd,9,2026.0,25999.49,Medium,
+Snake gourd,10,2026.0,26972.91,Medium,
+Snake gourd,11,2026.0,25005.29,Medium,
+Snake gourd,12,2026.0,22742.81,Medium,
+Ash gourd,1,2021.0,20311.0,Medium,
+Ash gourd,2,2021.0,19119.24,Medium,
+Ash gourd,3,2021.0,19929.8,Medium,
+Ash gourd,4,2021.0,19064.42,Medium,
+Ash gourd,5,2021.0,19813.6,Medium,
+Ash gourd,6,2021.0,18590.75,Medium,
+Ash gourd,7,2021.0,18324.38,Medium,
+Ash gourd,8,2021.0,19388.85,Medium,
+Ash gourd,9,2021.0,20626.08,Medium,
+Ash gourd,10,2021.0,21796.64,Medium,
+Ash gourd,11,2021.0,18125.81,Medium,
+Ash gourd,12,2021.0,19025.17,Medium,
+Ash gourd,1,2022.0,21476.06,Medium,
+Ash gourd,2,2022.0,18306.34,Medium,
+Ash gourd,3,2022.0,21843.49,Medium,
+Ash gourd,4,2022.0,19356.33,Medium,
+Ash gourd,5,2022.0,18056.29,Medium,
+Ash gourd,6,2022.0,19418.44,Medium,
+Ash gourd,7,2022.0,18597.27,Medium,
+Ash gourd,8,2022.0,20673.55,Medium,
+Ash gourd,9,2022.0,19163.74,Medium,
+Ash gourd,10,2022.0,21816.94,Medium,
+Ash gourd,11,2022.0,18840.82,Medium,
+Ash gourd,12,2022.0,19645.44,Medium,
+Ash gourd,1,2023.0,21949.2,Medium,
+Ash gourd,2,2023.0,19193.12,Medium,
+Ash gourd,3,2023.0,21240.65,Medium,
+Ash gourd,4,2023.0,19476.08,Medium,
+Ash gourd,5,2023.0,21309.18,Medium,
+Ash gourd,6,2023.0,21687.75,Medium,
+Ash gourd,7,2023.0,18121.45,Medium,
+Ash gourd,8,2023.0,19039.02,Medium,
+Ash gourd,9,2023.0,21892.85,Medium,
+Ash gourd,10,2023.0,21921.16,Medium,
+Ash gourd,11,2023.0,20286.2,Medium,
+Ash gourd,12,2023.0,20923.62,Medium,
+Ash gourd,1,2024.0,20572.09,Medium,
+Ash gourd,2,2024.0,21618.57,Medium,
+Ash gourd,3,2024.0,18826.5,Medium,
+Ash gourd,4,2024.0,18678.38,Medium,
+Ash gourd,5,2024.0,21310.28,Medium,
+Ash gourd,6,2024.0,20523.89,Medium,
+Ash gourd,7,2024.0,21867.63,Medium,
+Ash gourd,8,2024.0,18548.33,Medium,
+Ash gourd,9,2024.0,21772.1,Medium,
+Ash gourd,10,2024.0,19156.06,Medium,
+Ash gourd,11,2024.0,20286.27,Medium,
+Ash gourd,12,2024.0,21237.71,Medium,
+Ash gourd,1,2025.0,18700.89,Medium,
+Ash gourd,2,2025.0,18774.59,Medium,
+Ash gourd,3,2025.0,19147.5,Medium,
+Ash gourd,4,2025.0,21314.15,Medium,
+Ash gourd,5,2025.0,20928.55,Medium,
+Ash gourd,6,2025.0,18261.77,Medium,
+Ash gourd,7,2025.0,20182.54,Medium,
+Ash gourd,8,2025.0,19576.58,Medium,
+Ash gourd,9,2025.0,19138.98,Medium,
+Ash gourd,10,2025.0,18914.89,Medium,
+Ash gourd,11,2025.0,20158.32,Medium,
+Ash gourd,12,2025.0,20217.46,Medium,
+Ash gourd,1,2026.0,18101.44,Medium,
+Ash gourd,2,2026.0,21370.48,Medium,
+Ash gourd,3,2026.0,20053.32,Medium,
+Ash gourd,4,2026.0,19746.57,Medium,
+Ash gourd,5,2026.0,19273.27,Medium,
+Ash gourd,6,2026.0,20967.07,Medium,
+Ash gourd,7,2026.0,18860.78,Medium,
+Ash gourd,8,2026.0,19888.66,Medium,
+Ash gourd,9,2026.0,20162.52,Medium,
+Ash gourd,10,2026.0,20632.31,Medium,
+Ash gourd,11,2026.0,20283.16,Medium,
+Ash gourd,12,2026.0,20759.9,Medium,
+Brinjal,1,2021.0,30209.08,Medium,
+Brinjal,2,2021.0,28923.18,Medium,
+Brinjal,3,2021.0,31707.5,Medium,
+Brinjal,4,2021.0,28643.43,Medium,
+Brinjal,5,2021.0,28193.18,Medium,
+Brinjal,6,2021.0,28475.06,Medium,
+Brinjal,7,2021.0,31077.17,Medium,
+Brinjal,8,2021.0,28099.88,Medium,
+Brinjal,9,2021.0,27661.44,Medium,
+Brinjal,10,2021.0,31080.63,Medium,
+Brinjal,11,2021.0,30219.55,Medium,
+Brinjal,12,2021.0,32319.16,Medium,
+Brinjal,1,2022.0,27824.94,Medium,
+Brinjal,2,2022.0,32737.63,Medium,
+Brinjal,3,2022.0,27291.23,Medium,
+Brinjal,4,2022.0,27702.76,Medium,
+Brinjal,5,2022.0,29682.13,Medium,
+Brinjal,6,2022.0,28337.13,Medium,
+Brinjal,7,2022.0,31828.7,Medium,
+Brinjal,8,2022.0,30454.48,Medium,
+Brinjal,9,2022.0,29813.58,Medium,
+Brinjal,10,2022.0,29145.35,Medium,
+Brinjal,11,2022.0,32514.85,Medium,
+Brinjal,12,2022.0,32414.69,Medium,
+Brinjal,1,2023.0,30551.96,Medium,
+Brinjal,2,2023.0,27870.95,Medium,
+Brinjal,3,2023.0,27703.01,Medium,
+Brinjal,4,2023.0,29617.97,Medium,
+Brinjal,5,2023.0,28187.96,Medium,
+Brinjal,6,2023.0,30847.88,Medium,
+Brinjal,7,2023.0,32978.96,Medium,
+Brinjal,8,2023.0,28913.41,Medium,
+Brinjal,9,2023.0,28632.23,Medium,
+Brinjal,10,2023.0,32268.24,Medium,
+Brinjal,11,2023.0,32242.65,Medium,
+Brinjal,12,2023.0,30015.02,Medium,
+Brinjal,1,2024.0,27212.82,Medium,
+Brinjal,2,2024.0,30890.76,Medium,
+Brinjal,3,2024.0,29057.82,Medium,
+Brinjal,4,2024.0,29618.59,Medium,
+Brinjal,5,2024.0,30778.34,Medium,
+Brinjal,6,2024.0,32996.57,Medium,
+Brinjal,7,2024.0,29473.84,Medium,
+Brinjal,8,2024.0,29778.38,Medium,
+Brinjal,9,2024.0,30592.02,Medium,
+Brinjal,10,2024.0,28170.22,Medium,
+Brinjal,11,2024.0,28061.55,Medium,
+Brinjal,12,2024.0,32455.15,Medium,
+Brinjal,1,2025.0,29540.1,Medium,
+Brinjal,2,2025.0,28305.71,Medium,
+Brinjal,3,2025.0,28904.5,Medium,
+Brinjal,4,2025.0,29552.99,Medium,
+Brinjal,5,2025.0,27163.78,Medium,
+Brinjal,6,2025.0,27164.49,Medium,
+Brinjal,7,2025.0,32401.4,Medium,
+Brinjal,8,2025.0,32193.89,Medium,
+Brinjal,9,2025.0,30514.84,Medium,
+Brinjal,10,2025.0,31978.87,Medium,
+Brinjal,11,2025.0,32295.54,Medium,
+Brinjal,12,2025.0,31117.94,Medium,
+Brinjal,1,2026.0,28703.3,Medium,
+Brinjal,2,2026.0,29228.76,Medium,
+Brinjal,3,2026.0,31762.04,Medium,
+Brinjal,4,2026.0,27930.87,Medium,
+Brinjal,5,2026.0,27539.67,Medium,
+Brinjal,6,2026.0,28531.74,Medium,
+Brinjal,7,2026.0,32353.27,Medium,
+Brinjal,8,2026.0,27548.79,Medium,
+Brinjal,9,2026.0,29397.57,Medium,
+Brinjal,10,2026.0,32303.05,Medium,
+Brinjal,11,2026.0,28980.76,Medium,
+Brinjal,12,2026.0,31760.64,Medium,
+Okra,1,2021.0,37841.94,Medium,
+Okra,2,2021.0,38368.68,Medium,
+Okra,3,2021.0,31911.33,Medium,
+Okra,4,2021.0,36776.74,Medium,
+Okra,5,2021.0,36771.35,Medium,
+Okra,6,2021.0,37895.15,Medium,
+Okra,7,2021.0,37828.35,Medium,
+Okra,8,2021.0,32438.27,Medium,
+Okra,9,2021.0,36352.93,Medium,
+Okra,10,2021.0,33588.43,Medium,
+Okra,11,2021.0,35744.03,Medium,
+Okra,12,2021.0,33491.69,Medium,
+Okra,1,2022.0,32573.66,Medium,
+Okra,2,2022.0,35975.02,Medium,
+Okra,3,2022.0,31937.07,Medium,
+Okra,4,2022.0,38322.1,Medium,
+Okra,5,2022.0,32298.09,Medium,
+Okra,6,2022.0,35082.72,Medium,
+Okra,7,2022.0,32794.88,Medium,
+Okra,8,2022.0,32998.33,Medium,
+Okra,9,2022.0,36714.13,Medium,
+Okra,10,2022.0,37842.29,Medium,
+Okra,11,2022.0,36756.12,Medium,
+Okra,12,2022.0,32583.62,Medium,
+Okra,1,2023.0,34745.06,Medium,
+Okra,2,2023.0,37232.78,Medium,
+Okra,3,2023.0,31660.14,Medium,
+Okra,4,2023.0,33635.28,Medium,
+Okra,5,2023.0,36333.72,Medium,
+Okra,6,2023.0,35156.3,Medium,
+Okra,7,2023.0,33704.56,Medium,
+Okra,8,2023.0,38205.79,Medium,
+Okra,9,2023.0,34082.46,Medium,
+Okra,10,2023.0,35492.21,Medium,
+Okra,11,2023.0,35232.5,Medium,
+Okra,12,2023.0,33426.46,Medium,
+Okra,1,2024.0,33793.43,Medium,
+Okra,2,2024.0,34889.94,Medium,
+Okra,3,2024.0,37954.84,Medium,
+Okra,4,2024.0,32457.72,Medium,
+Okra,5,2024.0,36395.16,Medium,
+Okra,6,2024.0,32196.59,Medium,
+Okra,7,2024.0,36619.22,Medium,
+Okra,8,2024.0,32457.7,Medium,
+Okra,9,2024.0,38166.91,Medium,
+Okra,10,2024.0,33500.19,Medium,
+Okra,11,2024.0,36653.88,Medium,
+Okra,12,2024.0,38207.41,Medium,
+Okra,1,2025.0,33043.86,Medium,
+Okra,2,2025.0,33657.79,Medium,
+Okra,3,2025.0,34261.44,Medium,
+Okra,4,2025.0,34455.64,Medium,
+Okra,5,2025.0,32587.95,Medium,
+Okra,6,2025.0,32872.97,Medium,
+Okra,7,2025.0,36339.93,Medium,
+Okra,8,2025.0,33002.33,Medium,
+Okra,9,2025.0,36641.83,Medium,
+Okra,10,2025.0,32008.91,Medium,
+Okra,11,2025.0,35949.63,Medium,
+Okra,12,2025.0,37095.62,Medium,
+Okra,1,2026.0,36740.85,Medium,
+Okra,2,2026.0,33740.74,Medium,
+Okra,3,2026.0,35100.75,Medium,
+Okra,4,2026.0,36798.08,Medium,
+Okra,5,2026.0,33014.35,Medium,
+Okra,6,2026.0,33057.68,Medium,
+Okra,7,2026.0,38075.52,Medium,
+Okra,8,2026.0,35018.32,Medium,
+Okra,9,2026.0,36514.02,Medium,
+Okra,10,2026.0,32562.29,Medium,
+Okra,11,2026.0,38194.1,Medium,
+Okra,12,2026.0,37818.56,Medium,
+Tomato,1,2021.0,24438.22,Medium,
+Tomato,2,2021.0,24658.85,Medium,
+Tomato,3,2021.0,23009.09,Medium,
+Tomato,4,2021.0,27071.65,Medium,
+Tomato,5,2021.0,22976.11,Medium,
+Tomato,6,2021.0,24474.22,Medium,
+Tomato,7,2021.0,23146.47,Medium,
+Tomato,8,2021.0,25882.23,Medium,
+Tomato,9,2021.0,23891.99,Medium,
+Tomato,10,2021.0,25841.55,Medium,
+Tomato,11,2021.0,24670.27,Medium,
+Tomato,12,2021.0,24286.59,Medium,
+Tomato,1,2022.0,24235.52,Medium,
+Tomato,2,2022.0,27368.49,Medium,
+Tomato,3,2022.0,23502.85,Medium,
+Tomato,4,2022.0,25653.43,Medium,
+Tomato,5,2022.0,27125.3,Medium,
+Tomato,6,2022.0,27266.12,Medium,
+Tomato,7,2022.0,23728.51,Medium,
+Tomato,8,2022.0,25757.91,Medium,
+Tomato,9,2022.0,24189.34,Medium,
+Tomato,10,2022.0,24171.66,Medium,
+Tomato,11,2022.0,22824.74,Medium,
+Tomato,12,2022.0,26474.52,Medium,
+Tomato,1,2023.0,23299.57,Medium,
+Tomato,2,2023.0,27332.14,Medium,
+Tomato,3,2023.0,22900.21,Medium,
+Tomato,4,2023.0,25892.72,Medium,
+Tomato,5,2023.0,22764.08,Medium,
+Tomato,6,2023.0,24811.42,Medium,
+Tomato,7,2023.0,25080.8,Medium,
+Tomato,8,2023.0,23247.58,Medium,
+Tomato,9,2023.0,25723.85,Medium,
+Tomato,10,2023.0,26087.25,Medium,
+Tomato,11,2023.0,23255.16,Medium,
+Tomato,12,2023.0,27126.11,Medium,
+Tomato,1,2024.0,25891.66,Medium,
+Tomato,2,2024.0,27433.07,Medium,
+Tomato,3,2024.0,26209.55,Medium,
+Tomato,4,2024.0,23258.06,Medium,
+Tomato,5,2024.0,24520.54,Medium,
+Tomato,6,2024.0,26160.35,Medium,
+Tomato,7,2024.0,27099.51,Medium,
+Tomato,8,2024.0,23607.22,Medium,
+Tomato,9,2024.0,23470.95,Medium,
+Tomato,10,2024.0,27136.89,Medium,
+Tomato,11,2024.0,26987.95,Medium,
+Tomato,12,2024.0,24498.04,Medium,
+Tomato,1,2025.0,25959.71,Medium,
+Tomato,2,2025.0,26021.42,Medium,
+Tomato,3,2025.0,25957.66,Medium,
+Tomato,4,2025.0,23631.83,Medium,
+Tomato,5,2025.0,26841.24,Medium,
+Tomato,6,2025.0,27104.61,Medium,
+Tomato,7,2025.0,22560.01,Medium,
+Tomato,8,2025.0,22574.38,Medium,
+Tomato,9,2025.0,23445.68,Medium,
+Tomato,10,2025.0,23834.76,Medium,
+Tomato,11,2025.0,23123.92,Medium,
+Tomato,12,2025.0,25393.96,Medium,
+Tomato,1,2026.0,24244.43,Medium,
+Tomato,2,2026.0,23468.19,Medium,
+Tomato,3,2026.0,27033.87,Medium,
+Tomato,4,2026.0,27213.85,Medium,
+Tomato,5,2026.0,25332.72,Medium,
+Tomato,6,2026.0,25785.85,Medium,
+Tomato,7,2026.0,26758.46,Medium,
+Tomato,8,2026.0,23801.71,Medium,
+Tomato,9,2026.0,27149.48,Medium,
+Tomato,10,2026.0,25998.41,Medium,
+Tomato,11,2026.0,27050.86,Medium,
+Tomato,12,2026.0,24150.41,Medium,
+Chilli,1,2021.0,76724.67,Medium,
+Chilli,2,2021.0,76087.68,Medium,
+Chilli,3,2021.0,74239.24,Medium,
+Chilli,4,2021.0,80903.17,Medium,
+Chilli,5,2021.0,82123.76,Medium,
+Chilli,6,2021.0,85985.7,Medium,
+Chilli,7,2021.0,75622.3,Medium,
+Chilli,8,2021.0,74399.69,Medium,
+Chilli,9,2021.0,75821.2,Medium,
+Chilli,10,2021.0,78654.78,Medium,
+Chilli,11,2021.0,82611.38,Medium,
+Chilli,12,2021.0,85511.58,Medium,
+Chilli,1,2022.0,87456.9,Medium,
+Chilli,2,2022.0,81139.12,Medium,
+Chilli,3,2022.0,76637.66,Medium,
+Chilli,4,2022.0,77220.22,Medium,
+Chilli,5,2022.0,76059.62,Medium,
+Chilli,6,2022.0,83247.37,Medium,
+Chilli,7,2022.0,74510.13,Medium,
+Chilli,8,2022.0,82554.71,Medium,
+Chilli,9,2022.0,84566.98,Medium,
+Chilli,10,2022.0,74087.56,Medium,
+Chilli,11,2022.0,76968.23,Medium,
+Chilli,12,2022.0,80595.6,Medium,
+Chilli,1,2023.0,80368.5,Medium,
+Chilli,2,2023.0,82578.43,Medium,
+Chilli,3,2023.0,79956.51,Medium,
+Chilli,4,2023.0,85397.39,Medium,
+Chilli,5,2023.0,87448.39,Medium,
+Chilli,6,2023.0,80640.86,Medium,
+Chilli,7,2023.0,82874.02,Medium,
+Chilli,8,2023.0,86162.79,Medium,
+Chilli,9,2023.0,75947.16,Medium,
+Chilli,10,2023.0,82112.69,Medium,
+Chilli,11,2023.0,73133.6,Medium,
+Chilli,12,2023.0,72158.62,Medium,
+Chilli,1,2024.0,84765.14,Medium,
+Chilli,2,2024.0,77827.94,Medium,
+Chilli,3,2024.0,72012.44,Medium,
+Chilli,4,2024.0,82476.87,Medium,
+Chilli,5,2024.0,86703.67,Medium,
+Chilli,6,2024.0,74243.75,Medium,
+Chilli,7,2024.0,82750.24,Medium,
+Chilli,8,2024.0,84319.11,Medium,
+Chilli,9,2024.0,72809.92,Medium,
+Chilli,10,2024.0,81960.11,Medium,
+Chilli,11,2024.0,76753.33,Medium,
+Chilli,12,2024.0,79554.38,Medium,
+Chilli,1,2025.0,81585.39,Medium,
+Chilli,2,2025.0,81876.92,Medium,
+Chilli,3,2025.0,76858.62,Medium,
+Chilli,4,2025.0,74659.47,Medium,
+Chilli,5,2025.0,87131.16,Medium,
+Chilli,6,2025.0,78079.19,Medium,
+Chilli,7,2025.0,73764.78,Medium,
+Chilli,8,2025.0,83099.14,Medium,
+Chilli,9,2025.0,82081.32,Medium,
+Chilli,10,2025.0,74592.27,Medium,
+Chilli,11,2025.0,76990.26,Medium,
+Chilli,12,2025.0,78301.96,Medium,
+Chilli,1,2026.0,79506.24,Medium,
+Chilli,2,2026.0,73462.19,Medium,
+Chilli,3,2026.0,79039.23,Medium,
+Chilli,4,2026.0,72735.06,Medium,
+Chilli,5,2026.0,82318.7,Medium,
+Chilli,6,2026.0,87363.36,Medium,
+Chilli,7,2026.0,73939.71,Medium,
+Chilli,8,2026.0,78371.7,Medium,
+Chilli,9,2026.0,72322.73,Medium,
+Chilli,10,2026.0,85373.76,Medium,
+Chilli,11,2026.0,86659.55,Medium,
+Chilli,12,2026.0,87999.3,Medium,
+Cucumber,1,2021.0,19348.87,Medium,
+Cucumber,2,2021.0,19301.38,Medium,
+Cucumber,3,2021.0,19275.07,Medium,
+Cucumber,4,2021.0,19290.18,Medium,
+Cucumber,5,2021.0,19202.08,Medium,
+Cucumber,6,2021.0,18434.73,Medium,
+Cucumber,7,2021.0,21661.97,Medium,
+Cucumber,8,2021.0,21119.43,Medium,
+Cucumber,9,2021.0,19256.87,Medium,
+Cucumber,10,2021.0,18681.34,Medium,
+Cucumber,11,2021.0,19506.13,Medium,
+Cucumber,12,2021.0,18685.99,Medium,
+Cucumber,1,2022.0,20831.73,Medium,
+Cucumber,2,2022.0,18739.32,Medium,
+Cucumber,3,2022.0,21053.9,Medium,
+Cucumber,4,2022.0,20759.15,Medium,
+Cucumber,5,2022.0,19040.96,Medium,
+Cucumber,6,2022.0,18203.86,Medium,
+Cucumber,7,2022.0,19174.77,Medium,
+Cucumber,8,2022.0,19133.25,Medium,
+Cucumber,9,2022.0,18240.96,Medium,
+Cucumber,10,2022.0,18695.65,Medium,
+Cucumber,11,2022.0,21057.17,Medium,
+Cucumber,12,2022.0,18335.41,Medium,
+Cucumber,1,2023.0,19042.92,Medium,
+Cucumber,2,2023.0,20681.71,Medium,
+Cucumber,3,2023.0,19696.57,Medium,
+Cucumber,4,2023.0,20579.12,Medium,
+Cucumber,5,2023.0,20827.09,Medium,
+Cucumber,6,2023.0,19099.64,Medium,
+Cucumber,7,2023.0,18977.05,Medium,
+Cucumber,8,2023.0,20906.39,Medium,
+Cucumber,9,2023.0,21176.3,Medium,
+Cucumber,10,2023.0,21182.63,Medium,
+Cucumber,11,2023.0,19220.47,Medium,
+Cucumber,12,2023.0,20268.5,Medium,
+Cucumber,1,2024.0,18455.46,Medium,
+Cucumber,2,2024.0,19140.28,Medium,
+Cucumber,3,2024.0,19972.86,Medium,
+Cucumber,4,2024.0,18543.29,Medium,
+Cucumber,5,2024.0,18519.47,Medium,
+Cucumber,6,2024.0,19696.36,Medium,
+Cucumber,7,2024.0,18469.73,Medium,
+Cucumber,8,2024.0,19119.57,Medium,
+Cucumber,9,2024.0,21428.98,Medium,
+Cucumber,10,2024.0,19888.11,Medium,
+Cucumber,11,2024.0,19497.19,Medium,
+Cucumber,12,2024.0,20283.37,Medium,
+Cucumber,1,2025.0,21827.3,Medium,
+Cucumber,2,2025.0,19662.19,Medium,
+Cucumber,3,2025.0,21193.76,Medium,
+Cucumber,4,2025.0,21345.47,Medium,
+Cucumber,5,2025.0,21412.27,Medium,
+Cucumber,6,2025.0,20029.03,Medium,
+Cucumber,7,2025.0,18119.82,Medium,
+Cucumber,8,2025.0,20521.04,Medium,
+Cucumber,9,2025.0,18898.74,Medium,
+Cucumber,10,2025.0,18229.2,Medium,
+Cucumber,11,2025.0,19061.14,Medium,
+Cucumber,12,2025.0,18746.57,Medium,
+Cucumber,1,2026.0,18658.11,Medium,
+Cucumber,2,2026.0,21869.59,Medium,
+Cucumber,3,2026.0,20884.01,Medium,
+Cucumber,4,2026.0,19200.98,Medium,
+Cucumber,5,2026.0,21680.49,Medium,
+Cucumber,6,2026.0,20412.11,Medium,
+Cucumber,7,2026.0,20553.27,Medium,
+Cucumber,8,2026.0,21935.45,Medium,
+Cucumber,9,2026.0,18018.97,Medium,
+Cucumber,10,2026.0,19824.15,Medium,
+Cucumber,11,2026.0,20194.75,Medium,
+Cucumber,12,2026.0,20557.22,Medium,
+Cashew,1,,599.0,High,Kerala
+Cashew,2,,497.0,High,Kerala
+Cashew,3,,546.0,High,Kerala
+Cashew,4,,628.0,High,Kerala
+Cashew,5,,498.0,High,Kerala
+Cashew,6,,621.0,High,Kerala
+Cashew,7,,623.0,High,Kerala
+Cashew,8,,602.0,High,Kerala
+Cashew,9,,595.0,High,Kerala
+Cashew,10,,555.0,High,Kerala
+Cashew,11,,644.0,High,Kerala
+Cashew,12,,522.0,High,Kerala
+Sugarcane,1,,559.0,High,Kerala
+Sugarcane,2,,510.0,High,Kerala
+Sugarcane,3,,497.0,High,Kerala
+Sugarcane,4,,583.0,High,Kerala
+Sugarcane,5,,560.0,High,Kerala
+Sugarcane,6,,507.0,High,Kerala
+Sugarcane,7,,497.0,High,Kerala
+Sugarcane,8,,562.0,High,Kerala
+Sugarcane,9,,580.0,High,Kerala
+Sugarcane,10,,539.0,High,Kerala
+Sugarcane,11,,546.0,High,Kerala
+Sugarcane,12,,498.0,High,Kerala
+Pepper,1,,3057.0,High,Kerala
+Pepper,2,,3068.0,High,Kerala
+Pepper,3,,3044.0,High,Kerala
+Pepper,4,,3025.0,High,Kerala
+Pepper,5,,3132.0,High,Kerala
+Pepper,6,,3128.0,High,Kerala
+Pepper,7,,2986.0,High,Kerala
+Pepper,8,,2993.0,High,Kerala
+Pepper,9,,3097.0,High,Kerala
+Pepper,10,,3111.0,High,Kerala
+Pepper,11,,3003.0,High,Kerala
+Pepper,12,,3015.0,High,Kerala

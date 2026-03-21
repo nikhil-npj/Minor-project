@@ -43,6 +43,13 @@ class FarmDataInputForm(forms.Form):
         widget=forms.Select(attrs={'class': 'form-select'})
     )
     
+    soil_type = forms.ChoiceField(
+        choices=[(s, s) for s in ['Laterite', 'Sandy', 'Clayey', 'Loamy', 'Alluvial', 'Red', 'Forest']],
+        initial='Laterite',
+        label='Soil Type',
+        widget=forms.Select(attrs={'class': 'form-select'})
+    )
+    
     # Farm Size Planner (Optional)
     land_area_value = forms.DecimalField(
         required=False, 

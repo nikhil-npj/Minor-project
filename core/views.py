@@ -131,28 +131,43 @@ def result(request):
             p = data['phosphorus']
             k = data['potassium']
             ph = data['ph']
+            soil_type = data['soil_type']
             user_crop = data['crop_name'].strip().title() if data['crop_name'] else None
             location = data['location']
 
             # 1. Get current/baseline climate (district profile as fallback)
             climate_base = get_district_climate(location)
 
-            # 2. Try to get last year's same-period data from Open-Meteo archive
-            hist = get_historical_climate(location)
+            # 2. Fetch Live Real-Time Open-Meteo Forecast Data
+            live_forecast = get_weather_forecast(location)
 
-            # 3. Blend: average current baseline + historical for more accurate ML input
-            if hist:
-                temp     = round((climate_base['temp']     + hist['temp'])     / 2, 1)
-                humidity = round((climate_base['humidity'] + hist['humidity']) / 2, 1)
-                rain     = round((climate_base['rainfall'] + hist['rainfall']) / 2, 1)
+            if live_forecast and live_forecast.get('today'):
+                today = live_forecast['today']
+                temp = round(today['temp_avg'], 1)
+                humidity = round(today['humidity'], 1)
+                
+                # ML model expects Monthly Rainfall metric (~150-350mm). 
+                # We project the 9-day live forecast precipitation into a monthly equivalent.
+                nine_day_rain = sum(d.get('precip', 0) for d in live_forecast.get('days', []))
+                projected_monthly_rain = round(nine_day_rain * 3.33, 1)
+                
+                # Blend dynamically with historical baseline to prevent severe drought/flood outlier shocks
+                rain = round((climate_base['rainfall'] + projected_monthly_rain) / 2, 1)
             else:
-                temp     = climate_base['temp']
-                humidity = climate_base['humidity']
-                rain     = climate_base['rainfall']
+                # Fallback to historical averages if API is momentarily disconnected
+                hist = get_historical_climate(location)
+                if hist:
+                    temp = round((climate_base['temp'] + hist['temp']) / 2, 1)
+                    humidity = round((climate_base['humidity'] + hist['humidity']) / 2, 1)
+                    rain = round((climate_base['rainfall'] + hist['rainfall']) / 2, 1)
+                else:
+                    temp = climate_base['temp']
+                    humidity = climate_base['humidity']
+                    rain = climate_base['rainfall']
 
             current_weather = {'temp': temp, 'humidity': humidity, 'rainfall': rain}
 
-            top_crops = predict_top_crops(n, p, k, temp, humidity, ph, rain)
+            top_crops = predict_top_crops(n, p, k, temp, humidity, ph, rain, soil_type, location)
 
             # Farm Size Calculations
             land_value = form.cleaned_data.get('land_area_value')
