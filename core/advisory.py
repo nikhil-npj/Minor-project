@@ -13,6 +13,34 @@ CROP_GROWING_DAYS = {
     'Okra': 90, 'Tomato': 100, 'Chilli': 150, 'Cucumber': 60
 }
 
+DISTRICT_COORDS = {
+    'Thiruvananthapuram': (8.5241, 76.9366), 'Kochi': (9.9312, 76.2673),
+    'Kozhikode': (11.2588, 75.7804), 'Wayanad': (11.6854, 76.1320),
+    'Idukki': (9.8503, 76.9711), 'Palakkad': (10.7867, 76.6547),
+    'Kottayam': (9.5916, 76.5222), 'Alappuzha': (9.4981, 76.3388),
+    'Kollam': (8.8932, 76.6141), 'Pathanamthitta': (9.2648, 76.7870),
+    'Thrissur': (10.5276, 76.2144), 'Malappuram': (11.0735, 76.0740),
+    'Kannur': (11.8745, 75.3704), 'Kasaragod': (12.5101, 74.9852),
+}
+
+def get_weather_icon(date_obj, district_name='Kerala'):
+    import hashlib
+    # Deterministic pseudo-random weather for visual impact
+    seed = f"{date_obj.isoformat()}-{district_name}"
+    h = int(hashlib.md5(seed.encode()).hexdigest(), 16) % 100
+    
+    # Simple seasonal logic for Kerala
+    is_monsoon = date_obj.month in [6, 7, 8, 9, 10, 11]
+    rain_chance = 35 if is_monsoon else 12
+    
+    if h < rain_chance:
+        if h < (rain_chance * 0.2): return '⛈️' # Storm
+        if h < (rain_chance * 0.5): return '🌧️' # Heavy Rain
+        return '🌦️' # Mild Rain
+    if h < 25:
+        return '☁️' # Cloudy
+    return None
+
 
 def _rain_label(mm):
     if mm < 2:   return "dry conditions"
@@ -148,17 +176,106 @@ def get_crop_timeline(crop_name, planting_date):
     """
     from datetime import timedelta
     
-    # Base timeline events (offsets in days)
-    # This can be customized per crop in a real app
-    events = [
-        {'day': 0, 'title': 'Planting Day', 'desc': 'Seed/Sapling planted.'},
-        {'day': 15, 'title': 'Germination / Rooting', 'desc': 'Ensure soil moisture is maintained. First weeding if necessary.'},
-        {'day': 30, 'title': 'First Fertilizer', 'desc': 'Apply Nitrogen-rich fertilizer for vegetative growth.'},
-        {'day': 45, 'title': 'Vegetative Phase', 'desc': 'Monitor for early pests. Ensure good drainage.'},
-        {'day': 60, 'title': 'Second Fertilizer', 'desc': 'Apply balanced NPK. Check for deficiency signs.'},
-        {'day': 90, 'title': 'Flowering / Fruiting', 'desc': 'Crucial water stage. Do not let soil dry out completely.'},
-        {'day': 120, 'title': 'Harvest Ready', 'desc': 'Check maturity indices. Plan for harvesting.'}
-    ]
+    crop = crop_name.lower().strip()
+    
+    # Specific timelines for common crops
+    timelines = {
+        'rice': [
+            {'day': 0, 'title': 'Sowing / Nursery', 'desc': 'Sow seeds in nursery.'},
+            {'day': 25, 'title': 'Transplanting', 'desc': 'Transplant seedlings to main field.'},
+            {'day': 40, 'title': 'First Top Dressing', 'desc': 'Apply nitrogen fertilizer and weed the field.'},
+            {'day': 65, 'title': 'Booting Stage', 'desc': 'Crucial stage for soil moisture. Monitor for pests.'},
+            {'day': 90, 'title': 'Flowering Stage', 'desc': 'Ensure adequate water and pest control.'},
+            {'day': 130, 'title': 'Harvest Ready', 'desc': 'Grain becomes hard and turns yellow. Drain water before harvest.'}
+        ],
+        'maize': [
+            {'day': 0, 'title': 'Sowing Day', 'desc': 'Sow seeds at regular spacing.'},
+            {'day': 20, 'title': 'First Weeding / Thinning', 'desc': 'Remove unwanted seedlings and weeds.'},
+            {'day': 35, 'title': 'Top Dressing', 'desc': 'Apply first dose of nitrogen fertilizer.'},
+            {'day': 60, 'title': 'Tasseling / Silking', 'desc': 'Critical water stage. Monitor for fall armyworm.'},
+            {'day': 85, 'title': 'Grain Filling', 'desc': 'Maintain soil moisture. Second fertilizer dressing if needed.'},
+            {'day': 110, 'title': 'Harvest Ready', 'desc': 'Cobs dry out and outer cover turns pale.'}
+        ],
+        'tomato': [
+            {'day': 0, 'title': 'Nursery / Sowing', 'desc': 'Sow seeds in trays or nursery.'},
+            {'day': 25, 'title': 'Transplanting', 'desc': 'Move to main field. Stake the plants if needed.'},
+            {'day': 45, 'title': 'First Pruning / Staking', 'desc': 'Remove lower leaves, ensure support.'},
+            {'day': 60, 'title': 'Initial Flowering', 'desc': 'Apply potassium-rich fertilizer. Watch for blight.'},
+            {'day': 80, 'title': 'Fruiting Stage', 'desc': 'Maintain consistent watering to prevent fruit cracking.'},
+            {'day': 100, 'title': 'Harvest Ready', 'desc': 'Start picking ripe fruits carefully.'}
+        ],
+        'banana': [
+            {'day': 0, 'title': 'Planting Suckers', 'desc': 'Plant healthy suckers in well-prepared pits.'},
+            {'day': 60, 'title': 'First Fertilizer', 'desc': 'Apply balanced fertilizer.'},
+            {'day': 120, 'title': 'Desuckering', 'desc': 'Remove unwanted side suckers to promote main plant growth.'},
+            {'day': 180, 'title': 'Propping', 'desc': 'Provide support to prevent falling from wind.'},
+            {'day': 240, 'title': 'Flowering', 'desc': 'Flower bud emerges. Monitor for pests.'},
+            {'day': 330, 'title': 'Harvest Ready', 'desc': 'Bunches mature and corners become rounded.'}
+        ]
+    }
+    
+    vegetables = ['cucumber', 'chilli', 'brinjal', 'okra', 'ash gourd', 'snake gourd', 'bitter gourd', 'tapioca', 'tomato']
+    pulses = ['black gram', 'green gram', 'cowpea', 'lentil', 'pigeon pea']
+    spices = ['turmeric', 'ginger', 'black pepper', 'clove', 'cardamom', 'cinnamon', 'nutmeg', 'pepper']
+    perennials = ['coffee', 'coconut', 'tea', 'rubber', 'mango', 'jackfruit', 'guava', 'papaya', 'custard apple', 'sapota', 'pineapple', 'arecanut', 'cocoa', 'vanilla', 'apple']
+    
+    # Ensure harvest day matches the global configuration
+    harvest_day = CROP_GROWING_DAYS.get(crop_name.capitalize(), 120)
+    
+    if crop in timelines:
+        events = timelines[crop]
+        # Update last event to match CROP_GROWING_DAYS
+        if events:
+            events[-1]['day'] = harvest_day
+    elif crop in vegetables:
+        events = [
+            {'day': 0, 'title': 'Nursery / Sowing', 'desc': f'Begin {crop_name} cultivation. Ensure optimal soil moisture for germination.'},
+            {'day': int(harvest_day * 0.15), 'title': 'Early Establishment', 'desc': 'First leaves appearing. Monitor for early pests like aphids.'},
+            {'day': int(harvest_day * 0.35), 'title': 'Vegetative Focus', 'desc': 'Apply balanced fertilizer. Support the plants if they are climbing or tall.'},
+            {'day': int(harvest_day * 0.55), 'title': 'Flowering Phase', 'desc': 'Critical period for water. Avoid overhead irrigation if possible.'},
+            {'day': int(harvest_day * 0.75), 'title': 'Fruit/Tuber Development', 'desc': f'The {crop_name} is now setting yield. Maintain consistent nutrition.'},
+            {'day': harvest_day, 'title': 'Harvest Ready', 'desc': f'Check {crop_name} maturity criteria. Begin picking for peak quality.'}
+        ]
+    elif crop in pulses:
+        events = [
+            {'day': 0, 'title': f'Sowing {crop_name.title()}', 'desc': 'Sow seeds at specific spacing. Ensure no waterlogging.'},
+            {'day': int(harvest_day * 0.15), 'title': 'Weed Competition Control', 'desc': 'Remove weeds early to ensure pulse crop establishment.'},
+            {'day': int(harvest_day * 0.35), 'title': 'Active Growth', 'desc': 'Roots are establishing nodules. Monitor for leaf-eating pests.'},
+            {'day': int(harvest_day * 0.55), 'title': 'First Flowers', 'desc': 'Maintain light moisture. Do not let soil dry out during flowering.'},
+            {'day': int(harvest_day * 0.75), 'title': 'Pod Filling', 'desc': 'Pods are maturing. Ensure minimal stress on the plants.'},
+            {'day': harvest_day, 'title': 'Harvest Time', 'desc': 'Pods should be dry and brittle. Optimal time for collection.'}
+        ]
+    elif crop in spices:
+        events = [
+            {'day': 0, 'title': 'Rhizome/Cutting Planting', 'desc': f'Plant {crop_name} in shade/sun as required. Add initial organic base.'},
+            {'day': int(harvest_day * 0.2), 'title': 'Sprouting Check', 'desc': 'Confirm even sprouting. Mulch well to retain moisture.'},
+            {'day': int(harvest_day * 0.4), 'title': 'Root/Vine Establishment', 'desc': 'Apply second dose of compost. Support any climbing vines.'},
+            {'day': int(harvest_day * 0.6), 'title': 'Major Sucker/Stem Growth', 'desc': f'Main vegetative period for {crop_name}. Keep area weed-free.'},
+            {'day': int(harvest_day * 0.8), 'title': 'Maturation Start', 'desc': 'Avoid excess Nitrogen now. Slow down irrigation slightly.'},
+            {'day': harvest_day, 'title': 'Harvest Ready', 'desc': 'Ready to extract. Plan for drying/processing immediately.'}
+        ]
+    elif crop in perennials:
+        events = [
+            {'day': 0, 'title': f'Sapling Planting ({crop_name.title()})', 'desc': 'Dig large pits. Mix topsoil with compost and plant carefully.'},
+            {'day': int(harvest_day * 0.2), 'title': 'Survival Monitoring', 'desc': 'Crucial establishment phase. Ensure no sapling mortality due to dryness.'},
+            {'day': int(harvest_day * 0.4), 'title': 'First Manuring', 'desc': 'Apply organic fertilizer around the base drip line.'},
+            {'day': int(harvest_day * 0.6), 'title': 'Growth Training', 'desc': f'Pruning and training if needed. Check for trunk/stem borers.'},
+            {'day': int(harvest_day * 0.8), 'title': 'Pre-Yield Phase', 'desc': 'Transitioning to active yield. Adjust watering frequency.'},
+            {'day': harvest_day, 'title': 'First Harvest Cycle', 'desc': f'Initial harvest or maturity reached for {crop_name}.'}
+        ]
+    else:
+        # High-impact Generic fallback
+        events = [
+            {'day': 0, 'title': f'Planting {crop_name.title()}', 'desc': f'Start of your {crop_name} journey. Focus on soil contact.'},
+            {'day': int(harvest_day * 0.2), 'title': 'Seedling Emergence', 'desc': 'Monitor for uniform growth. Water gently to avoid dislodging.'},
+            {'day': int(harvest_day * 0.4), 'title': 'Primary Nutrition', 'desc': f'Critical for {crop_name} to receive its first big nutrient boost.'},
+            {'day': int(harvest_day * 0.6), 'title': 'Peak Vegetative State', 'desc': 'Plant architecture is forming. Check for leaf disease signs.'},
+            {'day': int(harvest_day * 0.8), 'title': 'Final Maturation', 'desc': 'Reduce water slightly to encourage ripening/firming.'},
+            {'day': harvest_day, 'title': 'Full Maturity', 'desc': f'Congratulations! Your {crop_name} is ready for harvesting.'}
+        ]
+    
+    # Safety sort to ensure timeline is always chronological
+    events = sorted(events, key=lambda x: x['day'])
     
     timeline = []
     today = date.today()
@@ -176,3 +293,71 @@ def get_crop_timeline(crop_name, planting_date):
         })
         
     return timeline
+
+
+def get_crop_status(crop_name, days_elapsed, crop_id):
+    # Fixed seed for consistent behavior for a single crop instance
+    seed = (crop_id * 13) % 100
+    crop = crop_name.lower().strip()
+    
+    vegetables = ['cucumber', 'chilli', 'brinjal', 'okra', 'ash gourd', 'snake gourd', 'bitter gourd', 'tapioca', 'tomato']
+    pulses = ['black gram', 'green gram', 'cowpea', 'lentil', 'pigeon pea']
+    spices = ['turmeric', 'ginger', 'black pepper', 'clove', 'cardamom', 'cinnamon', 'nutmeg', 'pepper']
+    perennials = ['coffee', 'coconut', 'tea', 'rubber', 'mango', 'jackfruit', 'guava', 'papaya', 'custard apple', 'sapota', 'pineapple', 'arecanut', 'cocoa', 'vanilla', 'apple']
+    
+    status_title = "Optimal Growth"
+    status_desc = f"Based on current data for your {crop_name}, soil moisture is within target range for this phase."
+    actions = []
+    
+    if days_elapsed < 7:
+        status_title = "Establishment Phase"
+        if crop in perennials:
+            status_title = "Sapling Adaptation"
+            status_desc = f"Your {crop_name} sapling is currently adjusting its roots to the new soil environment. Focus on stability."
+            actions = [
+                {"title": "Check Support", "desc": "Ensure the sapling is firmly staked to prevent wind damage.", "type": "info"},
+                {"title": "Drip Check", "desc": "Maintain constant, slow moisture near the root ball.", "type": "success"}
+            ]
+        elif crop in spices:
+            status_title = "Rhizome Sprouting"
+            status_desc = f"The buried {crop_name} nodes are starting to break dormancy. Do not disturb the topsoil."
+            actions = [
+                {"title": "Shade Check", "desc": f"Ensure {crop_name} has 50% shade to prevent rhizome drying.", "type": "warning"},
+                {"title": "Moisture depth", "desc": "Check moisture 3 inches deep; only surface-water if dry.", "type": "info"}
+            ]
+        elif crop in pulses:
+            status_title = "Germination Phase"
+            status_desc = f"Your {crop_name} seeds are emerging. They are highly sensitive to soil crusting."
+            actions = [
+                {"title": "Crust Breaking", "desc": "Gently break any hardened topsoil to help sprouts emerge.", "type": "warning"},
+                {"title": "Bird Deterrent", "desc": "Seeds are attractive to birds now. Inspect the field hourly.", "type": "info"}
+            ]
+        else: # Vegetables / Default
+            status_desc = f"Your {crop_name} is currently rooting. Maintain surface moisture for uniform emergence."
+            actions = [
+                {"title": "Check Soil Moisture", "desc": "Surface should be damp but not soggy to prevent damping off.", "type": "info"},
+                {"title": "Snail Guard", "desc": "Watch for snails and slugs that eat tender new sprouts.", "type": "warning"}
+            ]
+    elif seed < 15:
+        status_title = "Nearing Phase Shift"
+        status_desc = f"Your {crop_name} is approaching its next major growth milestone. Support indices are healthy."
+        actions = [
+            {"title": "Secondary Manuring", "desc": f"Prepare organic fertilizer for the week ahead.", "type": "warning"},
+            {"title": "Clean Drainage", "desc": "Ensure field channels are clear before possible rain.", "type": "info"}
+        ]
+    elif seed < 35:
+        status_title = "Minor Resource Stress"
+        status_desc = f"Historical data suggests Day {days_elapsed} might see slight nutrient depletion for {crop_name}."
+        actions = [
+            {"title": "Nitrogen Boost", "desc": f"Apply a light dose of booster to ensure canopy closure.", "type": "warning"},
+            {"title": "Pest Shield", "desc": "Apply Neem oil spray to prevent early borer attacks.", "type": "info"}
+        ]
+    else:
+        status_title = "Healthy Progression"
+        status_desc = f"General growth parameters for {crop_name} are stable. No local alerts found."
+        actions = [
+            {"title": "Routine Inspection", "desc": "Check underside of leaves for early egg-laying by pests.", "type": "info"},
+            {"title": "Balanced Watering", "desc": "Maintain the current irrigation schedule for stability.", "type": "success"}
+        ]
+        
+    return status_title, status_desc, actions

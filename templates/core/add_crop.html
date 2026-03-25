@@ -16,10 +16,11 @@
             <div class="card-body p-4">
                 <form method="post">
                     {% csrf_token %}
-                    <div class="mb-4">
+                    <div class="mb-4 autocomplete-container" style="position: relative;">
                         <label class="form-label">Crop Identity</label>
-                        <input type="text" name="crop_name" class="form-control" placeholder="e.g. Rice, Malabar Banana"
-                            required>
+                        <input type="text" name="crop_name" id="crop_name" class="form-control" 
+                            placeholder="e.g. Rice, Malabar Banana" autocomplete="off" required>
+                        <div id="autocomplete-list" class="autocomplete-items"></div>
                     </div>
 
                     <div class="mb-4">
@@ -57,4 +58,45 @@
         </div>
     </div>
 </div>
-{% endblock %}
+
+<script>
+    // Autocomplete Logic
+    const crops = [
+        {% for crop in crops %}
+        "{{ crop|escapejs }}",
+        {% endfor %}
+    ];
+    const input = document.getElementById('crop_name');
+    const list = document.getElementById('autocomplete-list');
+
+    function updateList() {
+        const val = input.value;
+        list.innerHTML = '';
+        if (!val) return false;
+
+        const filtered = crops.filter(crop =>
+            crop.toLowerCase().startsWith(val.toLowerCase())
+        );
+
+        filtered.forEach(crop => {
+            const div = document.createElement('div');
+            // Bold the matching part
+            div.innerHTML = `<strong>${crop.substr(0, val.length)}</strong>${crop.substr(val.length)}`;
+            div.addEventListener('click', function () {
+                input.value = crop;
+                list.innerHTML = '';
+            });
+            list.appendChild(div);
+        });
+    }
+
+    input.addEventListener('input', updateList);
+    input.addEventListener('focus', updateList);
+
+    document.addEventListener('click', function (e) {
+        if (e.target !== input) {
+            list.innerHTML = '';
+        }
+    });
+</script>
+{% endblock %}

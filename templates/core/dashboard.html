@@ -166,7 +166,13 @@
             <span style="font-size: 1.5rem;">💡</span>
             <p class="advisory-text"><strong>Intelligence Advisory:</strong> {{ item.advice }}</p>
         </div>
-        <div class="mt-4 text-end">
+        <div class="mt-4 text-end d-flex justify-content-end gap-2">
+            <form action="{% url 'delete_crop' item.obj.id %}" method="post"
+                onsubmit="return confirm('Stop tracking this {{ item.obj.crop_name }}? This action cannot be undone.');">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-sm btn-outline-danger px-4 fw-700"
+                    style="opacity: 0.8; border-radius: 8px;">Delete</button>
+            </form>
             <a href="{% url 'crop_detail' item.obj.id %}" class="btn btn-sm btn-light px-4 fw-700">Digital Timeline
                 →</a>
         </div>

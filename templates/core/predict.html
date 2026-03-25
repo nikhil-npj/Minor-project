@@ -1,6 +1,9 @@
 {% extends 'core/base.html' %}
 
 {% block extra_head %}
+<!-- PDF.js library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';</script>
 <style>
     .input-group-text {
         background-color: #0b0f19;
@@ -68,6 +71,37 @@
                 </ul>
             </div>
             {% endif %}
+
+            <!-- PDF Smart Upload (Alternative Entry) -->
+            <div class="card mb-5 border-0 shadow-lg"
+                style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(16, 185, 129, 0.05)); border: 1px dashed rgba(16, 185, 129, 0.4) !important;">
+                <div class="card-body p-4 text-center">
+                    <div class="mb-3">
+                        <span class="fs-2">📄</span>
+                    </div>
+                    <h5 class="fw-800 text-white mb-1">Official Report Auto-Fill</h5>
+                    <p class="small mb-4 px-lg-5" style="color: rgba(255, 255, 255, 0.7); font-weight: 500;">
+                        Upload your PDF soil test report and our Intelligence Engine will extract the chemical profile for you.</p>
+
+                    <div class="d-flex justify-content-center align-items-center flex-column">
+                        <label class="btn-nav-primary px-4 py-2"
+                            style="cursor: pointer; border-radius: 8px; margin-left:0; background: rgba(16, 185, 129, 0.1); border: 1px solid var(--primary); color: var(--primary);">
+                            <input type="file" id="reportUpload" accept=".pdf" style="display: none;">
+                            <span id="uploadLabel">Select PDF Report</span>
+                        </label>
+
+                        <div id="extractionProgress" class="mt-4 w-75" style="display: none;">
+                            <div class="progress mb-2"
+                                style="height: 6px; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                                <div id="extractBar" class="progress-bar"
+                                    style="width: 0%; background: var(--primary); transition: width 0.3s ease;"></div>
+                            </div>
+                            <div id="extractMessage" class="small text-primary fw-900" style="letter-spacing: 0.05em;">
+                                INITIALIZING EXTRACTION ENGINE...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
             <!-- Section 1: Chemical Composition -->
             <div class="card mb-4">
@@ -210,6 +244,147 @@
     document.addEventListener('click', function (e) {
         if (e.target !== input) {
             list.innerHTML = '';
+        }
+    });
+
+    // Real PDF Extraction Engine (PDF.js)
+    const reportUpload = document.getElementById('reportUpload');
+    const extractionProgress = document.getElementById('extractionProgress');
+    const extractBar = document.getElementById('extractBar');
+    const extractMessage = document.getElementById('extractMessage');
+
+    reportUpload.addEventListener('change', async function (e) {
+        if (this.files && this.files[0]) {
+            const file = this.files[0];
+            extractionProgress.style.display = 'block';
+            extractBar.style.width = '10%';
+            extractBar.style.background = 'var(--primary)';
+            extractMessage.innerText = "INITIALIZING SCANNER...";
+
+            try {
+                const arrayBuffer = await file.arrayBuffer();
+                const loadingTask = pdfjsLib.getDocument({ data: arrayBuffer });
+                const pdf = await loadingTask.promise;
+
+                let fullText = "";
+                extractMessage.innerText = `READING ${pdf.numPages} PAGE(S)...`;
+
+                for (let i = 1; i <= pdf.numPages; i++) {
+                    const page = await pdf.getPage(i);
+                    const content = await page.getTextContent();
+                    fullText += content.items.map(item => item.str).join(" ");
+                    extractBar.style.width = (10 + (i / pdf.numPages) * 40) + '%';
+                }
+
+                extractMessage.innerText = "ANALYZING CHEMICAL DATA...";
+                // Normalize text: replace newlines/tabs with space, remove extra spaces
+                const text = fullText.replace(/\s+/g, ' ').trim().toUpperCase();
+                console.log("PDF Scanned Content:", text);
+
+                // Extraction utility (finds numbers near keywords)
+                function findValue(keywords) {
+                    for (const kw of keywords) {
+                        // More flexible regex: [keyword] [optional separator] [number]
+                        const regex = new RegExp("\\b" + kw + "\\b" + "[\\s:]*(\\d+(\\.\\d+)?)", "i");
+                        const match = text.match(regex);
+                        if (match) return match[1];
+                    }
+                    return null;
+                }
+
+                // Type extraction utility (looks for soil type names)
+                function findType(keywords) {
+                    const types = ["LATERITE", "BLACK", "SANDY", "ALLUVIAL", "CLAY", "RED", "PEATY", "LOAM"];
+                    for (const kw of keywords) {
+                        const regex = new RegExp("\\b" + kw + "\\b" + "[\\s:]*([A-Za-z]+)", "i");
+                        const match = text.match(regex);
+                        if (match && types.includes(match[1].toUpperCase())) return match[1];
+                    }
+                    // Direct direct word scan
+                    for(const type of types) {
+                        if (new RegExp("\\b" + type + "\\b", "i").test(text)) return type;
+                    }
+                    return null;
+                }
+
+                const data = {
+                    nitrogen: findValue(["NITROGEN", " N ", "TOTAL N"]),
+                    phosphorus: findValue(["PHOSPHORUS", " P ", "AVAILABLE P"]),
+                    potassium: findValue(["POTASSIUM", " K ", "EXTRACTABLE K"]),
+                    ph: findValue(["PH LEVEL", "SOIL PH", " PH "]),
+                    soil_type: findType(["SOIL TYPE", "SOIL CATEGORY", "CLASSIFICATION", "CATEGORY"])
+                };
+
+                extractBar.style.width = '100%';
+                extractMessage.innerText = "SCAN COMPLETE!";
+
+                setTimeout(() => {
+                    extractionProgress.style.display = 'none';
+                    
+                    let foundCount = 0;
+                    let missingFields = [];
+                    
+                    const fieldMap = {
+                        nitrogen: "Nitrogen",
+                        phosphorus: "Phosphorus",
+                        potassium: "Potassium",
+                        ph: "Soil pH",
+                        soil_type: "Soil Type"
+                    };
+
+                    Object.keys(data).forEach(key => {
+                        const val = data[key];
+                        if (key === 'soil_type' && val) {
+                            const selectElement = document.querySelector('select[name="soil_type"]');
+                            // Find match regardless of case
+                            for (let i = 0; i < selectElement.options.length; i++) {
+                                if (selectElement.options[i].text.toUpperCase().includes(val.toUpperCase())) {
+                                    selectElement.selectedIndex = i;
+                                    selectElement.style.borderColor = 'var(--primary)';
+                                    selectElement.style.boxShadow = '0 0 15px rgba(16, 185, 129, 0.3)';
+                                    foundCount++;
+                                    setTimeout(() => { selectElement.style.borderColor = ''; selectElement.style.boxShadow = ''; }, 4000);
+                                    break;
+                                }
+                            }
+                        } else if (val) {
+                            const inputField = document.querySelector(`input[name="${key}"]`);
+                            if (inputField) {
+                                inputField.value = val;
+                                foundCount++;
+                                inputField.style.borderColor = 'var(--primary)';
+                                inputField.style.boxShadow = '0 0 15px rgba(16, 185, 129, 0.3)';
+                                setTimeout(() => { inputField.style.borderColor = ''; inputField.style.boxShadow = ''; }, 4000);
+                            }
+                        } else if (fieldMap[key]) {
+                            missingFields.push(fieldMap[key]);
+                        }
+                    });
+
+                    if (foundCount === 0) {
+                        alert("⚠️ Extraction Failed: This document does not appear to contain valid soil test data. Please enter details manually.");
+                        reportUpload.value = '';
+                    } else if (missingFields.length > 0) {
+                        alert("ℹ️ Partial Scan: Found " + foundCount + "/5 chemical parameters. The following were not detected and must be entered manually: " + missingFields.join(", "));
+                    } else {
+                        // Success Toast in UI
+                        const toast = document.createElement('div');
+                        toast.className = 'alert alert-success border-0 shadow-sm mt-3 py-2 text-center small fw-700';
+                        toast.style.background = 'rgba(16, 185, 129, 0.2)';
+                        toast.style.color = 'var(--primary)';
+                        toast.innerText = "✨ Intelligence Engine successfully extracted all chemical parameters.";
+                        extractionProgress.parentNode.appendChild(toast);
+                        setTimeout(() => toast.remove(), 5000);
+                    }
+                }, 800);
+
+            } catch (err) {
+                console.error("PDF Processing Error:", err);
+                extractMessage.innerText = "SCAN FAILED";
+                extractBar.style.background = "#ef4444";
+                alert("Could not process the PDF. Please ensure it is a valid, text-readable document.");
+                reportUpload.value = '';
+            }
         }
     });
 

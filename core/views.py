@@ -3,7 +3,7 @@ from django.contrib.auth import login, logout, authenticate
 from django.contrib.auth.decorators import login_required
 from .forms import FarmDataInputForm, UserRegisterForm, CropTrackingForm
 from .models import SeedShop, UserCrop, UserProfile
-from core.advisory import get_growth_stage, get_crop_advice, get_weather_alert, get_crop_timeline, CROP_GROWING_DAYS, generate_crop_rationale
+from core.advisory import get_growth_stage, get_crop_advice, get_weather_alert, get_crop_timeline, CROP_GROWING_DAYS, generate_crop_rationale, get_crop_status, get_weather_icon
 from core.ml_utils import (
     predict_top_crops, predict_yield, get_advisory,
     get_seasonal_market_estimate, get_seed_cost, get_seed_details,
@@ -82,7 +82,9 @@ def add_crop(request):
             return redirect('crop_detail', crop_id=crop.id)
     else:
         form = CropTrackingForm()
-    return render(request, 'core/add_crop.html', {'form': form})
+    
+    crops = get_all_crops()
+    return render(request, 'core/add_crop.html', {'form': form, 'crops': crops})
 
 @login_required
 def crop_detail(request, crop_id):
@@ -91,13 +93,68 @@ def crop_detail(request, crop_id):
     
     # Calculate current progress
     days_elapsed = (date.today() - crop.planting_date).days
-    progress_percentage = min(100, (days_elapsed / 120) * 100) # Assuming 120 days cycle
+    total_days = timeline[-1]['days_offset'] if timeline else 120
+    progress_percentage = min(100, (days_elapsed / total_days) * 100) if total_days > 0 else 100
     
+    # Get dynamic status and recommended actions
+    status_title, status_desc, actions = get_crop_status(crop.crop_name, days_elapsed, crop.id)
+    
+    # Get user district for weather context
+    from core.models import UserProfile
+    user_profile = UserProfile.objects.filter(user=crop.user).first()
+    district = user_profile.district if user_profile else 'Kerala'
+    
+    # Calendar logic: Generate all months from planting to harvest
+    import calendar
+    today = date.today()
+    planting_date = crop.planting_date
+    harvest_date = timeline[-1]['date'] if timeline else planting_date + timedelta(days=120)
+    
+    # Start from the first day of the planting month
+    current_date = planting_date.replace(day=1)
+    # End at the last month of harvest
+    end_date = harvest_date.replace(day=1)
+    
+    full_calendar = []
+    milestone_lookup = {ev['date']: ev for ev in timeline}
+    
+    while current_date <= end_date:
+        cal = calendar.Calendar(calendar.SUNDAY)
+        month_days = cal.monthdatescalendar(current_date.year, current_date.month)
+        
+        month_data = {
+            'month_name': current_date.strftime("%B %Y"),
+            'days': []
+        }
+        
+        for week in month_days:
+            for day in week:
+                month_data['days'].append({
+                    'date': day,
+                    'is_today': day == today,
+                    'milestone': milestone_lookup.get(day) if day.month == current_date.month else None,
+                    'is_current_month': day.month == current_date.month,
+                    'weather': get_weather_icon(day, district) if day.month == current_date.month else None
+                })
+        
+        full_calendar.append(month_data)
+        
+        # Advance to next month
+        if current_date.month == 12:
+            current_date = current_date.replace(year=current_date.year + 1, month=1)
+        else:
+            current_date = current_date.replace(month=current_date.month + 1)
+
     return render(request, 'core/crop_detail.html', {
         'crop': crop,
         'timeline': timeline,
         'days_elapsed': days_elapsed,
-        'progress': progress_percentage
+        'progress': progress_percentage,
+        'status_title': status_title,
+        'status_desc': status_desc,
+        'actions': actions,
+        'full_calendar': full_calendar,
+        'today': today
     })
 
 def index(request):
@@ -310,6 +367,7 @@ def result(request):
                     'temp': temp,
                     'humidity': humidity,
                     'rainfall': rain,
+                    'ph': ph,
                 },
                 'forecast': forecast,
             })

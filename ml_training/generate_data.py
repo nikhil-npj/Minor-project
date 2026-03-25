@@ -15,8 +15,12 @@ KERALA_CROPS = [
     'Clove', 'Nutmeg', 'Cinnamon', 'Vanilla', 'Bitter gourd', 'Snake gourd', 'Ash gourd',
     'Brinjal', 'Okra', 'Tomato', 'Chilli', 'Cucumber'
 ]
-
 KERALA_SOIL_TYPES = ['Laterite', 'Sandy', 'Clayey', 'Loamy', 'Alluvial', 'Red']
+KERALA_DISTRICTS = [
+    'Thiruvananthapuram', 'Kollam', 'Pathanamthitta', 'Alappuzha', 'Kottayam', 
+    'Idukki', 'Ernakulam', 'Thrissur', 'Palakkad', 'Malappuram', 
+    'Kozhikode', 'Wayanad', 'Kannur', 'Kasaragod'
+]
 KERALA_CROPS = [
     'Coconut', 'Rubber', 'Black Pepper', 'Cardamom', 'Coffee', 'Tea', 'Cocoa', 'Arecanut',
     'Banana', 'Mango', 'Papaya', 'Pineapple', 'Jackfruit', 'Guava', 'Sapota', 'Custard Apple',
@@ -27,9 +31,15 @@ KERALA_CROPS = [
 
 # 1. Crop Recommendation Dataset
 def generate_crop_recommendation_data(n_samples=5000):
-    from core.weather_utils import KERALA_DISTRICT_CLIMATE
-    
-    districts = list(KERALA_DISTRICT_CLIMATE.keys())
+    import os
+    import sys
+    sys.path.append(os.path.abspath('.'))
+    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "crop_project.settings")
+    import django
+    from django.conf import settings
+    if not settings.configured:
+        django.setup()
+        
     data = []
     
     CROP_SOIL_MAP = {
@@ -70,62 +80,48 @@ def generate_crop_recommendation_data(n_samples=5000):
         'Chilli': ['Loamy', 'Alluvial', 'Red'],
         'Cucumber': ['Loamy', 'Sandy', 'Alluvial']
     }
+
+    # Deterministic generation of "ideal" clusters so they are unique across the 36 crops
+    random.seed(42)
+    crop_ideals = {}
+    for crop in KERALA_CROPS:
+        crop_ideals[crop] = {
+            'N': random.randint(20, 120),
+            'P': random.randint(20, 100),
+            'K': random.randint(20, 120),
+            'temp': random.uniform(20.0, 35.0),
+            'humidity': random.uniform(50.0, 95.0),
+            'ph': random.uniform(5.0, 7.5),
+            'rainfall': random.uniform(50.0, 300.0)
+        }
+    
+    # Hardcode a few known ones for realism
+    crop_ideals['Rice'] = {'N': 90, 'P': 50, 'K': 40, 'temp': 26, 'humidity': 80, 'ph': 6.0, 'rainfall': 200}
+    crop_ideals['Rubber'] = {'N': 60, 'P': 50, 'K': 50, 'temp': 28, 'humidity': 85, 'ph': 5.5, 'rainfall': 250}
+    crop_ideals['Coconut'] = {'N': 50, 'P': 50, 'K': 100, 'temp': 30, 'humidity': 80, 'ph': 6.5, 'rainfall': 150}
     
     for _ in range(n_samples):
-        district = random.choice(districts)
-        climate = KERALA_DISTRICT_CLIMATE[district]
         crop = random.choice(KERALA_CROPS)
-        
-        temp = climate['temp'] + random.uniform(-2, 2)
-        humidity = climate['humidity'] + random.uniform(-5, 5)
-        rainfall = climate['rainfall'] / 12 + random.uniform(-20, 20)
+        ideal = crop_ideals[crop]
         
         # Select realistic soil type for crop, introducing a 10% chance of random noise 
         if random.random() < 0.9:
             soil_type = random.choice(CROP_SOIL_MAP.get(crop, KERALA_SOIL_TYPES))
         else:
             soil_type = random.choice(KERALA_SOIL_TYPES)
+
+        N = ideal['N'] + random.uniform(-15, 15)
+        P = ideal['P'] + random.uniform(-10, 10)
+        K = ideal['K'] + random.uniform(-15, 15)
+        temp = ideal['temp'] + random.uniform(-3, 3)
+        humidity = ideal['humidity'] + random.uniform(-10, 10)
+        ph = ideal['ph'] + random.uniform(-0.5, 0.5)
+        rainfall = ideal['rainfall'] + random.uniform(-30, 30)
+        district = random.choice(KERALA_DISTRICTS)
         
-        # Default Soil Features (Fallback)
-        N, P, K, ph = random.randint(20, 100), random.randint(20, 80), random.randint(20, 80), random.uniform(5.5, 7.5)
+        data.append([N, P, K, temp, humidity, ph, rainfall, soil_type, district, crop])
         
-        # Broad categorization for NPK
-        if crop in ['Banana', 'Mango', 'Papaya', 'Pineapple', 'Jackfruit', 'Guava', 'Sapota', 'Custard Apple']:
-            N, P, K = random.randint(40, 80), random.randint(20, 50), random.randint(60, 120)
-        elif crop in ['Bitter gourd', 'Snake gourd', 'Ash gourd', 'Brinjal', 'Okra', 'Tomato', 'Chilli', 'Cucumber']:
-            N, P, K = random.randint(80, 140), random.randint(40, 80), random.randint(40, 80)
-        elif crop in ['Black Pepper', 'Cardamom', 'Clove', 'Nutmeg', 'Cinnamon', 'Vanilla']:
-            N, P, K = random.randint(20, 60), random.randint(20, 50), random.randint(20, 60)
-        elif crop in ['Cowpea', 'Green gram', 'Black gram']:
-            N, P, K = random.randint(10, 40), random.randint(40, 70), random.randint(20, 50)
-            
-        # Crop-specific logic overrides
-        if crop == 'Rice':
-            N, P, K = random.randint(70, 100), random.randint(40, 60), random.randint(30, 50)
-            ph = random.uniform(5.5, 7.0)
-            rainfall += random.uniform(50, 150)
-        elif crop in ['Rubber', 'Coffee', 'Tea', 'Cardamom', 'Black Pepper']:
-            # High rainfall, high humidity, slightly acidic soil
-            ph = random.uniform(4.5, 6.5)
-            rainfall += random.uniform(60, 200)
-            humidity += random.uniform(5, 10)
-            if crop in ['Tea', 'Coffee', 'Cardamom']: temp -= random.uniform(3, 8) # Hill stations
-        elif crop in ['Ginger', 'Turmeric']:
-            N, P, K = random.randint(60, 90), random.randint(40, 60), random.randint(80, 120)
-            ph = random.uniform(5.5, 6.5)
-        elif crop == 'Coconut':
-            K = random.randint(80, 150) # Likes potash
-            ph = random.uniform(5.5, 8.0)
-            humidity += random.uniform(5, 15) # Coastal
-        
-        elif crop == 'Maize':
-            N, P, K = random.randint(100, 140), random.randint(50, 80), random.randint(40, 70)
-        elif crop in ['Tapioca', 'Cocoa', 'Arecanut']:
-            N, P, K = random.randint(50, 90), random.randint(30, 60), random.randint(50, 90)
-        
-        data.append([N, P, K, temp, humidity, ph, rainfall, soil_type, crop])
-        
-    df = pd.DataFrame(data, columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall', 'soil_type', 'label'])
+    df = pd.DataFrame(data, columns=['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall', 'soil_type', 'district', 'label'])
     df.to_csv('ml_training/datasets/crop_recommendation.csv', index=False)
     print("Generated crop_recommendation.csv")
 

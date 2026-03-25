@@ -249,21 +249,21 @@
 
 <div class="row g-4 mb-5">
     <div class="col-md-4">
-        <div class="card p-3" style="border-left: 4px solid var(--primary) !important;">
-            <div class="form-label">Soil pH</div>
-            <div class="h3 fw-800 mb-0">{{ climate.ph|default:"6.5" }}</div>
+        <div class="card p-3 shadow-sm" style="border-left: 4px solid var(--primary) !important; background: rgba(255, 255, 255, 0.03);">
+            <div class="form-label mb-1" style="font-size: 0.75rem; letter-spacing: 0.05em;">Soil pH</div>
+            <div class="h3 fw-800 mb-0" style="color: #ffffff;">{{ climate.ph }}</div>
         </div>
     </div>
     <div class="col-md-4">
-        <div class="card p-3" style="border-left: 4px solid #3b82f6 !important;">
-            <div class="form-label">Climate Context</div>
-            <div class="h3 fw-800 mb-0">{{ climate.temp }}°C | {{ climate.rainfall }}mm</div>
+        <div class="card p-3 shadow-sm" style="border-left: 4px solid #3b82f6 !important; background: rgba(255, 255, 255, 0.03);">
+            <div class="form-label mb-1" style="font-size: 0.75rem; letter-spacing: 0.05em;">Climate Context</div>
+            <div class="h3 fw-800 mb-0" style="color: #ffffff;">{{ climate.temp }}°C | {{ climate.rainfall }}mm</div>
         </div>
     </div>
     <div class="col-md-4">
-        <div class="card p-3" style="border-left: 4px solid #f59e0b !important;">
-            <div class="form-label">Planned Area</div>
-            <div class="h3 fw-800 mb-0">{{ land_info.value }} {{ land_info.unit }}</div>
+        <div class="card p-3 shadow-sm" style="border-left: 4px solid #f59e0b !important; background: rgba(255, 255, 255, 0.03);">
+            <div class="form-label mb-1" style="font-size: 0.75rem; letter-spacing: 0.05em;">Planned Area</div>
+            <div class="h3 fw-800 mb-0" style="color: #ffffff;">{{ land_info.value }} {{ land_info.unit }}</div>
         </div>
     </div>
 </div>
@@ -346,16 +346,15 @@
             </div>
         </div>
 
-        <!-- Market Analysis -->
         <div class="market-analysis-box">
-            <h6>Market Analysis</h6>
-            <p class="analysis-text">
+            <h6 style="color: var(--primary); font-weight: 800; font-size: 0.75rem; text-transform: uppercase; margin-bottom: 0.75rem;">Market Analysis</h6>
+            <p class="analysis-text" style="color: #ffffff; font-weight: 600; margin-bottom: 0.75rem;">
                 You are planting now for a <strong>{{ res.harvest_month_label }} harvest</strong>.
                 Historical demand is <strong>{{ res.demand }}</strong> with prices averaging
                 <strong>₹{{ res.price|floatformat:0 }}/unit</strong>.
             </p>
-            <p class="analysis-text small text-muted mb-0">
-                {{ res.rationale|truncatewords:40 }}
+            <p class="analysis-text small mb-0" style="color: var(--text-muted); opacity: 0.9; line-height: 1.6;">
+                {{ res.rationale|truncatewords:60 }}
             </p>
         </div>
 
