@@ -3,7 +3,7 @@ from django.contrib.auth import login, logout, authenticate
 from django.contrib.auth.decorators import login_required
 from .forms import FarmDataInputForm, UserRegisterForm, CropTrackingForm
 from .models import SeedShop, UserCrop, UserProfile
-from core.advisory import get_growth_stage, get_crop_advice, get_weather_alert, get_crop_timeline, CROP_GROWING_DAYS, generate_crop_rationale, get_crop_status, get_weather_icon
+from core.advisory import get_growth_stage, get_crop_advice, get_weather_alert, get_crop_timeline, CROP_GROWING_DAYS, generate_crop_rationale, get_crop_status
 from core.ml_utils import (
     predict_top_crops, predict_yield, get_advisory,
     get_seasonal_market_estimate, get_seed_cost, get_seed_details,
@@ -11,8 +11,40 @@ from core.ml_utils import (
 )
 import pandas as pd
 import math
+import random
 from datetime import date, datetime, timedelta
 from .weather_utils import get_district_climate, get_weather_forecast, get_historical_climate, get_harvest_forecast
+
+# Kerala District Coordinates (Mock/Estimated centroids)
+DISTRICT_COORDS = {
+    'Alappuzha': (9.49, 76.33),
+    'Ernakulam': (9.98, 76.29),
+    'Idukki': (9.85, 77.08),
+    'Kannur': (11.87, 75.37),
+    'Kasaragod': (12.51, 74.98),
+    'Kollam': (8.89, 76.61),
+    'Kottayam': (9.58, 76.52),
+    'Kozhikode': (11.25, 75.78),
+    'Malappuram': (11.07, 76.07),
+    'Palakkad': (10.78, 76.65),
+    'Pathanamthitta': (9.26, 76.78),
+    'Thiruvananthapuram': (8.52, 76.93),
+    'Thrissur': (10.52, 76.21),
+    'Wayanad': (11.60, 76.08),
+    'Kerala': (10.15, 76.50) # Fallback center
+}
+
+def calculate_distance(lat1, lon1, lat2, lon2):
+    """Haversine formula to calculate the distance between two points on Earth."""
+    if not all([lat1, lon1, lat2, lon2]): return 999
+    
+    R = 6371.0 # Earth radius in km
+    dlat = math.radians(lat2 - lat1)
+    dlon = math.radians(lon2 - lon1)
+    
+    a = math.sin(dlat / 2)**2 + math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) * math.sin(dlon / 2)**2
+    c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
+    return round(R * c, 1)
 
 def register(request):
     if request.method == 'POST':
@@ -99,11 +131,6 @@ def crop_detail(request, crop_id):
     # Get dynamic status and recommended actions
     status_title, status_desc, actions = get_crop_status(crop.crop_name, days_elapsed, crop.id)
     
-    # Get user district for weather context
-    from core.models import UserProfile
-    user_profile = UserProfile.objects.filter(user=crop.user).first()
-    district = user_profile.district if user_profile else 'Kerala'
-    
     # Calendar logic: Generate all months from planting to harvest
     import calendar
     today = date.today()
@@ -133,8 +160,7 @@ def crop_detail(request, crop_id):
                     'date': day,
                     'is_today': day == today,
                     'milestone': milestone_lookup.get(day) if day.month == current_date.month else None,
-                    'is_current_month': day.month == current_date.month,
-                    'weather': get_weather_icon(day, district) if day.month == current_date.month else None
+                    'is_current_month': day.month == current_date.month
                 })
         
         full_calendar.append(month_data)
@@ -224,8 +250,6 @@ def result(request):
 
             current_weather = {'temp': temp, 'humidity': humidity, 'rainfall': rain}
 
-            top_crops = predict_top_crops(n, p, k, temp, humidity, ph, rain, soil_type, location)
-
             # Farm Size Calculations
             land_value = form.cleaned_data.get('land_area_value')
             land_unit = form.cleaned_data.get('land_area_unit', 'Acre')
@@ -240,11 +264,14 @@ def result(request):
                 else: # Acre
                     land_size_acres = land_value
 
-            crops_to_evaluate = list(top_crops)
+            # Multi-Stage Intelligence: Get top 8 compatible candidates for financial vetting
+            top_crops_candidates = predict_top_crops(n, p, k, temp, humidity, ph, rain, soil_type, location, top_n=8)
+
+            crops_to_evaluate = list(top_crops_candidates)
             if user_crop and user_crop not in crops_to_evaluate:
                 crops_to_evaluate.insert(0, user_crop)
 
-            results = []
+            all_candidates = []
             for crop in crops_to_evaluate:
                 # 1. Predict Yield (ML model)
                 predicted_yield_acre = predict_yield(crop, n, p, k, temp, rain)
@@ -263,17 +290,12 @@ def result(request):
                 revenue_acre = predicted_yield_acre * m_price
                 profit_acre = revenue_acre - seed_cost_acre
                 
-                # Demand weighting
-                demand_factor = {'High': 1.2, 'Medium': 1.0, 'Low': 0.8}.get(m_demand, 1.0)
-                adj_profit_acre = profit_acre * demand_factor
+                # Demand weighting for ranking
+                demand_bias = {'High': 1.25, 'Medium': 1.0, 'Low': 0.75}.get(m_demand, 1.0)
+                adj_profit_acre = profit_acre * demand_bias
                 
-                # 5. Personalized Scaling
-                total_yield = None
-                total_revenue = None
-                total_seed_qty = None
-                total_seed_cost = None
-                total_profit = None
-                
+                # 5. Personalized Scaling if land size available
+                total_yield = total_revenue = total_seed_qty = total_seed_cost = total_profit = 0.0
                 if land_size_acres:
                     total_yield = predicted_yield_acre * land_size_acres
                     total_revenue = total_yield * m_price
@@ -289,15 +311,10 @@ def result(request):
                 else:
                     viability = 'Low'
 
-                # Harvest-time weather forecast
                 harvest_wx = get_harvest_forecast(location, growing_days)
+                rationale = generate_crop_rationale(crop, n, p, k, ph, current_weather, harvest_wx)
 
-                # Smart rationale explanation
-                rationale = generate_crop_rationale(
-                    crop, n, p, k, ph, current_weather, harvest_wx
-                )
-
-                results.append({
+                all_candidates.append({
                     'crop':           crop,
                     'yield_acre':     round(predicted_yield_acre, 2),
                     'price':          m_price,
@@ -310,16 +327,13 @@ def result(request):
                     'revenue_acre':   round(revenue_acre, 2),
                     'profit_acre':    round(profit_acre, 2),
                     'adj_profit':     adj_profit_acre,
-                    
-                    # Personalized Totals
                     'land_size_acres': land_size_acres,
-                    'total_yield':     round(total_yield, 2) if total_yield is not None else 0.0,
-                    'total_revenue':   round(total_revenue, 2) if total_revenue is not None else 0.0,
-                    'total_seed_qty':  round(total_seed_qty, 1) if total_seed_qty is not None else 0.0,
-                    'total_seed_cost': round(total_seed_cost, 2) if total_seed_cost is not None else 0.0,
-                    'total_profit':    round(total_profit, 2) if total_profit is not None else 0.0,
+                    'total_yield':     round(total_yield, 2),
+                    'total_revenue':   round(total_revenue, 2),
+                    'total_seed_qty':  round(total_seed_qty, 1),
+                    'total_seed_cost': round(total_seed_cost, 2),
+                    'total_profit':    round(total_profit, 2),
                     'viability':       viability,
-
                     'advisory':       get_advisory(crop),
                     'rationale':      rationale,
                     'harvest_days':   growing_days,
@@ -327,9 +341,29 @@ def result(request):
                     'harvest_wx':     harvest_wx,
                 })
 
-            # Rank by Adjusted Profit
-            results.sort(key=lambda x: x['adj_profit'], reverse=True)
+            # HYBRID FILTERING:
+            # 1. Always keep the user_crop (requested manually) so they see the analysis even if it's a loss
+            # 2. For the rest, filter out non-profitable crops and rank by highest adjusted profit.
+            results = []
+            if user_crop:
+                # Find the user's requested crop in candidates
+                user_res = next((c for c in all_candidates if c['crop'].lower() == user_crop.lower()), None)
+                if user_res: 
+                    results.append(user_res)
+                    all_candidates.remove(user_res)
+
+            # Filter remaining for profit and sort
+            profitable_candidates = [c for c in all_candidates if c['profit_acre'] > 0]
+            profitable_candidates.sort(key=lambda x: x['adj_profit'], reverse=True)
             
+            # Combine up to 3 results total
+            results.extend(profitable_candidates)
+            results = results[:3]
+            
+            # Fallback: if no profitable crops found at all, show top suitable candidates (even if loss)
+            if not results:
+                results = all_candidates[:3]
+
             # Add Rank index
             for i, res in enumerate(results):
                 res['rank'] = i + 1
@@ -337,12 +371,24 @@ def result(request):
             # Save location in session
             request.session['user_location'] = location
 
-            # Fetch shops
+            # Fetch shops and calculate REAL distance based on Analyze-page District
             all_shops = SeedShop.objects.all()
+            user_coords = DISTRICT_COORDS.get(location, DISTRICT_COORDS['Kerala'])
+            
             shops_with_distance = []
-            import random
             for shop in all_shops:
-                dist = random.randint(5, 150)
+                # Use shop's district to find its coords
+                shop_coords = DISTRICT_COORDS.get(shop.district, (0.0, 0.0))
+                
+                # If shop district coords aren't in our map, fall back to its lat/lon fields
+                if shop_coords == (0.0, 0.0):
+                    dist = calculate_distance(user_coords[0], user_coords[1], shop.latitude, shop.longitude)
+                else:
+                    dist = calculate_distance(user_coords[0], user_coords[1], shop_coords[0], shop_coords[1])
+                
+                # Small random jitter for realism (avoid exact 0 for same district)
+                if dist == 0: dist = round(math.sqrt(random.randint(4, 100)), 1)
+                
                 shops_with_distance.append({
                     'name': shop.name,
                     'location': shop.location,
@@ -351,6 +397,9 @@ def result(request):
                     'contact_info': shop.contact_info,
                     'distance': dist
                 })
+            
+            # Sort by distance (Increasing)
+            shops_with_distance.sort(key=lambda x: x['distance'])
             
             forecast = get_weather_forecast(location)
 
@@ -386,16 +435,28 @@ def market_view(request, crop_name):
     # Requirement: "distance of that shop"
     
     all_shops = SeedShop.objects.all()
-    shops_with_distance = []
+    user_coords = DISTRICT_COORDS.get(user_location, DISTRICT_COORDS['Kerala'])
     
+    shops_with_distance = []
     import random
     for shop in all_shops:
-        # Mock distance
-        dist = random.randint(5, 150)
+        shop_coords = DISTRICT_COORDS.get(shop.district, (0.0, 0.0))
+        
+        if shop_coords == (0.0, 0.0):
+            dist = calculate_distance(user_coords[0], user_coords[1], shop.latitude, shop.longitude)
+        else:
+            dist = calculate_distance(user_coords[0], user_coords[1], shop_coords[0], shop_coords[1])
+            
+        if dist == 0: dist = round(math.sqrt(random.randint(4, 100)), 1)
+        
         shops_with_distance.append({
             'shop': shop,
             'distance': dist
         })
+    
+    # Sort primarily by Distance (Increasing), then Price
+    price_map = {'Low': 1, 'Medium': 2, 'High': 3}
+    shops_with_distance.sort(key=lambda x: (x['distance'], price_map.get(x['shop'].price_range, 2)))
     
     # Sort by price (mock logic: check price_range or just assume random for "cheaply")
     # Using price_range: Low=1, Medium=2, High=3

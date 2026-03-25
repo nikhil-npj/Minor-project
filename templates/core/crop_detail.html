@@ -257,16 +257,12 @@
                         
                         {% for day in month.days %}
                         <div class="cal-date {% if day.is_today %}is-today{% endif %} {% if day.milestone %}has-milestone{% endif %} {% if not day.is_current_month %}opacity-25{% endif %}"
-                             style="position: relative;"
                              {% if day.milestone %}
                              data-bs-toggle="tooltip" 
                              data-bs-placement="top" 
                              title="{{ day.milestone.title }}: {{ day.milestone.description }}"
                              {% endif %}>
                             {{ day.date.day }}
-                            {% if day.weather %}
-                            <div style="position: absolute; top: -1px; right: 1px; font-size: 0.55rem; line-height: 1;">{{ day.weather }}</div>
-                            {% endif %}
                         </div>
                         {% endfor %}
                     </div>
@@ -274,10 +270,9 @@
                 {% endfor %}
             </div>
             <div class="card-footer bg-transparent py-2 border-top border-secondary">
-                <div class="d-flex justify-content-between align-items-center small flex-wrap gap-2">
-                    <span style="color: rgba(255,255,255,0.9); font-size: 0.65rem; font-weight: 600;"><i class="dot-indicator bg-primary"></i> Today</span>
-                    <span style="color: rgba(255,255,255,0.9); font-size: 0.65rem; font-weight: 600;"><i class="dot-indicator bg-warning"></i> Milestone</span>
-                    <span style="color: rgba(255,255,255,0.9); font-size: 0.65rem; font-weight: 600;">🌦️ Weather Alert</span>
+                <div class="d-flex justify-content-between align-items-center small">
+                    <span style="color: rgba(255,255,255,0.9); font-weight: 600;"><i class="dot-indicator bg-primary"></i> Today</span>
+                    <span style="color: rgba(255,255,255,0.9); font-weight: 600;"><i class="dot-indicator bg-warning"></i> Milestone</span>
                 </div>
             </div>
         </div>

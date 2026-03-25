@@ -1,6 +1,6 @@
 import joblib
 import pandas as pd
-# Django Hot-Reload Trigger: Forcing Ram Cache wipe to pull latest Tea .pkl files into memory
+# Django Hot-Reload Trigger: Forcing Cache wipe to pull newly added Sugarcane/Pepper records
 import os
 from django.conf import settings
 

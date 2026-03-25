@@ -13,34 +13,6 @@ CROP_GROWING_DAYS = {
     'Okra': 90, 'Tomato': 100, 'Chilli': 150, 'Cucumber': 60
 }
 
-DISTRICT_COORDS = {
-    'Thiruvananthapuram': (8.5241, 76.9366), 'Kochi': (9.9312, 76.2673),
-    'Kozhikode': (11.2588, 75.7804), 'Wayanad': (11.6854, 76.1320),
-    'Idukki': (9.8503, 76.9711), 'Palakkad': (10.7867, 76.6547),
-    'Kottayam': (9.5916, 76.5222), 'Alappuzha': (9.4981, 76.3388),
-    'Kollam': (8.8932, 76.6141), 'Pathanamthitta': (9.2648, 76.7870),
-    'Thrissur': (10.5276, 76.2144), 'Malappuram': (11.0735, 76.0740),
-    'Kannur': (11.8745, 75.3704), 'Kasaragod': (12.5101, 74.9852),
-}
-
-def get_weather_icon(date_obj, district_name='Kerala'):
-    import hashlib
-    # Deterministic pseudo-random weather for visual impact
-    seed = f"{date_obj.isoformat()}-{district_name}"
-    h = int(hashlib.md5(seed.encode()).hexdigest(), 16) % 100
-    
-    # Simple seasonal logic for Kerala
-    is_monsoon = date_obj.month in [6, 7, 8, 9, 10, 11]
-    rain_chance = 35 if is_monsoon else 12
-    
-    if h < rain_chance:
-        if h < (rain_chance * 0.2): return '⛈️' # Storm
-        if h < (rain_chance * 0.5): return '🌧️' # Heavy Rain
-        return '🌦️' # Mild Rain
-    if h < 25:
-        return '☁️' # Cloudy
-    return None
-
 
 def _rain_label(mm):
     if mm < 2:   return "dry conditions"

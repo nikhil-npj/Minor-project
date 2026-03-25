@@ -277,43 +277,56 @@
                 }
 
                 extractMessage.innerText = "ANALYZING CHEMICAL DATA...";
-                // Normalize text: replace newlines/tabs with space, remove extra spaces
-                const text = fullText.replace(/\s+/g, ' ').trim().toUpperCase();
-                console.log("PDF Scanned Content:", text);
+                // Normalize text: replace multiple spaces with single space, keep separators
+                const text = fullText.replace(/[\r\n\t]+/g, ' ').replace(/\s{2,}/g, ' ').toUpperCase();
+                console.log("Intelligence Engine Scan Output:", text);
 
-                // Extraction utility (finds numbers near keywords)
-                function findValue(keywords) {
-                    for (const kw of keywords) {
-                        // More flexible regex: [keyword] [optional separator] [number]
-                        const regex = new RegExp("\\b" + kw + "\\b" + "[\\s:]*(\\d+(\\.\\d+)?)", "i");
-                        const match = text.match(regex);
-                        if (match) return match[1];
+                // Surgical Extraction: finds digit ONLY if it follows label with standard separator
+                function extractChemical(keywords) {
+                    for (let kw of keywords) {
+                        // Regex: Label + optional spaces/symbols (but NO other letters) + number
+                        // This prevents 'N' label from skipping ahead to 'P' or 'K' values
+                        const strictRegex = new RegExp("\\b" + kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + "\\b" + "[\\s\\:\\-\\=\\(\\)]*(\\d+(\\.\\d+)?)", "i");
+                        const match = text.match(strictRegex);
+                        if (match) {
+                            console.log(`[STRICT MATCH] Label: ${kw} -> Value: ${match[1]}`);
+                            return match[1];
+                        }
                     }
                     return null;
                 }
 
-                // Type extraction utility (looks for soil type names)
-                function findType(keywords) {
-                    const types = ["LATERITE", "BLACK", "SANDY", "ALLUVIAL", "CLAY", "RED", "PEATY", "LOAM"];
-                    for (const kw of keywords) {
-                        const regex = new RegExp("\\b" + kw + "\\b" + "[\\s:]*([A-Za-z]+)", "i");
-                        const match = text.match(regex);
-                        if (match && types.includes(match[1].toUpperCase())) return match[1];
-                    }
-                    // Direct direct word scan
-                    for(const type of types) {
-                        if (new RegExp("\\b" + type + "\\b", "i").test(text)) return type;
+                // Hardened soil type detector (prevents header/footer false positives)
+                function extractSoilType(keywords) {
+                    const types = ["LATERITE", "BLACK", "SANDY", "ALLUVIAL", "CLAY", "RED", "PEATY", "LOAM", "SILTY"];
+                    for (let kw of keywords) {
+                        kw = kw.toUpperCase();
+                        const idx = text.indexOf(kw);
+                        if (idx !== -1) {
+                            // Only search within 100 characters of the 'Soil Type' label
+                            const window = text.substring(idx, idx + 100);
+                            for (let type of types) {
+                                // Find exactly as a word in the local window
+                                if (new RegExp("\\b" + type + "\\b", "i").test(window)) {
+                                    console.log(`[SOIL TYPE MATCH] Found ${type} near label ${kw}`);
+                                    return type;
+                                }
+                            }
+                        }
                     }
                     return null;
                 }
 
+                // Explicitly store values first as requested by user
                 const data = {
-                    nitrogen: findValue(["NITROGEN", " N ", "TOTAL N"]),
-                    phosphorus: findValue(["PHOSPHORUS", " P ", "AVAILABLE P"]),
-                    potassium: findValue(["POTASSIUM", " K ", "EXTRACTABLE K"]),
-                    ph: findValue(["PH LEVEL", "SOIL PH", " PH "]),
-                    soil_type: findType(["SOIL TYPE", "SOIL CATEGORY", "CLASSIFICATION", "CATEGORY"])
+                    nitrogen: extractChemical(["TOTAL N", "NITROGEN", " N ", "N:"]),
+                    phosphorus: extractChemical(["AVAILABLE P", "PHOSPHORUS", " P ", "P:"]),
+                    potassium: extractChemical(["EXTRACTABLE K", "POTASSIUM", " K ", "K:"]),
+                    ph: extractChemical(["SOIL PH", "PH LEVEL", " PH ", "PH:"]),
+                    soil_type: extractSoilType(["SOIL TYPE", "CATEGORY", "CLASSIFICATION", "SOIL CATEGORY"])
                 };
+
+                console.log("Intelligence Engine Extracted Data:", data);
 
                 extractBar.style.width = '100%';
                 extractMessage.innerText = "SCAN COMPLETE!";
