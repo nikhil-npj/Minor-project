@@ -1,5 +1,38 @@
 import random
 from datetime import date, timedelta
+import pandas as pd
+import os
+
+ADVICE_CSV_PATH = 'ml_training/datasets/crop_advice.csv'
+_ADVICE_CACHE = None
+
+def get_advice_db():
+    global _ADVICE_CACHE
+    if _ADVICE_CACHE is not None:
+        return _ADVICE_CACHE
+        
+    db = {}
+    CROP_STAGE_ADVICE_CSV = 'ml_training/datasets/crop_stage_advice.csv'
+    if os.path.exists(CROP_STAGE_ADVICE_CSV):
+        try:
+            df = pd.read_csv(CROP_STAGE_ADVICE_CSV)
+            for _, row in df.iterrows():
+                crop_name = str(row['crop']).lower().strip()
+                if crop_name not in db:
+                    db[crop_name] = []
+                
+                db[crop_name].append({
+                    'stage': str(row['stage']).title(),
+                    'start_day': int(row['start_day']),
+                    'end_day': int(row['end_day']),
+                    'description': str(row['description'])
+                })
+        except Exception as e:
+            print(f"Error loading stage advice csv: {e}")
+            
+    _ADVICE_CACHE = db
+    return db
+
 
 # Typical growing days to harvest for each supported crop
 CROP_GROWING_DAYS = {
@@ -33,7 +66,14 @@ def generate_crop_rationale(crop, n, p, k, ph, current_weather, harvest_weather=
     Builds a 2–3 sentence human-readable explanation for recommending this crop,
     using soil inputs, current weather, and predicted harvest-time weather.
     """
-    days = CROP_GROWING_DAYS.get(crop, 120)
+    db = get_advice_db()
+    c_lower = str(crop).lower().strip()
+    
+    if c_lower in db and len(db[c_lower]) > 0:
+        days = max([stage['end_day'] for stage in db[c_lower]])
+    else:
+        days = CROP_GROWING_DAYS.get(crop, 120)
+        
     harvest_date = date.today() + timedelta(days=days)
     rationale_parts = []
 
@@ -85,49 +125,24 @@ def generate_crop_rationale(crop, n, p, k, ph, current_weather, harvest_weather=
     return ' '.join(rationale_parts)
 
 
-def get_growth_stage(planting_date):
-    days = (date.today() - planting_date).days
-    if days < 0: return "Not Started", days
-    
-    # Generic stages (can be customized per crop)
-    if days <= 15: return "Germination", days
-    elif days <= 45: return "Vegetative", days
-    elif days <= 90: return "Flowering/Fruiting", days
-    else: return "Harvesting", days
-
 def get_crop_advice(crop_name, days):
-    # Simplified Dictionary-based advice
-    crop_name = crop_name.lower()
+    crop_name = crop_name.lower().strip()
+    db = get_advice_db()
     
-    advice_db = {
-        'rice': {
-            'germination': "Keep soil moist but not flooded.",
-            'vegetative': "Maintain water level at 2-3 cm. Apply Urea if needed.",
-            'flowering': "Critical water stage. Prevent draining.",
-            'harvesting': "Drain water 10 days before harvest."
-        },
-        'banana': {
-            'germination': "Ensure sucker has good root system.",
-            'vegetative': "Apply Potassium rich fertilizer. Remove weeds.",
-            'flowering': "Propping may be required for support.",
-            'harvesting': "Harvest when fingers satisfy angularity."
-        },
-        'default': {
-            'germination': "Ensure proper watering.",
-            'vegetative': "Monitor for pests and weeds.",
-            'flowering': "Ensure adequate irrigation.",
-            'harvesting': "Check maturity signs before harvest."
-        }
-    }
-    
-    target_crop = crop_name if crop_name in advice_db else 'default'
-    
-    if days <= 15: stage = 'germination'
-    elif days <= 45: stage = 'vegetative'
-    elif days <= 90: stage = 'flowering'
-    else: stage = 'harvesting'
-    
-    return advice_db[target_crop][stage]
+    if crop_name in db and len(db[crop_name]) > 0:
+        stages = db[crop_name]
+        for stage in stages:
+            if stage['start_day'] <= days <= stage['end_day']:
+                return stage['stage'], stage['description']
+        
+        if days > stages[-1]['end_day']:
+            return stages[-1]['stage'], stages[-1]['description']
+            
+    # Generic fallback
+    if days <= 15: return "Germination", "Start of journey. Ensure optimal soil moisture."
+    elif days <= 45: return "Vegetative", "Apply balanced fertilizer and support growth."
+    elif days <= 90: return "Flowering", "Critical period. Avoid overhead irrigation."
+    else: return "Harvest Ready", "Check maturity criteria and begin picking."
 
 def get_weather_alert(district):
     # Mock simulation
@@ -147,103 +162,24 @@ def get_crop_timeline(crop_name, planting_date):
     Generates a timeline of events based on planting date and crop type.
     """
     from datetime import timedelta
-    
     crop = crop_name.lower().strip()
+    db = get_advice_db()
     
-    # Specific timelines for common crops
-    timelines = {
-        'rice': [
-            {'day': 0, 'title': 'Sowing / Nursery', 'desc': 'Sow seeds in nursery.'},
-            {'day': 25, 'title': 'Transplanting', 'desc': 'Transplant seedlings to main field.'},
-            {'day': 40, 'title': 'First Top Dressing', 'desc': 'Apply nitrogen fertilizer and weed the field.'},
-            {'day': 65, 'title': 'Booting Stage', 'desc': 'Crucial stage for soil moisture. Monitor for pests.'},
-            {'day': 90, 'title': 'Flowering Stage', 'desc': 'Ensure adequate water and pest control.'},
-            {'day': 130, 'title': 'Harvest Ready', 'desc': 'Grain becomes hard and turns yellow. Drain water before harvest.'}
-        ],
-        'maize': [
-            {'day': 0, 'title': 'Sowing Day', 'desc': 'Sow seeds at regular spacing.'},
-            {'day': 20, 'title': 'First Weeding / Thinning', 'desc': 'Remove unwanted seedlings and weeds.'},
-            {'day': 35, 'title': 'Top Dressing', 'desc': 'Apply first dose of nitrogen fertilizer.'},
-            {'day': 60, 'title': 'Tasseling / Silking', 'desc': 'Critical water stage. Monitor for fall armyworm.'},
-            {'day': 85, 'title': 'Grain Filling', 'desc': 'Maintain soil moisture. Second fertilizer dressing if needed.'},
-            {'day': 110, 'title': 'Harvest Ready', 'desc': 'Cobs dry out and outer cover turns pale.'}
-        ],
-        'tomato': [
-            {'day': 0, 'title': 'Nursery / Sowing', 'desc': 'Sow seeds in trays or nursery.'},
-            {'day': 25, 'title': 'Transplanting', 'desc': 'Move to main field. Stake the plants if needed.'},
-            {'day': 45, 'title': 'First Pruning / Staking', 'desc': 'Remove lower leaves, ensure support.'},
-            {'day': 60, 'title': 'Initial Flowering', 'desc': 'Apply potassium-rich fertilizer. Watch for blight.'},
-            {'day': 80, 'title': 'Fruiting Stage', 'desc': 'Maintain consistent watering to prevent fruit cracking.'},
-            {'day': 100, 'title': 'Harvest Ready', 'desc': 'Start picking ripe fruits carefully.'}
-        ],
-        'banana': [
-            {'day': 0, 'title': 'Planting Suckers', 'desc': 'Plant healthy suckers in well-prepared pits.'},
-            {'day': 60, 'title': 'First Fertilizer', 'desc': 'Apply balanced fertilizer.'},
-            {'day': 120, 'title': 'Desuckering', 'desc': 'Remove unwanted side suckers to promote main plant growth.'},
-            {'day': 180, 'title': 'Propping', 'desc': 'Provide support to prevent falling from wind.'},
-            {'day': 240, 'title': 'Flowering', 'desc': 'Flower bud emerges. Monitor for pests.'},
-            {'day': 330, 'title': 'Harvest Ready', 'desc': 'Bunches mature and corners become rounded.'}
-        ]
-    }
-    
-    vegetables = ['cucumber', 'chilli', 'brinjal', 'okra', 'ash gourd', 'snake gourd', 'bitter gourd', 'tapioca', 'tomato']
-    pulses = ['black gram', 'green gram', 'cowpea', 'lentil', 'pigeon pea']
-    spices = ['turmeric', 'ginger', 'black pepper', 'clove', 'cardamom', 'cinnamon', 'nutmeg', 'pepper']
-    perennials = ['coffee', 'coconut', 'tea', 'rubber', 'mango', 'jackfruit', 'guava', 'papaya', 'custard apple', 'sapota', 'pineapple', 'arecanut', 'cocoa', 'vanilla', 'apple']
-    
-    # Ensure harvest day matches the global configuration
-    harvest_day = CROP_GROWING_DAYS.get(crop_name.capitalize(), 120)
-    
-    if crop in timelines:
-        events = timelines[crop]
-        # Update last event to match CROP_GROWING_DAYS
-        if events:
-            events[-1]['day'] = harvest_day
-    elif crop in vegetables:
-        events = [
-            {'day': 0, 'title': 'Nursery / Sowing', 'desc': f'Begin {crop_name} cultivation. Ensure optimal soil moisture for germination.'},
-            {'day': int(harvest_day * 0.15), 'title': 'Early Establishment', 'desc': 'First leaves appearing. Monitor for early pests like aphids.'},
-            {'day': int(harvest_day * 0.35), 'title': 'Vegetative Focus', 'desc': 'Apply balanced fertilizer. Support the plants if they are climbing or tall.'},
-            {'day': int(harvest_day * 0.55), 'title': 'Flowering Phase', 'desc': 'Critical period for water. Avoid overhead irrigation if possible.'},
-            {'day': int(harvest_day * 0.75), 'title': 'Fruit/Tuber Development', 'desc': f'The {crop_name} is now setting yield. Maintain consistent nutrition.'},
-            {'day': harvest_day, 'title': 'Harvest Ready', 'desc': f'Check {crop_name} maturity criteria. Begin picking for peak quality.'}
-        ]
-    elif crop in pulses:
-        events = [
-            {'day': 0, 'title': f'Sowing {crop_name.title()}', 'desc': 'Sow seeds at specific spacing. Ensure no waterlogging.'},
-            {'day': int(harvest_day * 0.15), 'title': 'Weed Competition Control', 'desc': 'Remove weeds early to ensure pulse crop establishment.'},
-            {'day': int(harvest_day * 0.35), 'title': 'Active Growth', 'desc': 'Roots are establishing nodules. Monitor for leaf-eating pests.'},
-            {'day': int(harvest_day * 0.55), 'title': 'First Flowers', 'desc': 'Maintain light moisture. Do not let soil dry out during flowering.'},
-            {'day': int(harvest_day * 0.75), 'title': 'Pod Filling', 'desc': 'Pods are maturing. Ensure minimal stress on the plants.'},
-            {'day': harvest_day, 'title': 'Harvest Time', 'desc': 'Pods should be dry and brittle. Optimal time for collection.'}
-        ]
-    elif crop in spices:
-        events = [
-            {'day': 0, 'title': 'Rhizome/Cutting Planting', 'desc': f'Plant {crop_name} in shade/sun as required. Add initial organic base.'},
-            {'day': int(harvest_day * 0.2), 'title': 'Sprouting Check', 'desc': 'Confirm even sprouting. Mulch well to retain moisture.'},
-            {'day': int(harvest_day * 0.4), 'title': 'Root/Vine Establishment', 'desc': 'Apply second dose of compost. Support any climbing vines.'},
-            {'day': int(harvest_day * 0.6), 'title': 'Major Sucker/Stem Growth', 'desc': f'Main vegetative period for {crop_name}. Keep area weed-free.'},
-            {'day': int(harvest_day * 0.8), 'title': 'Maturation Start', 'desc': 'Avoid excess Nitrogen now. Slow down irrigation slightly.'},
-            {'day': harvest_day, 'title': 'Harvest Ready', 'desc': 'Ready to extract. Plan for drying/processing immediately.'}
-        ]
-    elif crop in perennials:
-        events = [
-            {'day': 0, 'title': f'Sapling Planting ({crop_name.title()})', 'desc': 'Dig large pits. Mix topsoil with compost and plant carefully.'},
-            {'day': int(harvest_day * 0.2), 'title': 'Survival Monitoring', 'desc': 'Crucial establishment phase. Ensure no sapling mortality due to dryness.'},
-            {'day': int(harvest_day * 0.4), 'title': 'First Manuring', 'desc': 'Apply organic fertilizer around the base drip line.'},
-            {'day': int(harvest_day * 0.6), 'title': 'Growth Training', 'desc': f'Pruning and training if needed. Check for trunk/stem borers.'},
-            {'day': int(harvest_day * 0.8), 'title': 'Pre-Yield Phase', 'desc': 'Transitioning to active yield. Adjust watering frequency.'},
-            {'day': harvest_day, 'title': 'First Harvest Cycle', 'desc': f'Initial harvest or maturity reached for {crop_name}.'}
-        ]
+    events = []
+    if crop in db and len(db[crop]) > 0:
+        for stage in db[crop]:
+            events.append({
+                'day': stage['start_day'],
+                'title': stage['stage'],
+                'desc': stage['description']
+            })
     else:
-        # High-impact Generic fallback
+        harvest_day = CROP_GROWING_DAYS.get(crop.title(), 120)
         events = [
-            {'day': 0, 'title': f'Planting {crop_name.title()}', 'desc': f'Start of your {crop_name} journey. Focus on soil contact.'},
-            {'day': int(harvest_day * 0.2), 'title': 'Seedling Emergence', 'desc': 'Monitor for uniform growth. Water gently to avoid dislodging.'},
-            {'day': int(harvest_day * 0.4), 'title': 'Primary Nutrition', 'desc': f'Critical for {crop_name} to receive its first big nutrient boost.'},
-            {'day': int(harvest_day * 0.6), 'title': 'Peak Vegetative State', 'desc': 'Plant architecture is forming. Check for leaf disease signs.'},
-            {'day': int(harvest_day * 0.8), 'title': 'Final Maturation', 'desc': 'Reduce water slightly to encourage ripening/firming.'},
-            {'day': harvest_day, 'title': 'Full Maturity', 'desc': f'Congratulations! Your {crop_name} is ready for harvesting.'}
+            {'day': 0, 'title': 'Germination', 'desc': 'Ensure optimal soil moisture for germination.'},
+            {'day': int(harvest_day * 0.35), 'title': 'Vegetative', 'desc': 'Apply balanced fertilizer. Support the plants.'},
+            {'day': int(harvest_day * 0.65), 'title': 'Flowering / Fruiting', 'desc': 'Critical period for water. Avoid overhead irrigation.'},
+            {'day': harvest_day, 'title': 'Harvest Ready', 'desc': 'Check maturity criteria and begin harvest.'}
         ]
     
     # Safety sort to ensure timeline is always chronological
@@ -333,3 +269,4 @@ def get_crop_status(crop_name, days_elapsed, crop_id):
         ]
         
     return status_title, status_desc, actions
+# Trigger refresh

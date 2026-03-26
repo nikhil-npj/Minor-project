@@ -7,6 +7,15 @@
         padding-left: 1.5rem;
         position: relative;
         padding-bottom: 2rem;
+        transition: border-color 0.4s ease;
+    }
+
+    .timeline-item:last-child {
+        border-left: 2px solid transparent;
+    }
+
+    .timeline-item.line-active {
+        border-left-color: #10b981;
     }
 
     .timeline-item::before {
@@ -18,11 +27,12 @@
         height: 12px;
         border-radius: 50%;
         background: var(--border);
+        z-index: 2;
     }
 
     .dot-active::before {
-        background: var(--primary);
-        box-shadow: 0 0 10px var(--primary);
+        background: #10b981 !important;
+        box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
     }
 
     .progress-compact {
@@ -32,7 +42,8 @@
     }
 
     .progress-bar-primary {
-        background-color: var(--primary);
+        background-color: #10b981 !important;
+        box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
     }
 
     .metric-label {
@@ -188,7 +199,7 @@
 
                 <div class="timeline mt-5">
                     {% for event in timeline %}
-                    <div class="timeline-item {% if days_elapsed >= event.days_offset %}dot-active{% endif %}">
+                    <div class="timeline-item {% if days_elapsed >= event.days_offset %}dot-active line-active{% endif %}">
                         <div class="d-flex justify-content-between align-items-center mb-1">
                             <h6 class="fw-700 mb-0"
                                 style="color: {% if days_elapsed >= event.days_offset %}var(--text-header){% else %}rgba(255, 255, 255, 0.4){% endif %};">

@@ -3,7 +3,7 @@ from django.contrib.auth import login, logout, authenticate
 from django.contrib.auth.decorators import login_required
 from .forms import FarmDataInputForm, UserRegisterForm, CropTrackingForm
 from .models import SeedShop, UserCrop, UserProfile
-from core.advisory import get_growth_stage, get_crop_advice, get_weather_alert, get_crop_timeline, CROP_GROWING_DAYS, generate_crop_rationale, get_crop_status
+from core.advisory import get_crop_advice, get_weather_alert, get_crop_timeline, CROP_GROWING_DAYS, generate_crop_rationale, get_crop_status
 from core.ml_utils import (
     predict_top_crops, predict_yield, get_advisory,
     get_seasonal_market_estimate, get_seed_cost, get_seed_details,
@@ -77,8 +77,9 @@ def dashboard(request):
     # Enrich crop objects with advisory data
     enriched_crops = []
     for crop in user_crops:
-        stage, days = get_growth_stage(crop.planting_date)
-        advice = get_crop_advice(crop.crop_name, days)
+        days = (date.today() - crop.planting_date).days
+        if days < 0: days = 0
+        stage, advice = get_crop_advice(crop.crop_name, days)
         enriched_crops.append({
             'obj': crop,
             'stage': stage,
@@ -129,7 +130,10 @@ def crop_detail(request, crop_id):
     progress_percentage = min(100, (days_elapsed / total_days) * 100) if total_days > 0 else 100
     
     # Get dynamic status and recommended actions
-    status_title, status_desc, actions = get_crop_status(crop.crop_name, days_elapsed, crop.id)
+    stage_title, stage_desc = get_crop_advice(crop.crop_name, days_elapsed)
+    status_title = f"{stage_title.title()} Phase"
+    status_desc = stage_desc
+    _, _, actions = get_crop_status(crop.crop_name, days_elapsed, crop.id)
     
     # Calendar logic: Generate all months from planting to harvest
     import calendar

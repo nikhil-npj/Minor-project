@@ -54,24 +54,35 @@ CROP_SOIL_MAP = {
     'tea': ['forest', 'laterite'],
     'banana': ['alluvial', 'loamy'],
     'tomato': ['loamy', 'alluvial'],
-    'bitter gourd': ['loamy', 'alluvial']
+    'bitter gourd': ['loamy', 'alluvial'],
+    'cocoa': ['laterite', 'loamy'],
+    'mango': ['laterite', 'alluvial', 'red'],
+    'papaya': ['loamy', 'alluvial'],
+    'pineapple': ['laterite', 'sandy', 'loamy'],
+    'tapioca': ['laterite', 'sandy', 'red'],
+    'ginger': ['loamy', 'laterite'],
+    'turmeric': ['loamy', 'laterite', 'alluvial'],
+    'clove': ['laterite', 'loamy'],
+    'nutmeg': ['laterite', 'loamy'],
+    'cinnamon': ['laterite', 'sandy'],
+    'vanilla': ['laterite', 'loamy']
 }
 
 DISTRICT_SOIL_PRIORITY = {
-    'Thiruvananthapuram': {'laterite': ['coconut', 'rubber'], 'sandy': ['coconut'], 'loamy': ['coconut', 'banana'], 'alluvial': ['banana']},
-    'Kollam': {'laterite': ['cashew', 'rubber'], 'sandy': ['coconut']},
-    'Pathanamthitta': {'laterite': ['rubber', 'pepper', 'black pepper'], 'forest': ['pepper', 'black pepper'], 'alluvial': ['banana']},
-    'Alappuzha': {'alluvial': ['rice'], 'clayey': ['rice'], 'sandy': ['coconut']},
-    'Kottayam': {'laterite': ['rubber', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'cardamom', 'clove', 'nutmeg']},
+    'Thiruvananthapuram': {'laterite': ['coconut', 'rubber'], 'sandy': ['coconut'], 'loamy': ['coconut', 'banana'], 'alluvial': ['banana', 'papaya', 'sugarcane']},
+    'Kollam': {'laterite': ['cashew', 'rubber'], 'sandy': ['coconut'], 'alluvial': ['rice']},
+    'Pathanamthitta': {'laterite': ['rubber', 'pepper', 'black pepper'], 'forest': ['pepper', 'black pepper'], 'alluvial': ['banana', 'sugarcane']},
+    'Alappuzha': {'alluvial': ['rice', 'sugarcane'], 'clayey': ['rice'], 'sandy': ['coconut']},
+    'Kottayam': {'laterite': ['rubber', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'cardamom', 'clove', 'nutmeg'], 'alluvial': ['banana']},
     'Idukki': {'forest': ['tea', 'cardamom', 'pepper', 'coffee', 'black pepper']},
-    'Ernakulam': {'laterite': ['coconut'], 'sandy': ['coconut'], 'alluvial': ['banana'], 'loamy': ['tomato', 'bitter gourd']},
-    'Thrissur': {'alluvial': ['rice', 'banana'], 'clayey': ['rice'], 'laterite': ['coconut']},
+    'Ernakulam': {'laterite': ['coconut', 'mango'], 'sandy': ['coconut'], 'alluvial': ['banana', 'bitter gourd'], 'loamy': ['tomato', 'bitter gourd']},
+    'Thrissur': {'alluvial': ['rice', 'banana', 'papaya'], 'clayey': ['rice'], 'laterite': ['coconut']},
     'Palakkad': {'alluvial': ['rice', 'sugarcane', 'tomato'], 'clayey': ['rice'], 'loamy': ['sugarcane', 'tomato', 'bitter gourd']},
-    'Malappuram': {'laterite': ['coconut', 'arecanut'], 'sandy': ['coconut'], 'alluvial': ['banana']},
-    'Kozhikode': {'laterite': ['coconut', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'alluvial': ['banana'], 'forest': ['pepper', 'black pepper']},
-    'Wayanad': {'forest': ['tea', 'coffee', 'pepper', 'black pepper'], 'alluvial': ['rice'], 'clayey': ['rice']},
-    'Kannur': {'laterite': ['coconut', 'cashew', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'black pepper']},
-    'Kasaragod': {'laterite': ['coconut', 'arecanut', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'black pepper']}
+    'Malappuram': {'laterite': ['coconut', 'arecanut'], 'sandy': ['coconut'], 'alluvial': ['banana', 'turmeric', 'tomato']},
+    'Kozhikode': {'laterite': ['coconut', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'alluvial': ['banana', 'mango'], 'forest': ['pepper', 'black pepper']},
+    'Wayanad': {'forest': ['tea', 'coffee', 'pepper', 'black pepper'], 'alluvial': ['rice', 'ginger'], 'clayey': ['rice']},
+    'Kannur': {'laterite': ['coconut', 'cashew', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'black pepper'], 'alluvial': ['rice', 'turmeric']},
+    'Kasaragod': {'laterite': ['coconut', 'arecanut', 'pepper', 'black pepper'], 'sandy': ['coconut'], 'forest': ['pepper', 'black pepper'], 'alluvial': ['banana', 'arecanut']}
 }
 
 def is_valid_constraint(crop_name, district, soil_type):
@@ -133,17 +144,23 @@ def predict_top_crops(n, p, k, temp, humidity, ph, rainfall, soil_type, district
         if c_lower in priority_crops:
             probs[i] += 2.0  # Massive guaranteed priority boost over everything else
             
-    # Get top N classes that are valid
-    class_indices = probs.argsort()[-top_n:][::-1]
+    # Get top classes that are valid
+    class_indices = probs.argsort()[::-1]
     
     top_crops = []
+    seen = set()
     for idx in class_indices:
         if probs[idx] > 0:
-            top_crops.append(classes[idx])
-            
+            normalized_crop = str(classes[idx]).title().strip()
+            if normalized_crop not in seen:
+                seen.add(normalized_crop)
+                top_crops.append(normalized_crop)
+            if len(top_crops) >= top_n:
+                break
+                
     # If constraints removed everything, fallback smoothly
     if not top_crops and len(classes) > 0:
-        top_crops.append(classes[probs.argsort()[-1]])
+        top_crops.append(str(classes[probs.argsort()[-1]]).title().strip())
         
     return top_crops
 
@@ -152,16 +169,24 @@ def predict_yield(crop, n, p, k, temp, rain):
         return 0.0
     
     try:
-        if crop not in yield_encoder.classes_:
-            return 2.0 
+        # Yield model was trained with Title Case labels (e.g., 'Rice', 'Tomato')
+        # recommendation engine often uses lowercase. Normalize to .title()
+        crop_norm = str(crop).strip().title()
+        
+        # Fallback if title case doesn't match exactly
+        if crop_norm not in yield_encoder.classes_:
+            crop_norm = str(crop).strip().lower()
+            if crop_norm not in yield_encoder.classes_:
+                # Use a specific but varied fallback if still missing
+                return 2.0 
             
-        crop_encoded = yield_encoder.transform([crop])[0]
+        crop_encoded = yield_encoder.transform([crop_norm])[0]
         input_data = pd.DataFrame(
             [[crop_encoded, n, p, k, temp, rain]],
             columns=['Crop', 'N', 'P', 'K', 'Temperature', 'Rainfall']
         )
         predicted_yield = yield_model.predict(input_data)[0]
-        return max(0.2, predicted_yield) # Min baseline yield
+        return max(0.2, float(predicted_yield))
     except Exception as e:
         print(f"Yield prediction error: {e}")
         return 0.0
